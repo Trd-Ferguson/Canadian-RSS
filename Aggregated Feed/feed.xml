@@ -5,10 +5,94 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:40:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:53:30 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Millions of Canadians skipped the time change. How is life under permanent daylight time?</title>
+      <title>Health Canada recalls some Lock De-Icers over leakage, fire hazard concerns</title>
+      <link>https://www.cbc.ca/news/canada/lock-de-icers-recall-9.7441124?cmp=rss</link>
+      <guid isPermaLink="false">9.7441124</guid>
+      <pubDate>Sun, 29 Nov 2026 19:05:30 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/17a8ad14-6271-488c-8732-49e125413cd9,1795978944526/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B</story_image>
+      <description>Health Canada says leaks could result in unintentional exposure to the chemicals and pose a fire hazard because it contains flammable ethanol.</description>
+    </item>
+    <item>
+      <title>Polls close in Spain snap election dominated by housing concerns, possible far-right gains</title>
+      <link>https://www.cbc.ca/news/world/spain-election-housing-9.7441027?cmp=rss</link>
+      <guid isPermaLink="false">9.7441027</guid>
+      <pubDate>Sun, 29 Nov 2026 16:35:25 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/5f3395fd-225a-4bdc-b8a3-9d0141c94ee5,1795985535039/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C400%2C5000%2C2812%29%3B</story_image>
+      <description>Spaniards voted Sunday in an election dominated by concerns over housing affordability that could see the far right enter the national government for the first time since Spain's dictatorship ended more than a half-century ago.</description>
+    </item>
+    <item>
+      <title>Israel's Gadi Eisenkot downplays reports of possible unity government after meeting Benjamin Netanyahu</title>
+      <link>https://www.cbc.ca/news/world/israel-eisenkot-netanyahu-9.7440920?cmp=rss</link>
+      <guid isPermaLink="false">9.7440920</guid>
+      <pubDate>Sun, 29 Nov 2026 14:32:47 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/79c2e459-f538-459e-a240-f4318a6b0c81,1795960883933/full/max/0/default.jpg?im=Crop%2Crect%3D%28394%2C0%2C4712%2C2650%29%3B</story_image>
+      <description>Gadi Eisenkot, the leader of Israel's centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv.</description>
+    </item>
+    <item>
+      <title>Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings</title>
+      <link>https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918?cmp=rss</link>
+      <guid isPermaLink="false">9.7440918</guid>
+      <pubDate>Sun, 29 Nov 2026 14:18:06 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/9a33f15f-7187-4f97-987e-f22dbb042b2a,1795959267825/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B</story_image>
+      <description>Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his anti-drug crackdowns that prosecutors say amount to crimes against humanity.</description>
+    </item>
+    <item>
+      <title>Sask. couple's nightmare with leaking abandoned oil well serves as cautionary tale</title>
+      <link>https://www.cbc.ca/news/canada/saskatchewan/abandoned-oil-well-9.7439737?cmp=rss</link>
+      <guid isPermaLink="false">9.7439737</guid>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 GMT</pubDate>
+      <author>Shawn Mullin</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/f088cceb-b108-4542-a8d0-f88d95ede03f,1795818329099/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C783%2C5712%2C3213%29%3B</story_image>
+      <description>Johanne Lee has been fighting for almost nine years to have a leaking well fixed on her property near Swift Current, Sask. There are more than 34,000 abandoned wells in Saskatchewan.</description>
+    </item>
+    <item>
+      <title>New Brunswick man completes 7 marathons in 7 days across 7 continents</title>
+      <link>https://www.cbc.ca/news/canada/new-brunswick/grand-manan-pete-benson-marathons-9.7438473?cmp=rss</link>
+      <guid isPermaLink="false">9.7438473</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <author>Hannah Rudderham</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/64915c10-0092-4089-a40e-f56afe4ff278,1795783860425/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C1152%2C648%29%3B</story_image>
+      <description>Over seven days, in seven different continents, 67-year-old Pete Benson completed seven marathons for the Great World Race.</description>
+    </item>
+    <item>
+      <title>For the first time, this little person has a house where everything fits just right</title>
+      <link>https://www.cbc.ca/news/canada/newfoundland-labrador/little-person-housing-9.7436047?cmp=rss</link>
+      <guid isPermaLink="false">9.7436047</guid>
+      <pubDate>Sun, 29 Nov 2026 09:30:00 GMT</pubDate>
+      <author>Andrea McGuire</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/16b33e6c-2cfd-497a-b2c4-64fbcf9060cc,1795637635076/full/max/0/default.jpg?im=Crop%2Crect%3D%28268%2C211%2C3971%2C2233%29%3B</story_image>
+      <description>At 4'4, Joyce Martin has struggled in the past to reach her cupboards and appliances. But now, the Happy Valley-Goose Bay senior has a new apartment custom-built for her size, thanks to the Happy Valley-Goose Bay Housing and Homelessness Coalition.</description>
+    </item>
+    <item>
+      <title>Millions of Canadians didn't turn their clocks back. How is that going?</title>
       <link>https://www.cbc.ca/news/canada/daylight-saving-time-reactions-9.7435334?cmp=rss</link>
       <guid isPermaLink="false">9.7435334</guid>
       <pubDate>Sun, 29 Nov 2026 09:00:00 GMT</pubDate>
@@ -17,7 +101,7 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/1c2039b5-de9f-433c-8ad5-ed7aa63fa869,1795617518851/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C4049%2C2277%29%3B</story_image>
-      <description>Alberta, Manitoba and the Northwest Territories, as well as most of British Columbia and parts of Ontario, moved to permanent daylight saving time this month. While some residents say the change has made it harder to start their days and raised road safety concerns, others say they love having an ex...</description>
+      <description>EDITED [title] Alberta, Manitoba and the Northwest Territories, as well as most of British Columbia and parts of Ontario, moved to permanent daylight saving time this month. While some residents say the change has made it harder to start their days and raised road safety concerns, others say they love having an ex...</description>
     </item>
     <item>
       <title>Violence, abuse and assaults: Paramedic survey digs into the issues emergency workers face on the job</title>
@@ -54,6 +138,18 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/5b873261-c763-4847-8868-b41cde0e18ed,1795807805905/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C238%2C534%2C300%29%3B</story_image>
       <description>Royal documentaries are nothing new, but an upcoming film that presents a personal look at what a cancer diagnosis and recovery have meant for Catherine, Princess of Wales, is being seen as a production with few precedents.</description>
+    </item>
+    <item>
+      <title>First Nation in Ontario turns to digital mapping to defend traditional territory in Ring of Fire mining area</title>
+      <link>https://www.cbc.ca/news/science/neskantaga-ring-of-fire-mapping-9.7439416?cmp=rss</link>
+      <guid isPermaLink="false">9.7439416</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 GMT</pubDate>
+      <author>Inayat Singh</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/b3d2def7-f57b-4604-a430-595921ae5aaf,1795812735080/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C300%2C5757%2C3238%29%3B</story_image>
+      <description>A partnership between Neskantaga First Nation in Ontario and researchers in Canada and the U.K. to translate verbal histories onto digital maps could create a blueprint for Indigenous communities across the country to oppose the government's plans to fast-track major projects that could affect tradi...</description>
     </item>
     <item>
       <title>The Beach Boys' Mike Love dead at 85</title>
@@ -888,6 +984,18 @@ The post Watchdog clears N.B. RCMP in shooting death of First Nations man in Jan
       <description>A rare porcelain "breast bowl" — an unconventionally shaped drinking vessel that Louis XVI commissioned for Marie-Antoinette — has sold for a record-setting price at auction in Paris.</description>
     </item>
     <item>
+      <title>Your house is like a rainforest</title>
+      <link>https://www.cbc.ca/player/play/9.7439125?cmp=rss</link>
+      <guid isPermaLink="false">9.7439125</guid>
+      <pubDate>Fri, 27 Nov 2026 18:50:02 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/97bcc1df-76bd-4030-844a-0659426a35d5,1795805386436/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C1024%2C576%29%3B</story_image>
+      <description>Our homes and indoor spaces could be home to more than 2,000 species of animals, according to a new study that used decades-long surveys from people snapping photos of bugs in and around their houses.</description>
+    </item>
+    <item>
       <title>Poilievre heading to Washington next week in push for tariff-free trade with U.S.</title>
       <link>https://www.cbc.ca/news/politics/poilievre-washington-trip-9.7439098?cmp=rss</link>
       <guid isPermaLink="false">9.7439098</guid>
@@ -1407,7 +1515,7 @@ The post Ottawa deems Whitehorse Power Centres project of national interest appe
       <description>Elementary schools in Brooks, Alta., are handing out reflective tags for students to wear on backpacks as they walk to school or to the bus in much darker conditions this winter — the first after Alberta ended the practice of turning back clocks in the fall. Parents are welcoming the move.</description>
     </item>
     <item>
-      <title>Quebec premier slams Kinew's description of secularism law as 'legislative racism'</title>
+      <title>Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists</title>
       <link>https://www.cbc.ca/news/canada/montreal/livestory/quebec-bill-21-supreme-court-of-canada-ruling-9.7434446?cmp=rss</link>
       <guid isPermaLink="false">9.7438370</guid>
       <pubDate>Fri, 27 Nov 2026 10:48:20 GMT</pubDate>
@@ -1415,7 +1523,7 @@ The post Ottawa deems Whitehorse Power Centres project of national interest appe
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/eeee4456-3c6c-4865-88bf-d753dbfabe46,1795889187061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/1ff83b84-e3b3-407e-a512-c63b6b8645a4,1795979598390/full/max/0/default.jpg?im=Crop%2Crect%3D%28695%2C0%2C4200%2C2362%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
@@ -1477,6 +1585,18 @@ The post Ottawa deems Whitehorse Power Centres project of national interest appe
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/f752bf7d-f037-4830-972a-4661e2e1b875,1795737913177/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5803%2C3264%29%3B</story_image>
       <description>Focker-In-Law is nothing compared to 2000's Meet the Parents. But if comparing to the intentionally broad, necessarily formulaic situation-comedy field the bloated Fockers franchise has found itself in, it's ... fine? Mostly? Watchable, let's say. And that's all these things are going for.</description>
+    </item>
+    <item>
+      <title>This suspected North Korean operative said he had an IT company in Toronto. It wasn't real</title>
+      <link>https://www.cbc.ca/news/canada/suspected-north-korean-operative-software-company-9.7437137?cmp=rss</link>
+      <guid isPermaLink="false">9.7437137</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
+      <author>Matthew Pierce, Scott Anderson, Mark Kelley</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/e85568b3-7d5d-4ec9-956c-88d3553ddcc5,1795717498840/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C932%2C524%29%3B</story_image>
+      <description>For the last year, the fifth estate has investigated multiple suspected North Korean operatives posing online as Canadian residents. They have been able to secure remote jobs in Canadian companies and government, their paycheques propping up the heavily sanctioned regime.</description>
     </item>
     <item>
       <title>New Report Dissects Alberta’s Health-Care Mess</title>
@@ -7264,7 +7384,7 @@ The post Carney Can Trade with China Without Selling Out first appeared on The W
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/bfb492e2-7d65-4106-af30-ec18042271c2,1795818109008/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C1911%2C1074%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/dbb6edfa-36d6-44a6-a7a9-434eb77bc1ab,1795788949447/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1952%2C3213%2C1807%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
@@ -15183,7 +15303,7 @@ The post Chiefs question motive behind Indian Act talks after meeting with Carne
       <description>Winnipeg, Manitoba – On November 10, the Honourable François-Philippe Champagne, Minister of Finance and National Revenue, will participate in an armchair discussion at an event hosted by The Winnipeg Chamber of Commerce.</description>
     </item>
     <item>
-      <title>Investors grow wary of Trump's attempts to move markets</title>
+      <title>Hot with younger investors, ETF industry nears $1T in net assets in Canada</title>
       <link>https://www.cbc.ca/news/world/nvidia-chips-china-ban-9.7416670?cmp=rss</link>
       <guid isPermaLink="false">9.7414711</guid>
       <pubDate>Mon, 09 Nov 2026 13:48:50 GMT</pubDate>
@@ -15191,7 +15311,7 @@ The post Chiefs question motive behind Indian Act talks after meeting with Carne
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/47330839-53c8-488a-bc89-c49c0009c486,1795877609064/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C292%2C5616%2C3159%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/71b82b6c-d696-4fc5-bcb1-2fb3e56f5c5a,1795972847710/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C93%2C5475%2C3079%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
@@ -21319,7 +21439,7 @@ The post At Canada’s largest AI summit, who’s buying the hype? appeared firs
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/f28fb50a-1d81-48d8-a013-855920226c7f,1795826143370/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C502%2C8485%2C4772%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/fd8635cd-e687-4752-9d90-121b4755a7b5,1795821078779/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
       <description />
     </item>
     <item>
