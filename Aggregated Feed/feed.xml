@@ -5,8 +5,56 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:53:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:38:02 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2nd borough mayor announces decision to leave Ensemble Montréal over tax hike</title>
+      <link>https://www.cbc.ca/news/canada/montreal/mayor-outremont-ensemble-montreal-tax-hike-9.7441280?cmp=rss</link>
+      <guid isPermaLink="false">9.7441280</guid>
+      <pubDate>Mon, 30 Nov 2026 00:15:31 GMT</pubDate>
+      <author>Jacqueline Newsome</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/43dcf5d4-705e-40b1-900d-5a5a9760c097,1777066547593/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B</story_image>
+      <description>Caroline Braun is the second borough mayor to leave Ensemble Montréal due to a 9.8 per cent average residential property tax hike in the 2027 city budget. She said that Mayor Soraya Martinez Ferrada has not explored enough options to avoid the tax hike, and that she is not setting a good example of ...</description>
+    </item>
+    <item>
+      <title>Toronto police, security units shut down event allegedly run by listed terrorist group: TPS</title>
+      <link>https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226?cmp=rss</link>
+      <guid isPermaLink="false">9.7441226</guid>
+      <pubDate>Sun, 29 Nov 2026 22:38:59 GMT</pubDate>
+      <author>Amy van den Berg</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/66bd0e1a-2381-46f4-823b-3a28d599d081,1795999093113/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>Toronto police say an event allegedly organized by proscribed terrorist organization Masar Badil was shut down Sunday afternoon, with nearly 70 people in attendance.</description>
+    </item>
+    <item>
+      <title>Monday, November 30, 2026</title>
+      <link>https://www.pm.gc.ca/en/news/media-advisories/2026/11/29/monday-november-30-2026</link>
+      <guid isPermaLink="false">https://www.pm.gc.ca/en/news/media-advisories/2026/11/29/monday-november-30-2026</guid>
+      <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
+      <author>PMO | Prime Minister of Canada</author>
+      <source_id>prime_minister_news</source_id>
+      <source_name>Prime Minister of Canada</source_name>
+      <source_icon>https://www.pm.gc.ca/themes/pm_theme/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/icons/fb.jpg</story_image>
+      <description>Note: All times localNational Capital Region, Canada2:15 p.m. The Prime Minister will attend Question Period.West BlockParliament Hill</description>
+    </item>
+    <item>
+      <title>Anand joins other foreign ministers in call for Palestinian elections early next year</title>
+      <link>https://www.cbc.ca/news/politics/anita-anand-palestinian-elections-foreign-ministers-9.7441192?cmp=rss</link>
+      <guid isPermaLink="false">9.7441192</guid>
+      <pubDate>Sun, 29 Nov 2026 21:52:36 GMT</pubDate>
+      <author>Jim Bronskill</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/44a93add-8695-46af-9fd7-dc6109ba0287,1795987002755/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C217%2C7832%2C4405%29%3B</story_image>
+      <description>Canada has joined seven other countries in expressing "deep regret" over the postponement of Palestinian elections, saying they are essential to preserve democratic principles and must take place early next year.</description>
+    </item>
     <item>
       <title>Health Canada recalls some Lock De-Icers over leakage, fire hazard concerns</title>
       <link>https://www.cbc.ca/news/canada/lock-de-icers-recall-9.7441124?cmp=rss</link>
@@ -20,7 +68,7 @@
       <description>Health Canada says leaks could result in unintentional exposure to the chemicals and pose a fire hazard because it contains flammable ethanol.</description>
     </item>
     <item>
-      <title>Polls close in Spain snap election dominated by housing concerns, possible far-right gains</title>
+      <title>Conservative, far-right parties defeat Socialist PM in Spain's election</title>
       <link>https://www.cbc.ca/news/world/spain-election-housing-9.7441027?cmp=rss</link>
       <guid isPermaLink="false">9.7441027</guid>
       <pubDate>Sun, 29 Nov 2026 16:35:25 GMT</pubDate>
@@ -28,8 +76,8 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/5f3395fd-225a-4bdc-b8a3-9d0141c94ee5,1795985535039/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C400%2C5000%2C2812%29%3B</story_image>
-      <description>Spaniards voted Sunday in an election dominated by concerns over housing affordability that could see the far right enter the national government for the first time since Spain's dictatorship ended more than a half-century ago.</description>
+      <story_image>https://i.cbc.ca/ais/88eb8f55-a8da-4427-9214-20e22ea8a024,1795994236878/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B</story_image>
+      <description>EDITED [title, summary] Conservative and far-right parties defeated Spain's long-standing prime minister, Pedro Sánchez, in Sunday's election, with results that reflect a wider European demand for tighter immigration restrictions.</description>
     </item>
     <item>
       <title>Israel's Gadi Eisenkot downplays reports of possible unity government after meeting Benjamin Netanyahu</title>
