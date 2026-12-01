@@ -5,8 +5,565 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:58:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:09:56 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Minister Anand announces new sanctions targeting Russia’s missile program</title>
+      <link>https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:01 GMT</pubDate>
+      <author>Global Affairs Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Honourable Anita Anand, Minister of Foreign Affairs, today announced additional sanctions against Russia under the Special Economic Measures (Russia) Regulations. The announcement was made on the margins of the NATO Foreign Ministers’ Meeting in Brussels, Belgium.</description>
+    </item>
+    <item>
+      <title>Ottawa says it has detected suspected AI-assisted cyberattack, may take some services offline</title>
+      <link>https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795?cmp=rss</link>
+      <guid isPermaLink="false">9.7442824</guid>
+      <pubDate>Tue, 01 Dec 2026 03:58:36 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/cb435d88-7e44-40c5-800d-54934ad7472a,1796092900164/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C313%2C5964%2C3354%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Patient had acute kidney injury after donation at commercial plasma clinic, Manitoba doctors say in report</title>
+      <link>https://www.cbc.ca/news/canada/manitoba/plasma-donation-adverse-reaction-kidney-9.7442804?cmp=rss</link>
+      <guid isPermaLink="false">9.7442804</guid>
+      <pubDate>Tue, 01 Dec 2026 03:26:21 GMT</pubDate>
+      <author>Arturo Chang</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/e3beb6be-77a3-4666-8c11-8bc093a423c8,1793057138525/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>Manitoba doctors say a serious case of kidney injury has been potentially linked to commercial plasma collection.</description>
+    </item>
+    <item>
+      <title>He invited a therapist to Friendsgiving | The Moment</title>
+      <link>https://www.cbc.ca/player/play/9.7442803?cmp=rss</link>
+      <guid isPermaLink="false">9.7442803</guid>
+      <pubDate>Tue, 01 Dec 2026 03:02:46 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/e1f32eb8-5b74-443b-9433-49a0bfe12440,1796093757669/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>Mahay Ahmed tells The National about the moment he turned a Friendsgiving gathering  into an unexpected group therapy session in Atlanta, Georgia.</description>
+    </item>
+    <item>
+      <title>Statement by Minister of Foreign Affairs on cyber security breach</title>
+      <link>https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html</guid>
+      <pubDate>Tue, 01 Dec 2026 02:19:45 GMT</pubDate>
+      <author>Global Affairs Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>On November 25, Global Affairs Canada [GAC] became aware of a cyber security breach involving the New Export Controls Online [NEXCOL] web-based system</description>
+    </item>
+    <item>
+      <title>B.C. finance minister announces independent panel to review province's fiscals</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/peter-milobar-independent-panel-fiscal-situation-9.7442570?cmp=rss</link>
+      <guid isPermaLink="false">9.7442570</guid>
+      <pubDate>Tue, 01 Dec 2026 01:55:54 GMT</pubDate>
+      <author>Akshay Kulkarni</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d7785849-f937-4e9e-9529-11797d3de5b6,1796081476077/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C6143%2C3455%29%3B</story_image>
+      <description>B.C. Finance Minister Peter Milobar criticized the former B.C. NDP government as he announced the members of an independent panel set to review the province's fiscal situation, with their work expected to conclude in February.</description>
+    </item>
+    <item>
+      <title>Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity</title>
+      <link>https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:20:20 GMT</pubDate>
+      <author>Treasury Board of Canada Secretariat</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity</description>
+    </item>
+    <item>
+      <title>Montreal mayor reduces property tax hike to 6.5% after backlash</title>
+      <link>https://www.cbc.ca/news/canada/montreal/montreal-mayor-property-tax-9.7442740?cmp=rss</link>
+      <guid isPermaLink="false">9.7442740</guid>
+      <pubDate>Tue, 01 Dec 2026 01:04:33 GMT</pubDate>
+      <author>Isaac Olson</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d83b3e08-2f9f-4f24-8ce8-be020f5538d9,1796086354059/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>Soraya Martinez Ferrada, leader of Ensemble Montréal, says she has heard the voices of the people, organizations and her caucus on the proposed 9.8 per cent property tax hike that she has since reduced to 6.5 per cent.</description>
+    </item>
+    <item>
+      <title>Driver pleads guilty to killing former Calgary Flames player Gaudreau and his brother in a crash</title>
+      <link>https://www.cbc.ca/sports/hockey/nhl/gaudreau-brothers-trial-guilty-plea-9.7442727?cmp=rss</link>
+      <guid isPermaLink="false">9.7442727</guid>
+      <pubDate>Tue, 01 Dec 2026 00:49:05 GMT</pubDate>
+      <author>Patrick Whittle</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/0f1cf077-9294-4eb6-969e-5cf353b4f536,1796086887974/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C8640%2C4860%29%3B</story_image>
+      <description>The driver charged with killing former Calgary Flames player Johnny Gaudreau and his brother Matthew in New Jersey has pleaded guilty to two counts of vehicular homicide after finalizing a deal with prosecutors a day before jury selection in the case was set to begin.</description>
+    </item>
+    <item>
+      <title>Carney says World Aquatics should be 'ashamed' after pulling 2027 events from Canada</title>
+      <link>https://www.cbc.ca/sports/world-aquatics-mark-carney-canada-9.7442699?cmp=rss</link>
+      <guid isPermaLink="false">9.7442699</guid>
+      <pubDate>Tue, 01 Dec 2026 00:41:22 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/c0e69444-685a-4196-81de-108a4e92ecc9,1796084729782/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C416%2C7907%2C4447%29%3B</story_image>
+      <description>Canadian Prime ​Minister Mark Carney said on Monday that World Aquatics should be "ashamed" following its decision to pull two 2027 World Cup events from the country over its restrictions on Russian and Belarusian athletes.</description>
+    </item>
+    <item>
+      <title>Police charge 11 in murder-for-hire investigation, including man tied to Project South corruption probe</title>
+      <link>https://www.cbc.ca/news/canada/toronto/police-project-playmaker-investigation-project-south-9.7442508?cmp=rss</link>
+      <guid isPermaLink="false">9.7442508</guid>
+      <pubDate>Mon, 30 Nov 2026 23:32:45 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/3ae4d7b6-a2d0-427f-b655-5d2a77698fb0,1796064135234/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>York Regional Police say they have charged  11 people  for their alleged involvement in a murder-for-hire network, including a man charged in sweeping police corruption probe  Project South  earlier this year.</description>
+    </item>
+    <item>
+      <title>Air Canada commits to bilingual public messaging after English-only video controversy</title>
+      <link>https://www.cbc.ca/news/canada/montreal/official-languages-air-canada-9.7442528?cmp=rss</link>
+      <guid isPermaLink="false">9.7442528</guid>
+      <pubDate>Mon, 30 Nov 2026 23:14:02 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1b135615-1461-49f6-a7ac-48127d21e62e,1775845367249/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C712%2C400%29%3B</story_image>
+      <description>Canada's commissioner of official languages has reached a compliance agreement with Air Canada after the airline's former CEO failed to deliver a bilingual condolence message following a fatal crash in March.</description>
+    </item>
+    <item>
+      <title>U.S. judge temporarily halts firing squad execution of Fort Hood shooter Nidal Hasan</title>
+      <link>https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492?cmp=rss</link>
+      <guid isPermaLink="false">9.7442492</guid>
+      <pubDate>Mon, 30 Nov 2026 22:38:40 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/57a75fb0-5d23-4e03-a17e-c4d5f50cc594,1796077827318/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4286%2C2410%29%3B</story_image>
+      <description>A federal judge in Kansas on Monday temporarily halted this week's scheduled execution of Nidal Hasan, the former U.S. army major convicted of ‌killing 13 people in a 2009 shooting rampage at Fort Hood, Texas.</description>
+    </item>
+    <item>
+      <title>Assault of an inmate at Mountain Institution</title>
+      <link>https://www.canada.ca/en/correctional-service/news/2026/11/assault-of-an-inmate-at-mountain-institution0.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/correctional-service/news/2026/11/assault-of-an-inmate-at-mountain-institution0.html</guid>
+      <pubDate>Mon, 30 Nov 2026 22:34:51 GMT</pubDate>
+      <author>Correctional Service Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>On November 29, 2026, an inmate was the victim of an assault at Mountain Institution, a medium-security federal institution.</description>
+    </item>
+    <item>
+      <title>Swimmer finds 'holy grail' Lego octopus 3 decades after cargo ship spill</title>
+      <link>https://www.cbc.ca/radio/asithappens/lego-octopus-9.7442349?cmp=rss</link>
+      <guid isPermaLink="false">9.7442349</guid>
+      <pubDate>Mon, 30 Nov 2026 22:30:00 GMT</pubDate>
+      <author>Sheena Goodyear</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/c961294f-292c-4229-83b9-c0401dbf527c,1796075256804/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C303%2C1465%2C824%29%3B</story_image>
+      <description>A sea swimmer found a rare octopus washed up on the shores of the English Channel. A rare Lego octopus, to be specific.</description>
+    </item>
+    <item>
+      <title>Seizures of contraband and unauthorized items at Collins Bay Institution</title>
+      <link>https://www.canada.ca/en/correctional-service/news/2026/11/seizures-of-contraband-and-unauthorized-items-at-collins-bay-institution2.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/correctional-service/news/2026/11/seizures-of-contraband-and-unauthorized-items-at-collins-bay-institution2.html</guid>
+      <pubDate>Mon, 30 Nov 2026 22:29:55 GMT</pubDate>
+      <author>Correctional Service Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Between November 21 and November 24, 2026, as a result of the vigilance of staff members, packages containing contraband and unauthorized items were seized at Collins Bay Institution, a multi-level security federal institution.</description>
+    </item>
+    <item>
+      <title>Statement by Minister Miller on protecting children in the digital age</title>
+      <link>https://www.canada.ca/en/canadian-heritage/news/2026/11/statement-by-minister-miller-on-protecting-children-in-the-digital-age.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/canadian-heritage/news/2026/11/statement-by-minister-miller-on-protecting-children-in-the-digital-age.html</guid>
+      <pubDate>Mon, 30 Nov 2026 22:18:58 GMT</pubDate>
+      <author>Canadian Heritage</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Minister Miller meets with his provincial and territorial counterparts to better protect children in the digital environment</description>
+    </item>
+    <item>
+      <title>InFocus: How Indigenous Peoples are leading a global fire stewardship resurgence</title>
+      <link>https://www.aptnnews.ca/infocus/indigenous-peoples-leading-a-global-fire-stewardship-resurgence/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=298907</guid>
+      <pubDate>Mon, 30 Nov 2026 22:14:13 GMT</pubDate>
+      <author>Cierra Bettens</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>When APTN Investigates journalist Tom Fennario applied for the R. James Travers Foreign Corresponding Fellowship,...
+The post InFocus: How Indigenous Peoples are leading a global fire stewardship resurgence  appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>Tuesday, December 1, 2026</title>
+      <link>https://www.pm.gc.ca/en/news/media-advisories/2026/11/30/tuesday-december-1-2026</link>
+      <guid isPermaLink="false">https://www.pm.gc.ca/en/news/media-advisories/2026/11/30/tuesday-december-1-2026</guid>
+      <pubDate>Mon, 30 Nov 2026 22:00:00 GMT</pubDate>
+      <author>PMO | Prime Minister of Canada</author>
+      <source_id>prime_minister_news</source_id>
+      <source_name>Prime Minister of Canada</source_name>
+      <source_icon>https://www.pm.gc.ca/themes/pm_theme/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/icons/fb.jpg</story_image>
+      <description>Note: All times localNational Capital Region, Canada10:30 a.m. The Prime Minister will chair the Cabinet meeting.West BlockParliament HillKitchener, Ontario2:35 p.m. The Prime Minister will visit a local community centre to highlight Budget 2026 investments in sport.Note for media:Pooled photo oppor...</description>
+    </item>
+    <item>
+      <title>Air Canada, Amazon, Ticketmaster and Walmart all say they're not using surveillance pricing</title>
+      <link>https://www.cbc.ca/news/business/surveillance-pricing-air-canada-amazon-ticketmaster-walmart-9.7442275?cmp=rss</link>
+      <guid isPermaLink="false">9.7442275</guid>
+      <pubDate>Mon, 30 Nov 2026 21:52:34 GMT</pubDate>
+      <author>Abby Hughes</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/45d4e773-26e3-4cd7-b0f5-fdab489637cd,1796070445002/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C250%2C5472%2C3078%29%3B</story_image>
+      <description>Representatives from the major companies appeared in front of a government committee on Monday investigating the use of AI to set prices. While some of them said their companies use AI as part of how they determine a price, all were adamant that they do not offer individualized prices, a practice kn...</description>
+    </item>
+    <item>
+      <title>Former PMs Harper, Chrétien say Canadians should be confident U.S. trade friction will subside</title>
+      <link>https://www.cbc.ca/news/politics/harper-chretien-u-s-trade-friction-9.7442743?cmp=rss</link>
+      <guid isPermaLink="false">9.7442371</guid>
+      <pubDate>Mon, 30 Nov 2026 21:05:02 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/0fc48907-9087-4ccc-8b39-a5e6c32a95d2,1796085631117/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C254%2C3051%2C1716%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Government of Canada introduces legislation to establish Digital Transformation Canada</title>
+      <link>https://www.canada.ca/en/shared-services/news/2026/11/government-of-canada-introduces-legislation-to-establish-digital-transformation-canada.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/shared-services/news/2026/11/government-of-canada-introduces-legislation-to-establish-digital-transformation-canada.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:59:08 GMT</pubDate>
+      <author>Shared Services Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Canadians expect government services to keep pace with changing technology.  They deserve services that are safe, efficient, and easy to use. With unprecedented technological change, geopolitical volatility, and the imperative to grow our collective prosperity, the federal government needs to be mor...</description>
+    </item>
+    <item>
+      <title>Backgrounder on the Digital Transformation Canada Act</title>
+      <link>https://www.canada.ca/en/shared-services/news/2026/11/backgrounder-on-the-digital-transformation-canada-act.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/shared-services/news/2026/11/backgrounder-on-the-digital-transformation-canada-act.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:59:03 GMT</pubDate>
+      <author>Shared Services Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>If adopted, the Digital Transformation Canada Act would establish a unified legislative foundation for digital transformation across the Government of Canada. It would bring together key authorities for digital services, technology, procurement and standards-setting currently distributed across seve...</description>
+    </item>
+    <item>
+      <title>Energy minister pitches Trump administration on Canada's abundance of resources</title>
+      <link>https://www.cbc.ca/news/politics/trump-energy-canada-hodgson-9.7442142?cmp=rss</link>
+      <guid isPermaLink="false">9.7442142</guid>
+      <pubDate>Mon, 30 Nov 2026 20:57:22 GMT</pubDate>
+      <author>Mike Crawley</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/4ac99096-5a49-43e0-8622-1edc025a540f,1796072203665/full/max/0/default.jpg?im=Crop%2Crect%3D%28100%2C10%2C1711%2C962%29%3B</story_image>
+      <description>Canada's energy minister is in Washington to renew his pitch to key Trump administration officials that the U.S. benefits from his country's abundant supply of oil, potash, uranium and other natural resources.</description>
+    </item>
+    <item>
+      <title>Space-to-Earth event in Winnipeg with CSA astronaut Joshua Kutryk</title>
+      <link>https://www.canada.ca/en/space-agency/news/2026/11/space-to-earth-event-in-winnipeg-with-csa-astronaut-joshua-kutryk.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/space-agency/news/2026/11/space-to-earth-event-in-winnipeg-with-csa-astronaut-joshua-kutryk.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:52:27 GMT</pubDate>
+      <author>Canadian Space Agency</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>On December 2, Canadian Space Agency (CSA) astronaut Colonel Joshua Kutryk will address over 700 elementary and middle school students from aboard the International Space Station during a live space-to-Earth connection, organized in collaboration with Let’s Talk Science. The Honourable Anita R. Nevi...</description>
+    </item>
+    <item>
+      <title>Strike avoided for now as Canadian North flight attendants reach early agreement</title>
+      <link>https://www.aptnnews.ca/national-news/strike-avoided-for-now-as-canadian-north-flight-attendants-reach-early-agreement/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=298902</guid>
+      <pubDate>Mon, 30 Nov 2026 20:40:07 GMT</pubDate>
+      <author>Local Journalism Initiative</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>Canadian North flight attendants have reached a tentative deal with the airline, avoiding a strike...
+The post Strike avoided for now as Canadian North flight attendants reach early agreement appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>Star Wars: Starfighter trailer features Ryan Gosling, ships, sabers and plenty of speed</title>
+      <link>https://www.cbc.ca/news/entertainment/ryan-gosling-star-wars-9.7442155?cmp=rss</link>
+      <guid isPermaLink="false">9.7442155</guid>
+      <pubDate>Mon, 30 Nov 2026 20:38:56 GMT</pubDate>
+      <author>Philip Drost</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/ea8b0540-1acd-4d0e-8136-7eb6997aa8ff,1796064636110/full/max/0/default.jpg?im=Crop%2Crect%3D%2861%2C0%2C1797%2C1010%29%3B</story_image>
+      <description>Is Ryan Gosling playing a former Jedi? Does he have a connection to the Galactic Empire that ruled the original Star Wars trilogy?Whatever the case, the first look at Gosling in the teaser trailer for Star Wars: Starfighter raises significantly more questions.</description>
+    </item>
+    <item>
+      <title>Exonerated, Madu Blames ‘Wicked Conspiracy Against Me’</title>
+      <link>https://thetyee.ca/News/2026/11/30/Exonerated-Madu-Blames-Wicked-Conspiracy-Against-Me/</link>
+      <guid isPermaLink="false">https://thetyee.ca/News/2026/11/30/Exonerated-Madu-Blames-Wicked-Conspiracy-Against-Me/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:30:00 GMT</pubDate>
+      <author>Charles Rusnell</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/News/2026/11/30/RusnellMaduMain.jpg</story_image>
+      <description>Alberta’s former justice minister was fired. Last week a law society misconduct conviction was nixed.</description>
+    </item>
+    <item>
+      <title>Seizure of contraband and unauthorized items at Donnacona Institution</title>
+      <link>https://www.canada.ca/en/correctional-service/news/2026/11/seizure-of-contraband-and-unauthorized-items-at-donnacona-institution1.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/correctional-service/news/2026/11/seizure-of-contraband-and-unauthorized-items-at-donnacona-institution1.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:23:57 GMT</pubDate>
+      <author>Correctional Service Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>On November 22, 2026, as a result of the vigilance of staff members, contraband and unauthorized items were seized at Donnacona Institution, a maximum security federal institution.</description>
+    </item>
+    <item>
+      <title>Federal investment helps Alberta businesses improve productivity and increase market reach</title>
+      <link>https://www.canada.ca/en/prairies-economic-development/news/2026/11/federal-investment-helps-alberta-businesses-improve-productivity-and-increase-market-reach0.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/prairies-economic-development/news/2026/11/federal-investment-helps-alberta-businesses-improve-productivity-and-increase-market-reach0.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:17:17 GMT</pubDate>
+      <author>Prairies Economic Development Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Minister Olszewski announces support through PrairiesCan’s Business Scale-up and Productivity program for six businesses in Edmonton and surrounding communities</description>
+    </item>
+    <item>
+      <title>Backgrounder: Federal investment helps Alberta businesses improve productivity and increase market reach</title>
+      <link>https://www.canada.ca/en/prairies-economic-development/news/2026/11/federal-investment-helps-alberta-businesses-improve-productivity-and-increase-market-reach.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/prairies-economic-development/news/2026/11/federal-investment-helps-alberta-businesses-improve-productivity-and-increase-market-reach.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:17:06 GMT</pubDate>
+      <author>Prairies Economic Development Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Funding supports six high-growth businesses, including a food manufacturer, a pipeline inspection company, a sustainable packaging enterprise and others to achieve tangible outcomes.</description>
+    </item>
+    <item>
+      <title>‘Beyond time’: Ottawa lists Mackenzie Valley Highway as project of national interest</title>
+      <link>https://www.aptnnews.ca/national-news/beyond-time-ottawa-lists-mackenzie-valley-highway-as-project-of-national-interest/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=298882</guid>
+      <pubDate>Mon, 30 Nov 2026 20:08:17 GMT</pubDate>
+      <author>The Canadian Press</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>The federal government on Friday prioritized construction of a critical road in the Northwest Territories...
+The post ‘Beyond time’: Ottawa lists Mackenzie Valley Highway as project of national interest appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>En entretien : l’honorable Mandy Gull-Masty</title>
+      <link>https://www.aptnnews.ca/reportages/en-entretien-lhonorable-mandy-gull-masty/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=298897</guid>
+      <pubDate>Mon, 30 Nov 2026 19:34:59 GMT</pubDate>
+      <author>Kim Sullivan</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>Cela fait maintenant un an que Mandy Gull-Masty tient le rôle de la ministre fédérale...
+The post En entretien : l’honorable Mandy Gull-Masty appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>Survivants de Louvicourt: le juge a tranché</title>
+      <link>https://www.aptnnews.ca/reportages/survivants-de-louvicourt-le-juge-a-tranche/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=298894</guid>
+      <pubDate>Mon, 30 Nov 2026 19:32:02 GMT</pubDate>
+      <author>Stéphanie de Sève</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>Le juge de la cour supérieure du Québec a tranché dans la cause opposant les...
+The post Survivants de Louvicourt: le juge a tranché appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>The Honourable Tim Hodgson, Minister of Energy and Natural Resources: “Canada’s New Forest Sector Strategy”</title>
+      <link>https://www.canada.ca/en/natural-resources-canada/news/2026/11/the-honourable-tim-hodgson-minister-of-energy-and-natural-resources-canadas-new-forest-sector-strategy.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/natural-resources-canada/news/2026/11/the-honourable-tim-hodgson-minister-of-energy-and-natural-resources-canadas-new-forest-sector-strategy.html</guid>
+      <pubDate>Mon, 30 Nov 2026 19:08:00 GMT</pubDate>
+      <author>Natural Resources Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The question is not whether Canada’s forest sector has a future. The question is whether we’re going to do away with old-fashioned, band-aid solutions and, instead, forge a bold path forward and invest in a real, competitive, collaborative future. Today, we’re answering that question by releasing ou...</description>
+    </item>
+    <item>
+      <title>Canada Gazette - Part I, November 30, 2026, volume 160, extra number 9</title>
+      <link>https://gazette.gc.ca/rp-pr/p1/2026/2026-11-30-x9/html/extra9-eng.html</link>
+      <guid isPermaLink="false">https://gazette.gc.ca/rp-pr/p1/2026/2026-11-30-x9/html/extra9-eng.html</guid>
+      <pubDate>Mon, 30 Nov 2026 19:00:00 GMT</pubDate>
+      <author>Notices &amp; Proposed Regulations</author>
+      <source_id>canada_gazette_part_1</source_id>
+      <source_name>Canada Gazette — I: Notices &amp; Proposed Regulations</source_name>
+      <source_icon>https://gazette.gc.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.canada.ca/content/dam/pspc-spac/images/services/infrastructure-buildings/parliamentary-precinct/bblthq-lbrry5.jpg</story_image>
+      <description>The Canada Gazette, Part I, consists of a weekly issue, published every Saturday; a quarterly index, published every three months; and extra editions, published only when required under special circumstances or by legal requirements on any other day than Saturday....</description>
+    </item>
+    <item>
+      <title>$24M grant will fund research into Indigenous community-led sexual health</title>
+      <link>https://www.cbc.ca/news/indigenous/24m-grant-will-fund-research-into-indigenous-community-led-sexual-health-9.7430226?cmp=rss</link>
+      <guid isPermaLink="false">9.7430226</guid>
+      <pubDate>Mon, 30 Nov 2026 18:47:54 GMT</pubDate>
+      <author>Gregory Conway</author>
+      <source_id>cbc_indigenous</source_id>
+      <source_name>CBC | Indigenous</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/f3f5ce09-8327-4422-adcf-ed10f8196b15,1796065512752/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1800%2C1012%29%3B</story_image>
+      <description>A $24 million project aims to create 12 "cultural nests" in Indigenous communities across the country, able to take control of their own care and research in sexual health.</description>
+    </item>
+    <item>
+      <title>Canadian vitamin maker Jamieson Wellness sold to Tokyo-based global conglomerate</title>
+      <link>https://www.cbc.ca/news/canada/windsor/canadian-vitamins-supplements-jamieson-windsor-wellness-japan-kirin-9.7442017?cmp=rss</link>
+      <guid isPermaLink="false">9.7442017</guid>
+      <pubDate>Mon, 30 Nov 2026 18:21:51 GMT</pubDate>
+      <author>Bob Becken, Kathleen Saylors</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/6443e4c2-af11-49ed-91a9-5f93e65d1643,1796062841424/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C145%2C2768%2C1557%29%3B</story_image>
+      <description>Vitamin maker Jamieson Wellness is looking to a new chapter in its 104-year-old history. The company, which is headquartered in Toronto and has some 350 employees at its main manufacturing facility in Windsor, Ont., has officially been sold to Tokyo-based Kirin Holdings.</description>
+    </item>
+    <item>
+      <title>Minister Champagne signs the Articles of Agreement to establish the DSRB and strengthens economic ties with Europe</title>
+      <link>https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html</guid>
+      <pubDate>Mon, 30 Nov 2026 18:03:37 GMT</pubDate>
+      <author>Department of Finance Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>In an increasingly uncertain and divided world, Canada is bringing like-minded partners together to mobilize capital for collective security. It is leading the establishment of the Defence, Security and Resilience Bank (DSRB), a new multilateral financial institution that will unlock long-term publi...</description>
+    </item>
+    <item>
+      <title>Quebec Court of Appeal rules MNAs can begin session without swearing oath to King</title>
+      <link>https://www.cbc.ca/news/canada/montreal/livestory/oath-to-king-quebec-appeal-court-national-assembly-mnas-9.7439998?cmp=rss</link>
+      <guid isPermaLink="false">9.7439998</guid>
+      <pubDate>Mon, 30 Nov 2026 18:00:49 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/0af52f58-97f3-414c-8f23-8b15859ffad2,1795828212248/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C4000%2C2250%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Indigenous filmmakers Taika Waititi and Warwick Thornton team up with Movember</title>
+      <link>https://www.cbc.ca/news/indigenous/movember-indigenous-mental-health-canada-9.7439476?cmp=rss</link>
+      <guid isPermaLink="false">9.7439476</guid>
+      <pubDate>Mon, 30 Nov 2026 17:51:23 GMT</pubDate>
+      <author>Candace Maracle</author>
+      <source_id>cbc_indigenous</source_id>
+      <source_name>CBC | Indigenous</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/ab904125-fa4f-407b-b5cb-3de56cc641f8,1796061128238/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C217%2C1080%2C607%29%3B</story_image>
+      <description>Indigenous filmmakers Taika Waititi and Warwick Thornton shaved off their beards and moustaches this month for Movember, to raise awareness about the disproportionate rates of psychological distress, suicide, and chronic disease among Indigenous boys and men.</description>
+    </item>
+    <item>
+      <title>Canada Border Services Agency launches new operational vessel in Saint John, New Brunswick</title>
+      <link>https://www.canada.ca/en/border-services-agency/news/2026/11/canada-border-services-agency-launches-new-operational-vessel-in-saint-john-new-brunswick.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/border-services-agency/news/2026/11/canada-border-services-agency-launches-new-operational-vessel-in-saint-john-new-brunswick.html</guid>
+      <pubDate>Mon, 30 Nov 2026 17:22:41 GMT</pubDate>
+      <author>Canada Border Services Agency</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Canada Border Services Agency launches new operational vessel in Saint John, New Brunswick</description>
+    </item>
+    <item>
+      <title>Far right's success in Spanish election shows fascist taboo no longer exists</title>
+      <link>https://www.cbc.ca/news/world/spain-election-analysis-9.7441755?cmp=rss</link>
+      <guid isPermaLink="false">9.7441965</guid>
+      <pubDate>Mon, 30 Nov 2026 17:21:14 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/babf5911-e587-4a78-a645-d54d3e106a8d,1796060054773/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C64%2C5500%2C3093%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Health System Impact Embedded Early Career Researcher Award</title>
+      <link>https://www.canada.ca/en/institutes-health-research/news/2026/10/health-system-impact-embedded-early-career-researcher-award.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/institutes-health-research/news/2026/10/health-system-impact-embedded-early-career-researcher-award.html</guid>
+      <pubDate>Mon, 30 Nov 2026 17:03:45 GMT</pubDate>
+      <author>Canadian Institutes of Health Research</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Health System Impact Embedded Early Career Researcher Award is a biennial award, with the inaugural launch in 2024. In 2026, 20 research projects were funded with a total investment of $16 million over four years. Each researcher will receive $800,000 over four years, including $400,000 from the...</description>
+    </item>
+    <item>
+      <title>Government of Canada supports the next generation of researchers tackling health system challenges</title>
+      <link>https://www.canada.ca/en/institutes-health-research/news/2026/10/government-of-canada-supports-the-next-generation-of-researchers-tackling-health-system-challenges.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/institutes-health-research/news/2026/10/government-of-canada-supports-the-next-generation-of-researchers-tackling-health-system-challenges.html</guid>
+      <pubDate>Mon, 30 Nov 2026 17:03:32 GMT</pubDate>
+      <author>Canadian Institutes of Health Research</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Canada’s health care system is strongest when research is connected to the challenges faced by patients, providers and health organizations, and when evidence is used to improve care. The Government of Canada is investing in the next generation of health researchers, giving them opportunities to wor...</description>
+    </item>
+    <item>
+      <title>Minister MacDonald launches $50-million Agricultural Clean Technology Program intake to help producers across Canada adopt clean technology and reduce emissions</title>
+      <link>https://www.canada.ca/en/agriculture-agri-food/news/2026/11/minister-macdonald-launches-50-million-agricultural-clean-technology-program-intake-to-help-producers-across-canada-adopt-clean-technology-and-redu.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/agriculture-agri-food/news/2026/11/minister-macdonald-launches-50-million-agricultural-clean-technology-program-intake-to-help-producers-across-canada-adopt-clean-technology-and-redu.html</guid>
+      <pubDate>Mon, 30 Nov 2026 16:26:30 GMT</pubDate>
+      <author>Agriculture and Agri-Food Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Canada’s agricultural producers and agri-businesses play a vital role in ensuring a reliable food supply for Canadians, while facing increasing pressure to manage costs and reduce environmental impact. That is why the Government of Canada continues to invest in clean technology to improve energy eff...</description>
+    </item>
     <item>
       <title>Joint Declaration on the Defence, Security and Resilience Bank</title>
       <link>https://www.canada.ca/en/department-finance/news/2026/11/joint-declaration-on-the-defence-security-and-resilience-bank.html</link>
@@ -198,6 +755,18 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/b98bf526-57b4-446d-9f8d-bb27ea7a3978,1796034114193/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C498%2C5712%2C3213%29%3B</story_image>
       <description>Seniors in a Sydney, N.S., apartment building face months without a working elevator, with a full replacement potentially delayed until August 2027.</description>
+    </item>
+    <item>
+      <title>As this navy veteran died, his family says mice were crawling around his hospital room</title>
+      <link>https://www.cbc.ca/news/canada/nova-scotia/navy-veterans-family-furious-about-mice-at-camp-hill-9.7439265?cmp=rss</link>
+      <guid isPermaLink="false">9.7439265</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
+      <author>Carolyn Ray</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d9857dab-542c-4d4d-9f99-ca66fb55ea32,1795807783846/full/max/0/default.jpg?im=Crop%2Crect%3D%2872%2C38%2C838%2C471%29%3B</story_image>
+      <description>Nine months after navy veteran Ronald Murphy died at Camp Hill in the QEII, his son remains angry about conditions during his final days, saying the family dealt with mice around the room and bedding while holding vigil.</description>
     </item>
     <item>
       <title>Bus on school trip plunges into Myanmar ravine, killing 24 students and staff</title>
