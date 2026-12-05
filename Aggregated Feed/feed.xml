@@ -5,7 +5,7 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 05 Dec 2026 01:11:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:00:32 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Canada Gazette - Part I, December 5, 2026, volume 160, number 49</title>
@@ -18,6 +18,115 @@
       <source_icon>https://gazette.gc.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.canada.ca/content/dam/pspc-spac/images/services/infrastructure-buildings/parliamentary-precinct/bblthq-lbrry5.jpg</story_image>
       <description>The Canada Gazette, Part I, consists of a weekly issue, published every Saturday; a quarterly index, published every three months; and extra editions, published only when required under special circumstances or by legal requirements on any other day than Saturday....</description>
+    </item>
+    <item>
+      <title>Canada's big banks say they're boosting cyber defences as AI hacking risk rises</title>
+      <link>https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487?cmp=rss</link>
+      <guid isPermaLink="false">9.7448487</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Jeff Lagerquist</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/b3ad18fa-ed65-4a3a-a184-c9ac900ebda1,1796407099217/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B</story_image>
+      <description>Some of Canada's biggest banks are attempting to reassure clients amid a wave of hacking attacks on governments and companies by touting their strong cybersecurity defences.</description>
+    </item>
+    <item>
+      <title>Can you find romance with a chatbot? Maybe, but you'll still feel lonely offline, study suggests</title>
+      <link>https://www.cbc.ca/news/health/ai-vs-human-relationships-study-9.7445004?cmp=rss</link>
+      <guid isPermaLink="false">9.7445004</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Sarah Petz</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/74865105-1b72-4136-911e-9050908843bb,1796325141534/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B</story_image>
+      <description>As turning to AI for companionship becomes more common, a recent study out of the University of Michigan suggests that people in relationships with chatbots can feel just as connected to their digital partners as those in human relationships, yet are more likely to feel lonely.</description>
+    </item>
+    <item>
+      <title>Is C-39 a test of the trust Canadians have placed in Mark Carney?</title>
+      <link>https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss</link>
+      <guid isPermaLink="false">9.7448906</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Aaron Wherry</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B</story_image>
+      <description>A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as Bill C-39 approached passage in the House this week might be a sign that Carney is testing the limits of that leeway.</description>
+    </item>
+    <item>
+      <title>Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026</title>
+      <link>https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss</link>
+      <guid isPermaLink="false">9.7449404</guid>
+      <pubDate>Sat, 05 Dec 2026 06:02:12 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/f3e0de07-1eab-4e53-99de-154c13d2e3ee,1796423364759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C1000%2C562%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Eurovision Canada: Here's who voters chose to represent the country</title>
+      <link>https://www.cbc.ca/news/entertainment/eurovision-song-contest-canada-talk-9.7448488?cmp=rss</link>
+      <guid isPermaLink="false">9.7448488</guid>
+      <pubDate>Sat, 05 Dec 2026 03:30:00 GMT</pubDate>
+      <author>Helen Surgenor</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/f66228c8-660a-40e2-ac2a-0b4cb9d0a225,1796402524491/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C8274%2C4654%29%3B</story_image>
+      <description>In an online vote, Canadians from coast-to-coast have chosen Talk as the country's first-ever representative at the Eurovision Song Contest.</description>
+    </item>
+    <item>
+      <title>Chiefs organization says Manitoba’s takeover of largest child welfare service heading to court</title>
+      <link>https://www.aptnnews.ca/national-news/chiefs-organization-says-manitobas-takeover-of-largest-child-welfare-service-heading-to-court/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=299232</guid>
+      <pubDate>Sat, 05 Dec 2026 03:18:15 GMT</pubDate>
+      <author>Dennis Ward</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>The Southern Chiefs’ Organization (SCO) says it plans on challenging Manitoba’s decision to appoint an...
+The post Chiefs organization says Manitoba’s takeover of largest child welfare service heading to court appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>New Additions to Reserve Policy will help unlock opportunities for First Nations growth and economic development</title>
+      <link>https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2026/12/new-additions-to-reserve-policy-will-help-unlock-opportunities-for-first-nations-growth-and-economic-development.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2026/12/new-additions-to-reserve-policy-will-help-unlock-opportunities-for-first-nations-growth-and-economic-development.html</guid>
+      <pubDate>Sat, 05 Dec 2026 02:18:19 GMT</pubDate>
+      <author>Crown-Indigenous Relations and Northern Affairs Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Today, Crown-Indigenous Relations and Northern Affairs Canada (CIRNAC) and Indigenous Services Canada (ISC) launched a new Additions to Reserve (ATR) policy, providing a more efficient and predictable path for First Nations to add lands to their reserves.</description>
+    </item>
+    <item>
+      <title>Amber Alert ended after 2 girls last seen in Hamilton, Ont., found</title>
+      <link>https://www.cbc.ca/news/canada/toronto/opp-amber-alert-december-9.7449322?cmp=rss</link>
+      <guid isPermaLink="false">9.7449322</guid>
+      <pubDate>Sat, 05 Dec 2026 02:00:00 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1.7188396,1714416789000/full/max/0/default.jpg?im=Crop%2Crect%3D%28238%2C638%2C5513%2C3101%29%3B</story_image>
+      <description>An Amber Alert issued on Friday for two girls last seen in Hamilton, Ont. has ended after the two girls were located safely, according to Hamilton police.</description>
+    </item>
+    <item>
+      <title>Trump signs order renaming California national forest after John Wayne</title>
+      <link>https://www.cbc.ca/news/world/trump-california-forest-john-wayne-9.7449285?cmp=rss</link>
+      <guid isPermaLink="false">9.7449285</guid>
+      <pubDate>Sat, 05 Dec 2026 01:50:00 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/20986d38-f870-4bc3-a331-102f41368e9e,1796434528683/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C3054%2C1717%29%3B</story_image>
+      <description>U.S. President Donald Trump signed an executive order renaming San Bernardino National Forest, east of Los Angeles, to the John Wayne National Forest. The move comes after a southern California county voted to drop the late movie star's name from its airport over past racist comments.</description>
     </item>
     <item>
       <title>Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026</title>
@@ -627,7 +736,7 @@ The post Canada, N.L. responsible for system that led to Innu kids’ deaths in 
       <description>The U.S. law firm representing the family of Hamilton-born NHL prospect Matthew Mayich has signed a notice of claim against the Arizona university where he collapsed during a workout. The notice is a precursor to litigation.</description>
     </item>
     <item>
-      <title>Canadian plane allegedly used in Cuban flyover dropping pamphlets calling for freedom</title>
+      <title>Canadian at helm of small plane that flew over Havana, then to Florida</title>
       <link>https://www.cbc.ca/news/world/cuba-us-relations-flyovers-9.7448240?cmp=rss</link>
       <guid isPermaLink="false">9.7448240</guid>
       <pubDate>Fri, 04 Dec 2026 17:00:54 GMT</pubDate>
@@ -636,7 +745,7 @@ The post Canada, N.L. responsible for system that led to Innu kids’ deaths in 
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/19eff6f9-a4e2-4c9c-8006-d08ba9271b23,1796421238597/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C500%2C1178%2C662%29%3B</story_image>
-      <description>EDITED [title, summary] A small plane flew over Havana on Friday morning dropping leaflets calling for the "independence of the Cuban people" in what authorities condemned as a violation of the island's airspace, with what appeared to be a Cuban military jet zooming low overhead shortly after.</description>
+      <description>EDITED [title, summary] A Canadian pilot made an emergency landing in the Florida Keys on Friday — with his dog in tow — after he had already flown over Havana, reportedly dropping leaflets over the Cuban capital.</description>
     </item>
     <item>
       <title>Build Canada Homes supports Edmonton's largest Indigenous-led affordable housing developments</title>
@@ -1216,7 +1325,7 @@ The post AFN regional chief for B.C. says Carney’s Bill C-39 is Conservative l
       <description>As Canadian businesses navigate economic uncertainty, shifting trade relationships and rapid technological change, supporting entrepreneurs here at home is essential to building a stronger and more resilient economy.</description>
     </item>
     <item>
-      <title>Carney says he sees a potential 'landing zone' for a trade deal with Trump</title>
+      <title>Canada woos state politicians with Disneyland diplomacy</title>
       <link>https://www.cbc.ca/news/politics/trump-carney-tariff-landing-zone-9.7447297?cmp=rss</link>
       <guid isPermaLink="false">9.7447304</guid>
       <pubDate>Thu, 03 Dec 2026 22:55:33 GMT</pubDate>
@@ -1224,8 +1333,8 @@ The post AFN regional chief for B.C. says Carney’s Bill C-39 is Conservative l
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/4267d841-ca9d-4715-8fea-a58f92ab20a2,1796335005985/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
-      <description />
+      <story_image>https://i.cbc.ca/ais/caff8ebb-42f8-444a-b6f3-60e9c431f58e,1796447218431/full/max/0/default.jpg?im=Crop%2Crect%3D%28221%2C245%2C5275%2C2967%29%3B</story_image>
+      <description>EDITED [title] </description>
     </item>
     <item>
       <title>Liberals’ controversial Bill C-39 passes final vote in the House</title>
@@ -27667,6 +27776,18 @@ The post The Rise and Potential Fall of Doug Ford appeared first on The Breach.<
       <source_icon>https://www.canada.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.cer-rec.gc.ca/en/about/who-we-are-what-we-do/organization-structure/indigenous-advisory-committee/canada-energy-regulator-indigenous-advisory-committee-progress-impact-report/2024/images/coverimage.jpg</story_image>
       <description>The Government of Canada, through CanNor, is providing up to $1,982,199 to four Indigenous-led projects that will help expand business operations and empower Indigenous youth.</description>
+    </item>
+    <item>
+      <title>How a former flight attendant posing as a pilot got free flights for years — and finally got caught</title>
+      <link>https://www.cbc.ca/news/world/dallas-pokornik-guilty-plea-9.7301711?cmp=rss</link>
+      <guid isPermaLink="false">9.7301711</guid>
+      <pubDate>Mon, 10 Aug 2026 16:11:30 GMT</pubDate>
+      <author>Thomas Daigle</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/3d808090-792f-4c11-af53-fe240a163b22,1786378105646/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C259%2C720%2C405%29%3B</story_image>
+      <description>A former flight attendant from Toronto has pleaded guilty in U.S. federal court in connection with a fraud scheme reminiscent of the 2002 Steven Spielberg film, Catch Me If You Can. Dallas Pokornik used fake identification to pose as a pilot and get hundreds of free flights.</description>
     </item>
     <item>
       <title>Canada Gazette - Part I, August 8, 2026, volume 160, number 32</title>
