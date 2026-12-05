@@ -5,8 +5,20 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:00:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:47:58 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648?cmp=rss</link>
+      <guid isPermaLink="false">9.7449648</guid>
+      <pubDate>Sat, 05 Dec 2026 20:01:09 GMT</pubDate>
+      <author>Arden McLeod</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B</story_image>
+      <description>A U.S. federal judge in the Tumbler Ridge mass-shooting lawsuits has rejected OpenAI’s request to keep ChatGPT communications with the shooter, Jesse Van Rootselaar, confidential.</description>
+    </item>
     <item>
       <title>Canada Gazette - Part I, December 5, 2026, volume 160, number 49</title>
       <link>https://gazette.gc.ca/rp-pr/p1/2026/2026-12-05/html/index-eng.html</link>
@@ -18,6 +30,126 @@
       <source_icon>https://gazette.gc.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.canada.ca/content/dam/pspc-spac/images/services/infrastructure-buildings/parliamentary-precinct/bblthq-lbrry5.jpg</story_image>
       <description>The Canada Gazette, Part I, consists of a weekly issue, published every Saturday; a quarterly index, published every three months; and extra editions, published only when required under special circumstances or by legal requirements on any other day than Saturday....</description>
+    </item>
+    <item>
+      <title>U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13</title>
+      <link>https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss</link>
+      <guid isPermaLink="false">9.7449612</guid>
+      <pubDate>Sat, 05 Dec 2026 18:33:26 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/cafd27b8-457b-4a26-b53c-b10d089ce7a0,1796498582074/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4286%2C2410%29%3B</story_image>
+      <description>Former U.S. army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan.</description>
+    </item>
+    <item>
+      <title>Canadians win 1st-ever world title in women's wheelchair rugby</title>
+      <link>https://www.cbc.ca/sports/paralympics/women-s-world-rugby-championship-gold-canada-9.7449588?cmp=rss</link>
+      <guid isPermaLink="false">9.7449588</guid>
+      <pubDate>Sat, 05 Dec 2026 17:51:38 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/646de9cc-b91a-4671-95a0-98cd78726ae1,1796493057541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7193%2C4046%29%3B</story_image>
+      <description>Canada captured gold at the inaugural women’s wheelchair rugby world championships on Saturday in Paris. The team scored a thrilling 52-43 victory over Great Britain in the Newman Cup final to become the first-ever women's wheelchair rugby world champions.</description>
+    </item>
+    <item>
+      <title>Carney to be awarded prestigious European prize for advancing continental unity</title>
+      <link>https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss</link>
+      <guid isPermaLink="false">9.7449508</guid>
+      <pubDate>Sat, 05 Dec 2026 15:30:43 GMT</pubDate>
+      <author>Benjamin Lopez Steven</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/dc657ac9-847c-44b1-8489-62eee29c2a4b,1796481471890/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C5978%2C3362%29%3B</story_image>
+      <description>Prime Minister Mark Carney has been announced as the 2027 Charlemagne Prize winner — a prestigious award meant to honour people who have made significant contributions to European unity — as he pushes for deeper Canada-EU ties.</description>
+    </item>
+    <item>
+      <title>Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials</title>
+      <link>https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456?cmp=rss</link>
+      <guid isPermaLink="false">9.7449456</guid>
+      <pubDate>Sat, 05 Dec 2026 14:01:18 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/16b63aff-3cfd-4e88-9b8b-75fb20c64b2b,1796480065897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C308%2C1480%2C832%29%3B</story_image>
+      <description>Separatist militants in southwest Pakistan attacked Canadian company Barrick Mining's Reko Diq copper-gold mine project and took dozens of hostages, including foreign nationals, authorities said on Saturday. It's the latest setback to the South Asian nation's efforts to seek international investment...</description>
+    </item>
+    <item>
+      <title>‘What equity looks like’: Toronto program teaches ICU staff to care for textured hair</title>
+      <link>https://www.cbc.ca/news/health/inclusive-hair-care-black-health-icu-9.7447334?cmp=rss</link>
+      <guid isPermaLink="false">9.7447334</guid>
+      <pubDate>Sat, 05 Dec 2026 13:37:21 GMT</pubDate>
+      <author>Milla Ewart</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/b401666d-4137-4a81-9b39-b22694608b28,1796338415527/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C188%2C1170%2C658%29%3B</story_image>
+      <description>Dannah Shillingford started an inclusive hair-care initiative out of Toronto General Hospital, teaching ICU staff how to care for textured hair after finding no suitable supplies to help a Black patient. Along with similar projects growing in other hospital networks, experts say it’s a way to improv...</description>
+    </item>
+    <item>
+      <title>Manitoba premier polls as most popular in Canada; Alberta’s leader is least loved</title>
+      <link>https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873?cmp=rss</link>
+      <guid isPermaLink="false">9.7448873</guid>
+      <pubDate>Sat, 05 Dec 2026 13:00:00 GMT</pubDate>
+      <author>Emily Williams</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/38c25596-5efe-4b7f-94c2-364b1ba08e79,1796418281353/full/max/0/default.jpg?im=Crop%2Crect%3D%281576%2C700%2C4297%2C2417%29%3B</story_image>
+      <description>Manitoba’s Wab Kinew is the most popular premier in Canada — even among Albertans. And Danielle Smith is at the bottom of the list, a new poll from Pollara suggests.</description>
+    </item>
+    <item>
+      <title>Secretary of State van Koeverden to announce strengthened support for Canadian Deaf Sports Association</title>
+      <link>https://www.canada.ca/en/canadian-heritage/news/2026/12/secretary-of-state-van-koeverden-to-announce-strengthened-support-for-canadian-deaf-sports-association.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/canadian-heritage/news/2026/12/secretary-of-state-van-koeverden-to-announce-strengthened-support-for-canadian-deaf-sports-association.html</guid>
+      <pubDate>Sat, 05 Dec 2026 13:00:00 GMT</pubDate>
+      <author>Canadian Heritage</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Team Canada is preparing to compete at the 21st Winter Deaflympics, taking place from January 15 to 24, 2027 in Innsbruck, Seefeld and Tyrol, Austria.</description>
+    </item>
+    <item>
+      <title>A year into Alberta limiting transgender athletes, there have been no eligibility challenges</title>
+      <link>https://www.cbc.ca/news/canada/calgary/alberta-law-limiting-transgender-athletes-9.7445128?cmp=rss</link>
+      <guid isPermaLink="false">9.7445128</guid>
+      <pubDate>Sat, 05 Dec 2026 11:00:00 GMT</pubDate>
+      <author>Alex Boyd</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/f7cf77f0-7288-4cf3-a414-5adecdcf7463,1796326716135/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>Alberta’s new rules prohibit the participation of transgender women and girls older than 12 in women’s amateur sports divisions. To fans of the law, the absence of complaints means the rules are working. But to some athletes, the loss of community has been devastating.</description>
+    </item>
+    <item>
+      <title>'History was made because of my son,' says father of Innu boy whose death prompted inquiry</title>
+      <link>https://www.cbc.ca/news/canada/newfoundland-labrador/thunderheart-tshakapesh-simeon-ruby-inquiry-report-released-9.7449323?cmp=rss</link>
+      <guid isPermaLink="false">9.7449323</guid>
+      <pubDate>Sat, 05 Dec 2026 09:30:00 GMT</pubDate>
+      <author>Ryan Cooke</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1.4149687,1507191937000/full/max/0/default.jpg?im=Crop%2Crect%3D%2826%2C9%2C514%2C289%29%3B</story_image>
+      <description>Thunderheart Tshakapesh's death prompted a promise for a public inquiry in 2017. Nearly a decade later, his family hopes the release of the inquiry report will lead to life-saving changes for other families involved in the child protection system.</description>
+    </item>
+    <item>
+      <title>He survived the Humboldt Broncos crash. Now, he's helping para athletes thrive</title>
+      <link>https://www.cbc.ca/news/canada/newfoundland-labrador/dahlgren-humboldt-broncos-para-cup-9.7447883?cmp=rss</link>
+      <guid isPermaLink="false">9.7447883</guid>
+      <pubDate>Sat, 05 Dec 2026 09:30:00 GMT</pubDate>
+      <author>Alex Kennedy</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/5a5d46f5-8672-481a-a3bb-3a062dcdfa14,1796402676239/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>Kaleb Dahlgren remains in the hockey world in a different way. He works as a sports specialist chiropractor, and is part of the medical team at the 2026 Para Cup.</description>
     </item>
     <item>
       <title>Canada's big banks say they're boosting cyber defences as AI hacking risk rises</title>
@@ -54,6 +186,42 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B</story_image>
       <description>A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as Bill C-39 approached passage in the House this week might be a sign that Carney is testing the limits of that leeway.</description>
+    </item>
+    <item>
+      <title>Hallmark holiday movie report card: Rating 2026's festive rom-coms</title>
+      <link>https://www.cbc.ca/news/entertainment/hallmark-holiday-romance-rom-com-roundup-9.7446305?cmp=rss</link>
+      <guid isPermaLink="false">9.7446305</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/5056a1a2-e6bb-41af-b41e-27ec8e99d808,1796325662439/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1600%2C900%29%3B</story_image>
+      <description>Cheesy, predictable.... and seasonally satisfying? The CBC News entertainment unit dives into Hallmark's latest Countdown to Christmas lineup and bestows some not-so-scientific ratings and recommendations.</description>
+    </item>
+    <item>
+      <title>Ex-Porter flight attendant ‘ashamed’ after posing as a pilot for 245 free flights</title>
+      <link>https://www.cbc.ca/news/world/pokornik-sentencing-documents-9.7448721?cmp=rss</link>
+      <guid isPermaLink="false">9.7448721</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Thomas Daigle</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a3868120-0d5e-41fe-9ba2-7401a7f3b3fc,1796418734758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim at least 245 free flights around the world, U.S. prosecutors have told a judge. Dallas Pokornik, from Toronto, is set to be sentenced in federal court in Honolulu after pleading guilty to wire fraud.</description>
+    </item>
+    <item>
+      <title>Canada woos state politicians with Disneyland diplomacy</title>
+      <link>https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371?cmp=rss</link>
+      <guid isPermaLink="false">9.7449371</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Mike Crawley</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/caff8ebb-42f8-444a-b6f3-60e9c431f58e,1796447218431/full/max/0/default.jpg?im=Crop%2Crect%3D%28221%2C245%2C5275%2C2967%29%3B</story_image>
+      <description>A brew pub at Disneyland might seem an unlikely location for Canada to try to persuade U.S. politicians that Donald Trump’s tariffs are a bad idea, but on Friday evening, that became the latest front in Ottawa’s charm offensive south of the border.</description>
     </item>
     <item>
       <title>Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026</title>
@@ -163,6 +331,18 @@ The post Chiefs organization says Manitoba’s takeover of largest child welfare
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/58d9973e-5463-4be2-9a04-7d273c99a5da,1780598360409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C7008%2C3942%29%3B</story_image>
       <description>Nearly three years after Brandon Darling accidentally shot his son in the head while hunting coyotes, a judge has granted him a conditional discharge and two years of probation. The boy is now in a wheelchair dealing with severe brain injuries.</description>
+    </item>
+    <item>
+      <title>Trapped whales seem to be 'longing to connect with their family,' researcher says</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/prince-rupert-orcas-trapped-northern-resident-killer-whales-9.7448474?cmp=rss</link>
+      <guid isPermaLink="false">9.7448474</guid>
+      <pubDate>Sat, 05 Dec 2026 00:32:59 GMT</pubDate>
+      <author>Catherine Garrett</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/edcf10dd-65c2-449f-b5f3-b4b242105a61,1796424970437/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C1414%2C795%29%3B</story_image>
+      <description>Extensive rescue efforts for two northern resident killer whales trapped in shallow water near Prince Rupert, B.C., have proven unsuccessful, as officials once again pull back to re-evaluate next steps.</description>
     </item>
     <item>
       <title>Inuit-Crown Partnership Committee leaders advance shared priorities for Inuit Nunangat</title>
@@ -1325,7 +1505,7 @@ The post AFN regional chief for B.C. says Carney’s Bill C-39 is Conservative l
       <description>As Canadian businesses navigate economic uncertainty, shifting trade relationships and rapid technological change, supporting entrepreneurs here at home is essential to building a stronger and more resilient economy.</description>
     </item>
     <item>
-      <title>Canada woos state politicians with Disneyland diplomacy</title>
+      <title>Is C-39 a test of the trust Canadians have placed in Mark Carney?</title>
       <link>https://www.cbc.ca/news/politics/trump-carney-tariff-landing-zone-9.7447297?cmp=rss</link>
       <guid isPermaLink="false">9.7447304</guid>
       <pubDate>Thu, 03 Dec 2026 22:55:33 GMT</pubDate>
@@ -1333,7 +1513,7 @@ The post AFN regional chief for B.C. says Carney’s Bill C-39 is Conservative l
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/caff8ebb-42f8-444a-b6f3-60e9c431f58e,1796447218431/full/max/0/default.jpg?im=Crop%2Crect%3D%28221%2C245%2C5275%2C2967%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/6bba3571-4aca-4e45-adea-4cd53ae10d96,1796497085877/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
@@ -3355,6 +3535,18 @@ The post Algonquin senator’s proposed bill to add warning labels to alcohol pr
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/83bfe477-c107-4f7c-91d2-a139134b0b83,1796059212186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C90%2C1728%2C972%29%3B</story_image>
       <description>Dylan Earis grew up with a fear of dogs, so when his brother brought home Zoey the Pomeranian, he was skeptical. But after worming her way into his heart, she gave him a fresh outlook on life.</description>
+    </item>
+    <item>
+      <title>Why more businesses are offering seniors' deals to people aged 50-plus</title>
+      <link>https://www.cbc.ca/news/canada/seniors-discounts-offers-marketing-9.7442190?cmp=rss</link>
+      <guid isPermaLink="false">9.7442190</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Stephanie Hogan</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/2e884c04-68ae-4b49-b709-c9432e5f741a,1796066653787/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B</story_image>
+      <description>Seems like seniors' discounts and specials are everywhere these days. But you may have noticed a change in who exactly they are targeting. When did 50 become a senior?</description>
     </item>
     <item>
       <title>Disability Activism at the Museum of Vancouver</title>
