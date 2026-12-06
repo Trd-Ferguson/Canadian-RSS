@@ -5,10 +5,154 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:49:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:00:19 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Barrick suspends operations at Pakistan mining project after militant attack</title>
+      <title>F-16 jet went down after 'incorrect targeting' by another U.S. aircraft, military says</title>
+      <link>https://www.cbc.ca/news/world/us-f16-targeted-emergency-ejection-9.7450370?cmp=rss</link>
+      <guid isPermaLink="false">9.7450370</guid>
+      <pubDate>Sun, 06 Dec 2026 21:22:22 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/69145c72-5ba2-40e4-8ade-ac37e982c2ef,1796592096204/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C252%2C4841%2C2723%29%3B</story_image>
+      <description>The U.S. military said Sunday that an F-16 fighter jet went down in the Middle East two days ago after "incorrect targeting" by another American aircraft and that the pilot made an emergency ejection.</description>
+    </item>
+    <item>
+      <title>Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu</title>
+      <link>https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss</link>
+      <guid isPermaLink="false">9.7450272</guid>
+      <pubDate>Sun, 06 Dec 2026 19:27:16 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/ecef7cc3-d316-4e57-9c9f-ba1c944f44e4,1796585320726/full/max/0/default.jpg?im=Crop%2Crect%3D%281343%2C1098%2C7103%2C3995%29%3B</story_image>
+      <description>After weeks of trying to form a coalition to oust Israeli Prime Minister Benjamin Netanyahu, opposition leader Gadi Eisenkot says he has formed a new government for parliament's approval.</description>
+    </item>
+    <item>
+      <title>Interac says AI-assisted 'data security incident' detected, contained</title>
+      <link>https://www.cbc.ca/news/canada/interac-data-security-9.7450260?cmp=rss</link>
+      <guid isPermaLink="false">9.7450260</guid>
+      <pubDate>Sun, 06 Dec 2026 19:26:34 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d62289bb-bd59-422c-b10e-569399c61d33,1796584344401/full/max/0/default.jpg?im=Crop%2Crect%3D%28380%2C398%2C1978%2C1112%29%3B</story_image>
+      <description>Interac said Saturday it detected an AI-assisted "data security incident," but notes it was contained and customer services like debit, e-transfer and verification were not affected.</description>
+    </item>
+    <item>
+      <title>Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre</title>
+      <link>https://www.cbc.ca/news/canada/montreal/polytechnique-commemoration-ceremony-2026-9.7450161?cmp=rss</link>
+      <guid isPermaLink="false">9.7450264</guid>
+      <pubDate>Sun, 06 Dec 2026 19:02:27 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/b428d146-c989-40c6-88a4-8c79cf21788e,1796589889604/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Building Canada Strong through sport: Member of Parliament Michael Ma announces $1.5 million to help Badminton Canada host the 2027 BWF World Championships</title>
+      <link>https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-member-of-parliament-michael-ma-announces-15-million-to-help-badminton-canada-host-the-2027-bwf-world-champion.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-member-of-parliament-michael-ma-announces-15-million-to-help-badminton-canada-host-the-2027-bwf-world-champion.html</guid>
+      <pubDate>Sun, 06 Dec 2026 17:00:00 GMT</pubDate>
+      <author>Canadian Heritage</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Badminton Canada will host the 31st BWF World Championships in Mississauga in July 2027, bringing the sport’s biggest event outside the Olympic Games back to Canada for the first time in more than 40 years.</description>
+    </item>
+    <item>
+      <title>Canada's Armed Forces heading to Rankin Inlet to help with power issues</title>
+      <link>https://www.cbc.ca/news/canada/north/canada-armed-forces-heading-to-rankin-inlet-9.7450117?cmp=rss</link>
+      <guid isPermaLink="false">9.7450117</guid>
+      <pubDate>Sun, 06 Dec 2026 15:39:20 GMT</pubDate>
+      <author>Jessica Davey-Quantick</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/c5df1707-f524-4ff0-9258-c2b0710c64db,1761240063240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B</story_image>
+      <description>Power has been restored in Rankin Inlet, but worries remain. Meanwhile, Chesterfield Inlet has been asked to conserve electricity amid rolling brownouts.</description>
+    </item>
+    <item>
+      <title>Canada and New Brunswick invest in essential wastewater infrastructure to support more housing in Bois-Joli</title>
+      <link>https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-new-brunswick-invest-in-essential-wastewater-infrastructure-to-support-more-housing-in-bois-joli.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-new-brunswick-invest-in-essential-wastewater-infrastructure-to-support-more-housing-in-bois-joli.html</guid>
+      <pubDate>Sun, 06 Dec 2026 15:15:00 GMT</pubDate>
+      <author>Housing, Infrastructure and Communities Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Guillaume Deschênes-Thériault, Member of Parliament for Madawaska—Restigouche, the Honourable Gilles LePage, Minister of Environment and Climate Change and Minister responsible for the Regional Development Corporation, and His Worship Mario Pelletier, Mayor of the Village of Bois-Joli, announced a j...</description>
+    </item>
+    <item>
+      <title>Government of Canada supports Coopérative Radio Restigouche in its efforts to promote the French language</title>
+      <link>https://www.canada.ca/en/canadian-heritage/news/2026/12/government-of-canada-supports-cooperative-radio-restigouche-in-its-efforts-to-promote-the-french-language.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/canadian-heritage/news/2026/12/government-of-canada-supports-cooperative-radio-restigouche-in-its-efforts-to-promote-the-french-language.html</guid>
+      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+      <author>Canadian Heritage</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Government of Canada supports the Francophone community in Restigouche</description>
+    </item>
+    <item>
+      <title>Minister Sidhu strengthens Canada-India economic ties during visit to Mumbai and New Delhi</title>
+      <link>https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-strengthens-canada-india-economic-ties-during-visit-to-mumbai-and-new-delhi.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-strengthens-canada-india-economic-ties-during-visit-to-mumbai-and-new-delhi.html</guid>
+      <pubDate>Sun, 06 Dec 2026 14:16:20 GMT</pubDate>
+      <author>Global Affairs Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Honourable Maninder Sidhu, Minister of International Trade, was in Mumbai and New Delhi, India, this week to push forward on negotiations toward a Canada-India comprehensive economic partnership agreement (CPEA), strengthen commercial partnerships with India and drive more investment in Canada.</description>
+    </item>
+    <item>
+      <title>Statement by Minister Rechie Valdez on the National Day of Remembrance and Action on Violence Against Women</title>
+      <link>https://www.canada.ca/en/women-gender-equality/news/2026/12/statement-by-minister-rechie-valdez-on-the-national-day-of-remembrance-and-action-on-violence-against-women.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/women-gender-equality/news/2026/12/statement-by-minister-rechie-valdez-on-the-national-day-of-remembrance-and-action-on-violence-against-women.html</guid>
+      <pubDate>Sun, 06 Dec 2026 14:05:09 GMT</pubDate>
+      <author>Women and Gender Equality Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Honourable Rechie Valdez, Minister of Women and Gender Equality and Secretary of State (Small Business and Tourism), issued the following statement today on the National Day of Remembrance and Action on Violence Against Women</description>
+    </item>
+    <item>
+      <title>Surprise marmot colony discovered on Vancouver Island</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407?cmp=rss</link>
+      <guid isPermaLink="false">9.7448407</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
+      <author>Michelle Gomez</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/7b995e70-293f-4be7-b9dc-fa41cc45cb3a,1796430159142/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C432%2C4608%2C2592%29%3B</story_image>
+      <description>Researchers were delighted to find an unexpected marmot colony, consisting of nine marmots, in the Strathcona region of Vancouver Island.</description>
+    </item>
+    <item>
+      <title>Statement by Prime Minister Carney on the National Day of Remembrance and Action on Violence Against Women</title>
+      <link>https://www.pm.gc.ca/en/news/statements/2026/12/06/statement-prime-minister-carney-national-day-remembrance-and-action</link>
+      <guid isPermaLink="false">https://www.pm.gc.ca/en/news/statements/2026/12/06/statement-prime-minister-carney-national-day-remembrance-and-action</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
+      <author>PMO | Prime Minister of Canada</author>
+      <source_id>prime_minister_news</source_id>
+      <source_name>Prime Minister of Canada</source_name>
+      <source_icon>https://www.pm.gc.ca/themes/pm_theme/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/icons/fb.jpg</story_image>
+      <description>“Geneviève Bergeron. Hélène Colgan. Nathalie Croteau. Barbara Daigneault. Anne-Marie Edward. Maud Haviernick. Barbara Klucznik-Widajewicz. Maryse Laganière. Maryse Leclair. Anne-Marie Lemay. Sonia Pelletier. Michèle Richard. Annie St-Arneault. Annie Turcotte.Thirty-seven years ago today, 14 women we...</description>
+    </item>
+    <item>
+      <title>Canadian mining company Barrick suspends operations at Pakistan project after deadly attack</title>
       <link>https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976?cmp=rss</link>
       <guid isPermaLink="false">9.7449976</guid>
       <pubDate>Sun, 06 Dec 2026 13:27:07 GMT</pubDate>
@@ -17,7 +161,7 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/e0337d16-bdbe-4f1b-b654-a79d3d843c18,1796546202282/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C362%2C3643%2C2049%29%3B</story_image>
-      <description>Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight hostages, including an Australian and two South Africans, as authorities Sunday mulled how to further beef up security in the region and e...</description>
+      <description>EDITED [title] Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight hostages, including an Australian and two South Africans, as authorities Sunday mulled how to further beef up security in the region and e...</description>
     </item>
     <item>
       <title>Israeli military kills chief of Hamas's armed wing in Gaza strike</title>
@@ -32,7 +176,7 @@
       <description>Israel's military said on Sunday it had killed the head of Hamas's armed wing in an overnight strike on Gaza that local residents and medics said had ‌killed six people in total, including two children.</description>
     </item>
     <item>
-      <title>Chuck Schumer will not seek re-election in 2028 after bid to oust him as Senate Democratic leader</title>
+      <title>Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party</title>
       <link>https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss</link>
       <guid isPermaLink="false">9.7449986</guid>
       <pubDate>Sun, 06 Dec 2026 13:21:13 GMT</pubDate>
@@ -41,7 +185,7 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/2d15113e-4b54-4253-95c3-fd96dc089dbb,1796555609435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C7114%2C4001%29%3B</story_image>
-      <description>New York Senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek re-election in 2028.</description>
+      <description>EDITED [title, summary] New York Sen. Chuck Schumer, after fending off a bid to oust him as the Democratic leader, said Sunday that he will not seek reelection in 2028, making way for generational change after his decades-long run as a dominant force in the party.</description>
     </item>
     <item>
       <title>Why these Canadian pollsters are anticipating a left-wing electoral comeback</title>
@@ -57,6 +201,18 @@
 The post Why these Canadian pollsters are anticipating a left-wing electoral comeback appeared first on The Breach.</description>
     </item>
     <item>
+      <title>More concerns raised about Alberta Crown corp. study used to justify closing supervised consumption sites</title>
+      <link>https://www.cbc.ca/news/canada/calgary/alberta-addictions-safe-consumption-sites-9.7447302?cmp=rss</link>
+      <guid isPermaLink="false">9.7447302</guid>
+      <pubDate>Sun, 06 Dec 2026 11:00:00 GMT</pubDate>
+      <author>Bradley van Paridon</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/9b75d3eb-d644-49ef-87f4-b1bccc79fe43,1775691126641/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C941%2C5712%2C3213%29%3B</story_image>
+      <description>Researchers from multiple provinces are again raising concerns about the accuracy and integrity of a study published by the Canadian Centre of Recovery Excellence, which was used to justify closing supervised consumption sites in Alberta and Ontario.</description>
+    </item>
+    <item>
       <title>'A dreadful thing': Rare audio tells of horrors witnessed in Halifax Explosion</title>
       <link>https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-eyewitness-minnie-augusta-tupper-leitch-audio-9.7444742?cmp=rss</link>
       <guid isPermaLink="false">9.7444742</guid>
@@ -69,7 +225,7 @@ The post Why these Canadian pollsters are anticipating a left-wing electoral com
       <description>Minnie Augusta Tupper Leitch was lecturing to a classroom in 1964 about her Nova Scotia upbringing when she deviated to talking about the Halifax Explosion. For the next 10 minutes, the 85-year-old described her family's experiences and seeing injured loved ones and the recovery of dead bodies.</description>
     </item>
     <item>
-      <title>Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say</title>
+      <title>SpaceX plans to launch 1 million satellites. Here's why experts are worried</title>
       <link>https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629?cmp=rss</link>
       <guid isPermaLink="false">9.7446629</guid>
       <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
@@ -78,7 +234,7 @@ The post Why these Canadian pollsters are anticipating a left-wing electoral com
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/1.7483645,1741975899000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C252%2C3508%2C1973%29%3B</story_image>
-      <description>The U.S. Federal Communications Commission recently cleared the path for SpaceX to put up one million satellite data centres in orbit, in addition to its roughly 10,000 already around Earth. Many experts say this isn't feasible. Not only will it threaten professional observatories, but it also raise...</description>
+      <description>EDITED [title] The U.S. Federal Communications Commission recently cleared the path for SpaceX to put up one million satellite data centres in orbit, in addition to its roughly 10,000 already around Earth. Many experts say this isn't feasible. Not only will it threaten professional observatories, but it also raise...</description>
     </item>
     <item>
       <title>Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November</title>
@@ -14822,7 +14978,7 @@ The post Kebaowek First Nation turns to Supreme Court to rule on UNDRIP, consult
       <description>Today, Parliamentary Secretary Ehsassi, met with community members and local leaders in North York to highlight key investments from Budget 2026: Masters of our destiny in community recreational facilities and ice rinks.</description>
     </item>
     <item>
-      <title>Cross Country Checkup: Would you trust a self-driving car or ride in a driverless vehicle?</title>
+      <title>Cross Country Checkup: Whether it's your home or somewhere else, when did you confront an intruder?</title>
       <link>https://www.cbc.ca/player/play/9.4228962?cmp=rss</link>
       <guid isPermaLink="false">9.4228962</guid>
       <pubDate>Sun, 15 Nov 2026 21:06:00 GMT</pubDate>
@@ -14830,8 +14986,8 @@ The post Kebaowek First Nation turns to Supreme Court to rule on UNDRIP, consult
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/fd8635cd-e687-4752-9d90-121b4755a7b5,1794779947195/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C66%2C1280%2C720%29%3B</story_image>
-      <description>What questions do you have?</description>
+      <story_image>https://i.cbc.ca/ais/fd8635cd-e687-4752-9d90-121b4755a7b5,1796422021219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>EDITED [title, summary] Do Canada's self-defence laws have your back?</description>
     </item>
     <item>
       <title>Carney sets out to deepen ties with China. Has the threat landscape changed?</title>
