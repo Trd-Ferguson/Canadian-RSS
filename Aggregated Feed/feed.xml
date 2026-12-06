@@ -5,8 +5,56 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:47:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:23:27 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Canada beats Jamaica 3-1 to claim 3rd CONCACAF W Championship title, 1st since 2010</title>
+      <link>https://www.cbc.ca/sports/soccer/canada-jamaica-concacaf-w-championship-final-recap-9.7447764?cmp=rss</link>
+      <guid isPermaLink="false">9.7447764</guid>
+      <pubDate>Sun, 06 Dec 2026 01:51:14 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/0d27ca9e-87b4-4aaf-bea7-5d9eb0510b73,1796519955131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6771%2C3808%29%3B</story_image>
+      <description>Canada has won its third CONCACAF W Championship with a 3-1 victory over Jamaica on Saturday in Houston.</description>
+    </item>
+    <item>
+      <title>Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games</title>
+      <link>https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761?cmp=rss</link>
+      <guid isPermaLink="false">9.7449761</guid>
+      <pubDate>Sun, 06 Dec 2026 00:04:45 GMT</pubDate>
+      <author>Doug Harrison</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d33b1518-0add-4e2a-b7f1-33493c2041e4,1796513660753/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>For each of Hockey Night’s eight PWHL broadcasts this season, the opening anthem will feature global country music superstar and Timmins, Ont., native Shania Twain singing her 1991 hit single Man! I Feel Like A Woman!</description>
+    </item>
+    <item>
+      <title>Eldridge scores lone goal as Victoire open title defence with win over expansion Havoc</title>
+      <link>https://www.cbc.ca/sports/hockey/pwhl/livestory/hockey-night-in-canada-victoire-havoc-dec3-9.7446852?cmp=rss</link>
+      <guid isPermaLink="false">9.7446852</guid>
+      <pubDate>Sat, 05 Dec 2026 22:57:09 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d1878048-5f32-4fc7-bd38-adcb1dd070e9,1796138401411/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>'It's surreal': B.C. man survives crocodile attack in Mexico</title>
+      <link>https://www.cbc.ca/news/canada/bc-man-crocodile-attack-mexico-9.7449700?cmp=rss</link>
+      <guid isPermaLink="false">9.7449700</guid>
+      <pubDate>Sat, 05 Dec 2026 22:40:23 GMT</pubDate>
+      <author>Jillian Kestler-D'Amours</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1f53b943-5547-40fc-b773-ea970f475358,1796505498567/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C580%2C1536%2C864%29%3B</story_image>
+      <description>Roland Marcotte, 69, of Peachland, B.C., survived a crocodile attack in Mexico in early December. "I don't wish that on anybody," he tells CBC News from a hospital in Cozumel where he is awaiting surgery for injuries to his hand.</description>
+    </item>
     <item>
       <title>Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions</title>
       <link>https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648?cmp=rss</link>
