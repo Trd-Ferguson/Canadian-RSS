@@ -5,8 +5,519 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:03:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:30:40 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump administration ending deportation protection for Sudanese nationals in U.S.</title>
+      <link>https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914?cmp=rss</link>
+      <guid isPermaLink="false">9.7464914</guid>
+      <pubDate>Thu, 17 Dec 2026 01:19:40 GMT</pubDate>
+      <author>Jillian Kestler-D'Amours</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a5f1061b-6ece-4456-ae3c-853eb621c3cc,1797469177386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5500%2C3093%29%3B</story_image>
+      <description>The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war.</description>
+    </item>
+    <item>
+      <title>Pet names and executors among information exposed in Willful data breach</title>
+      <link>https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819?cmp=rss</link>
+      <guid isPermaLink="false">9.7464819</guid>
+      <pubDate>Thu, 17 Dec 2026 00:10:01 GMT</pubDate>
+      <author>Alexandra Mae Jones</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/28d8d2e0-a5de-4e55-90b8-0f8b8ec2d8ee,1797461767907/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C169%2C5000%2C2812%29%3B</story_image>
+      <description>A Canadian company that helps people plan their wills has become the latest to report that some of its clients’ personal data — from pet names to the first names of those listed in a will — may have been exposed due to a cyberattack.</description>
+    </item>
+    <item>
+      <title>Fewer Indigenous women died by homicide in 2025 compared to year before: StatsCan</title>
+      <link>https://www.aptnnews.ca/national-news/fewer-indigenous-women-died-by-homicide-in-2025-compared-to-year-before-statscan/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=299947</guid>
+      <pubDate>Wed, 16 Dec 2026 23:35:58 GMT</pubDate>
+      <author>Mark Blackburn</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>Indigenous Peoples still ‘overrepresented’ as homicide victims according to new report
+The post Fewer Indigenous women died by homicide in 2025 compared to year before: StatsCan appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>‘No nation-building without First Nations’: Bill C-39 becomes law as leaders denounce permanent powers</title>
+      <link>https://www.aptnnews.ca/national-news/no-nation-building-without-first-nations-bill-c-39-becomes-law-as-leaders-denounce-permanent-powers/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=299945</guid>
+      <pubDate>Wed, 16 Dec 2026 23:33:01 GMT</pubDate>
+      <author>Keelan Jacobs</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>The Senate passed Bill C-39, the Building Canada Strong Act, without a single amendment on...
+The post ‘No nation-building without First Nations’: Bill C-39 becomes law as leaders denounce permanent powers appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>B.C. premier does not rule out book bans as his government reviews learning material in schools</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/b-c-premier-does-not-rule-out-book-bans-as-his-government-reviews-learning-material-in-schools-9.7464769?cmp=rss</link>
+      <guid isPermaLink="false">9.7464769</guid>
+      <pubDate>Wed, 16 Dec 2026 23:24:54 GMT</pubDate>
+      <author>Katie DeRosa</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/3359391e-679d-4aaa-a29a-17fad046a328,1795809594384/full/max/0/default.jpg?im=Crop%2Crect%3D%2869%2C0%2C1625%2C914%29%3B</story_image>
+      <description>B.C.’s premier is not ruling out removing some books from school libraries as he defends his government’s plan to review the sexual education curriculum. A similar review in Alberta led to 160 book titles being removed.</description>
+    </item>
+    <item>
+      <title>The new film from the visionary director of Universal Language. Matthew Rankin’s genre-bending NFB feature documentary Ladies and Gentlemen, Brian Mulroney makes its international premiere at the International Film Festival Rotterdam.</title>
+      <link>https://www.canada.ca/en/national-film-board/news/2026/12/the-new-film-from-the-visionary-director-of-universal-language-matthew-rankins-genre-bending-nfb-feature-documentary-ladies-and-gentlemen-brian-mul.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/national-film-board/news/2026/12/the-new-film-from-the-visionary-director-of-universal-language-matthew-rankins-genre-bending-nfb-feature-documentary-ladies-and-gentlemen-brian-mul.html</guid>
+      <pubDate>Wed, 16 Dec 2026 23:21:35 GMT</pubDate>
+      <author>National Film Board</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>It’s one of the most acclaimed Canadian films of the year and one of the most unconventional political documentaries of all time. Now, Montreal director Matthew Rankin’s groundbreaking National Film Board of Canada (NFB) feature documentary Ladies and Gentlemen, Brian Mulroney makes its internationa...</description>
+    </item>
+    <item>
+      <title>Kick off 2027 streaming Canadian on NFB. Marking the seventh anniversary of the downing of Flight PS752, Soran Mardookhi's powerful NFB documentary The Flight makes its online premiere. Plus, discover the best of 2026 with NFB’s curated Top 10 channel.</title>
+      <link>https://www.canada.ca/en/national-film-board/news/2026/12/kick-off-2027-streaming-canadian-on-nfb-marking-the-seventh-anniversary-of-the-downing-of-flight-ps752-soran-mardookhis-powerful-nfb-documentary-th.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/national-film-board/news/2026/12/kick-off-2027-streaming-canadian-on-nfb-marking-the-seventh-anniversary-of-the-downing-of-flight-ps752-soran-mardookhis-powerful-nfb-documentary-th.html</guid>
+      <pubDate>Wed, 16 Dec 2026 23:18:36 GMT</pubDate>
+      <author>National Film Board</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>This January, keep streaming Canadian on NFB with Soran Mardookhi's The Flight and a curated Top 10 channel showcasing the best of 2026.</description>
+    </item>
+    <item>
+      <title>Carney fined $100 for delayed disclosure of friendship with Telesat CEO</title>
+      <link>https://www.cbc.ca/news/politics/mark-carney-telesat-ceo-disclosure-penalty-ethics-commissioner-9.7464825?cmp=rss</link>
+      <guid isPermaLink="false">9.7464825</guid>
+      <pubDate>Wed, 16 Dec 2026 23:16:57 GMT</pubDate>
+      <author>Rhianna Schmunk</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/8efb97a4-a982-4853-bee6-104eaf63e5cc,1797467254274/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C214%2C7501%2C4219%29%3B</story_image>
+      <description>Prime Minister Mark Carney has been fined $100 for waiting too long to disclose his friendship with the head of a company that received a government contract worth more than $2 billion last year.</description>
+    </item>
+    <item>
+      <title>Senate undergoes major shakeup with new centrist coalition friendly to Carney government</title>
+      <link>https://www.cbc.ca/news/politics/senate-centrist-coalition-9.7464312?cmp=rss</link>
+      <guid isPermaLink="false">9.7464312</guid>
+      <pubDate>Wed, 16 Dec 2026 23:15:24 GMT</pubDate>
+      <author>John Paul Tasker</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/c01740b1-f642-42e2-97fa-8bffca65a0a3,1797462482924/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C661%2C7433%2C4181%29%3B</story_image>
+      <description>Canada's Red Chamber is about to undergo the most significant reshuffling in a decade as dozens of senators peel off from their existing groups and caucuses to sit in a new one that's friendlier to Prime Minister Mark Carney's government and its legislation.</description>
+    </item>
+    <item>
+      <title>ITK supports new aviation regulations for northern airlines</title>
+      <link>https://itk.ca/itk-supports-new-aviation-regulations-for-northern-airlines/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=itk-supports-new-aviation-regulations-for-northern-airlines</link>
+      <guid isPermaLink="false">https://itk.ca/?p=44419</guid>
+      <pubDate>Wed, 16 Dec 2026 22:40:54 GMT</pubDate>
+      <author>Lisa Gregoire</author>
+      <source_id>itk</source_id>
+      <source_name>ITK | Inuit Tapiriit Kanatami</source_name>
+      <source_icon>https://itk.ca/wp-content/uploads/2021/04/cropped-site-icon-1-32x32.png</source_icon>
+      <story_image fallback="1">https://itk.ca/wp-content/uploads/2017/09/inuit-nunangat-map.png</story_image>
+      <description>ITK supports new aviation regulations for northern airlines
+The post ITK supports new aviation regulations for northern airlines appeared first on Inuit Tapiriit Kanatami.</description>
+    </item>
+    <item>
+      <title>Second piece of legislation passes to implement Budget 2025: Canada Strong</title>
+      <link>https://www.canada.ca/en/department-finance/news/2026/12/second-piece-of-legislation-passes-to-implement-budget-2025-canada-strong.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/department-finance/news/2026/12/second-piece-of-legislation-passes-to-implement-budget-2025-canada-strong.html</guid>
+      <pubDate>Wed, 16 Dec 2026 22:23:55 GMT</pubDate>
+      <author>Department of Finance Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Today, Bill C-31, Budget 2025 Implementation Act, No. 2, received Royal Assent, marking another important milestone in delivering the government's plan to build Canada Strong.</description>
+    </item>
+    <item>
+      <title>Minister McGuinty to announce investment in Canadian drone innovation</title>
+      <link>https://www.canada.ca/en/department-national-defence/news/2026/12/minister-mcguinty-to-announce-investment-in-canadian-drone-innovation.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/department-national-defence/news/2026/12/minister-mcguinty-to-announce-investment-in-canadian-drone-innovation.html</guid>
+      <pubDate>Wed, 16 Dec 2026 22:19:08 GMT</pubDate>
+      <author>National Defence</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Honourable David J. McGuinty, Minister of National Defence, will make an announcement on investments in Canadian drone innovation at the Aerial Vehicle Safety Solutions Inc. (AVSS) facility in Stittsville, Ontario.</description>
+    </item>
+    <item>
+      <title>New night flight rules for medevac planes risk lives in Dawson City: Yukon minister</title>
+      <link>https://www.aptnnews.ca/national-news/new-night-flight-rules-for-medevac-planes-risk-lives-in-dawson-city-yukon-minister/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=299941</guid>
+      <pubDate>Wed, 16 Dec 2026 22:12:28 GMT</pubDate>
+      <author>The Canadian Press</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>Changes to Nav Canada’s procedures at the Dawson City Airport mean medevac planes can no...
+The post New night flight rules for medevac planes risk lives in Dawson City: Yukon minister appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>Thursday, December 17, 2026</title>
+      <link>https://www.pm.gc.ca/en/news/media-advisories/2026/12/16/thursday-december-17-2026</link>
+      <guid isPermaLink="false">https://www.pm.gc.ca/en/news/media-advisories/2026/12/16/thursday-december-17-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+      <author>PMO | Prime Minister of Canada</author>
+      <source_id>prime_minister_news</source_id>
+      <source_name>Prime Minister of Canada</source_name>
+      <source_icon>https://www.pm.gc.ca/themes/pm_theme/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/icons/fb.jpg</story_image>
+      <description>Note: All times localNational Capital Region, Canada10:00 a.m. The Prime Minister will participate in a fireside discussion alongside the Prime Minister of Singapore, Lawrence Wong, hosted by the Asia Pacific Foundation of Canada.Notes for media:Open coverageMedia wishing to cover the event are aske...</description>
+    </item>
+    <item>
+      <title>Legislation passes to ease grocery costs, support homeownership, and encourage homebuilding</title>
+      <link>https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html</guid>
+      <pubDate>Wed, 16 Dec 2026 21:56:46 GMT</pubDate>
+      <author>Department of Finance Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Today, Bill C-42, the Grocery and Housing Affordability Act, received Royal Assent. The Act delivers two key measures from Budget 2026 to provide Canadians with more relief from rising grocery and other everyday costs, protect access to homeownership, and encourage new investment in housing construc...</description>
+    </item>
+    <item>
+      <title>End of modified routine at Bowden Institution - Minimum Security</title>
+      <link>https://www.canada.ca/en/correctional-service/news/2026/12/end-of-modified-routine-at-bowden-institution---minimum-security.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/correctional-service/news/2026/12/end-of-modified-routine-at-bowden-institution---minimum-security.html</guid>
+      <pubDate>Wed, 16 Dec 2026 21:55:19 GMT</pubDate>
+      <author>Correctional Service Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The modified routine put in place at the minimum-security unit of Bowden Institutution on December 9, 2026, has ended. The institution has returned to normal operations and visits have resumed.</description>
+    </item>
+    <item>
+      <title>2 men sentenced for involvement in Old Montreal fire that killed mother, daughter</title>
+      <link>https://www.cbc.ca/news/canada/montreal/sentencing-old-montreal-fire-that-killed-2-9.7464269?cmp=rss</link>
+      <guid isPermaLink="false">9.7464269</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:14 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/452ca4c7-6dd3-44f4-8df2-4647398f298a,1797446443254/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C3000%2C1687%29%3B</story_image>
+      <description>Two men were sentenced on Wednesday for their involvement in an Old Montreal building fire that killed a woman and her seven-year-old daughter in October 2024. Justin Fortier-Trahan, 22, was sentenced to 15 years in prison and Juventino Hernandez Pelaez, 20, was given a five-year sentence.</description>
+    </item>
+    <item>
+      <title>Joint statement by Prime Minister Carney and Prime Minister Wong on supply chain resilience</title>
+      <link>https://www.pm.gc.ca/en/news/statements/2026/12/16/joint-statement-prime-minister-carney-and-prime-minister-wong</link>
+      <guid isPermaLink="false">https://www.pm.gc.ca/en/news/statements/2026/12/16/joint-statement-prime-minister-carney-and-prime-minister-wong</guid>
+      <pubDate>Wed, 16 Dec 2026 21:46:37 GMT</pubDate>
+      <author>PMO | Prime Minister of Canada</author>
+      <source_id>prime_minister_news</source_id>
+      <source_name>Prime Minister of Canada</source_name>
+      <source_icon>https://www.pm.gc.ca/themes/pm_theme/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/icons/fb.jpg</story_image>
+      <description>“Canada and Singapore share a longstanding relationship grounded in common interests and a commitment to an open, rules-based multilateral trading system.We recognise the importance of resilient, open, connected, and reliable supply chains for essential goods, and the contribution of trade liberalis...</description>
+    </item>
+    <item>
+      <title>Dédé Chen brings her bold, personal vision to Regard sur Montréal. Previous winners now available to stream on a dedicated NFB channel.</title>
+      <link>https://www.canada.ca/en/national-film-board/news/2026/12/dede-chen-brings-her-bold-personal-vision-to-regard-sur-montreal-previous-winners-now-available-to-stream-on-a-dedicated-nfb-channel.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/national-film-board/news/2026/12/dede-chen-brings-her-bold-personal-vision-to-regard-sur-montreal-previous-winners-now-available-to-stream-on-a-dedicated-nfb-channel.html</guid>
+      <pubDate>Wed, 16 Dec 2026 21:32:47 GMT</pubDate>
+      <author>National Film Board</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Conseil des arts de Montréal (CAM), Société de développement des entreprises culturelles (SODEC), National Film Board of Canada (NFB), Les Films de l’Autre and Montreal International Documentary Festival (RIDM) are pleased to announce Dédé Chen as winner of the 13th Regard sur Montréal residency...</description>
+    </item>
+    <item>
+      <title>No Victoria Cross for Canada's Afghan war heroes, review concludes</title>
+      <link>https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346?cmp=rss</link>
+      <guid isPermaLink="false">9.7464346</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
+      <author>Murray Brewster</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/914c8056-4e66-4dc9-b43f-a1e565164587,1797451751095/full/max/0/default.jpg?im=Crop%2Crect%3D%28575%2C694%2C715%2C402%29%3B</story_image>
+      <description>An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late Pte. Jess Larochelle. The panel warned against allowing public pre...</description>
+    </item>
+    <item>
+      <title>Fact check: Fake photo of Liberal minister giving middle fingers</title>
+      <link>https://www.cbc.ca/player/play/9.7464469?cmp=rss</link>
+      <guid isPermaLink="false">9.7464469</guid>
+      <pubDate>Wed, 16 Dec 2026 20:56:19 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a321de95-262f-4c00-af21-5a5998010dbf,1797454509405/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B</story_image>
+      <description>Did Canada’s fisheries minister, Joanne Thompson, give middle fingers during a committee meeting? No, but this fake image has been spreading online with that false claim.</description>
+    </item>
+    <item>
+      <title>Lawful access legislation to keep Canadians safe receives Royal Assent</title>
+      <link>https://www.canada.ca/en/public-safety-canada/news/2026/12/lawful-access-legislation-to-keep-canadians-safe-receives-royal-assent.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/public-safety-canada/news/2026/12/lawful-access-legislation-to-keep-canadians-safe-receives-royal-assent.html</guid>
+      <pubDate>Wed, 16 Dec 2026 20:46:50 GMT</pubDate>
+      <author>Public Safety Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>As technology evolves, so too must the tools available to protect Canadians. Law enforcement and the Canadian Security Intelligence Service (CSIS) need to be able to keep pace with increasingly complex criminal, cyber security, and national security threats, while respecting Canadians’ privacy and C...</description>
+    </item>
+    <item>
+      <title>Backgrounder: Canada invests in modelling to build an affordable, reliable energy future</title>
+      <link>https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-invests-in-modelling-to-build-an-affordable-reliable-energy-future.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-invests-in-modelling-to-build-an-affordable-reliable-energy-future.html</guid>
+      <pubDate>Wed, 16 Dec 2026 20:45:47 GMT</pubDate>
+      <author>Natural Resources Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>On December 16, 2026, the Government of Canada announced more than $3 million in funding for five energy modelling projects funded by the Energy Innovation Program’s National Energy Systems Modelling Call, which supports projects that quantitatively model the role of technologies in achieving emissi...</description>
+    </item>
+    <item>
+      <title>Canada invests more than $88.2 million for rental homes in Abbotsford and Nelson</title>
+      <link>https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-invests-more-than-882-million-for-rental-homes-in-abbotsford-and-nelson.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-invests-more-than-882-million-for-rental-homes-in-abbotsford-and-nelson.html</guid>
+      <pubDate>Wed, 16 Dec 2026 20:45:12 GMT</pubDate>
+      <author>Housing, Infrastructure and Communities Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Today, the federal government, announced more than $88.2 million in funding in low-cost repayable loans through the Apartment Construction Loan Program, and  joint funding through the Canada-BC Bilateral Agreement, to help build 311 secure, rental homes in Abbotsford and Nelson, BC.</description>
+    </item>
+    <item>
+      <title>Canada invests in modelling to build an affordable, reliable energy future</title>
+      <link>https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-modelling-to-build-an-affordable-reliable-energy-future.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-modelling-to-build-an-affordable-reliable-energy-future.html</guid>
+      <pubDate>Wed, 16 Dec 2026 20:45:00 GMT</pubDate>
+      <author>Natural Resources Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Today, the Honourable Greg Fergus, on behalf of the Honourable Tim Hodgson, Minister of Energy and Natural Resources, announced more than $3 million in funding for energy modelling projects that will advance open-source energy modelling tools that improve Canada’s ability to analyze pathways to net-...</description>
+    </item>
+    <item>
+      <title>'Lake Ontario' is the 2026 Canadian Word of the Year after Trump tried to rename it</title>
+      <link>https://www.cbc.ca/news/canada/lake-ontario-word-of-the-year-9.7464369?cmp=rss</link>
+      <guid isPermaLink="false">9.7464369</guid>
+      <pubDate>Wed, 16 Dec 2026 20:37:38 GMT</pubDate>
+      <author>Natalie Stechyson</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/4bfc5476-4f01-4d52-b22a-8e054acdff30,1797448960862/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5013%2C2819%29%3B</story_image>
+      <description>Lake Ontario leapt into public consciousness in late August, after U.S. President Donald Trump signed an executive order to re-name it "Lake America" amid the trade war between the two countries.</description>
+    </item>
+    <item>
+      <title>Jimmy Kimmel takes jabs at snoozing Donald Trump in latest roast</title>
+      <link>https://www.cbc.ca/news/entertainment/jimmy-kimmel-roasts-trump-9.7464492?cmp=rss</link>
+      <guid isPermaLink="false">9.7464492</guid>
+      <pubDate>Wed, 16 Dec 2026 20:37:32 GMT</pubDate>
+      <author>Philip Drost</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/4528a4ec-983f-4293-97b7-e4bf4fab3333,1797451789355/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C137%2C5941%2C3341%29%3B</story_image>
+      <description>Donald Trump appeared to take a nap, mocked other world leaders and accepted "highest state" honours from a handful of countries over two days at the G20 summit of world leaders in Florida. You couldn't expect late-night show host Jimmy Kimmel not to poke fun.</description>
+    </item>
+    <item>
+      <title>Government of Canada invests an additional $84.7 million to improve housing in Indigenous communities in the Northwest Territories</title>
+      <link>https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2026/12/government-of-canada-invests-an-additional-847-million-to-improve-housing-in-indigenous-communities-in-the-northwest-territories.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2026/12/government-of-canada-invests-an-additional-847-million-to-improve-housing-in-indigenous-communities-in-the-northwest-territories.html</guid>
+      <pubDate>Wed, 16 Dec 2026 20:32:57 GMT</pubDate>
+      <author>Crown-Indigenous Relations and Northern Affairs Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Everyone deserves a safe, affordable place to call home. The Government of Canada is focused on building more homes, strengthening communities, and creating the conditions for Canadians and Northerners to get ahead. That means working in partnership with Indigenous Peoples in the North to deliver ho...</description>
+    </item>
+    <item>
+      <title>Federal government declares Atlantic Walrus, Gray Whales extinct</title>
+      <link>https://www.aptnnews.ca/national-news/federal-government-declares-atlantic-walrus-gray-whales-as-extinct/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=299930</guid>
+      <pubDate>Wed, 16 Dec 2026 20:26:32 GMT</pubDate>
+      <author>Mark Blackburn</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>The Department of Fisheries and Oceans (DFO) has listed two mammals in the North Atlantic...
+The post Federal government declares Atlantic Walrus, Gray Whales extinct appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>Chiefs, researchers say new measures to protect endangered orcas ‘functionally do nothing’</title>
+      <link>https://www.aptnnews.ca/national-news/chiefs-researchers-say-new-measures-to-protect-endangered-orcas-functionally-do-nothing/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=299917</guid>
+      <pubDate>Wed, 16 Dec 2026 20:24:43 GMT</pubDate>
+      <author>Emma Honeybun</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>When Chief Leah George-Wilson found out about the southern resident killer whale that pushed the...
+The post Chiefs, researchers say new measures to protect endangered orcas ‘functionally do nothing’ appeared first on APTN News.</description>
+    </item>
+    <item>
+      <title>Canada launches consultation to strengthen Canada's trade remedy system</title>
+      <link>https://www.canada.ca/en/department-finance/news/2026/12/canada-launches-consultation-to-strengthen-canadas-trade-remedy-system.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/department-finance/news/2026/12/canada-launches-consultation-to-strengthen-canadas-trade-remedy-system.html</guid>
+      <pubDate>Wed, 16 Dec 2026 20:24:07 GMT</pubDate>
+      <author>Department of Finance Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>In a rapidly changing global economy, Canada is focused on what we can control: building our strength at home, protecting Canadian workers and industries, and ensuring our businesses can compete on a level playing field. As global trade evolves, a strong and effective trade remedy system is essentia...</description>
+    </item>
+    <item>
+      <title>Canada’s Trade Remedy System</title>
+      <link>https://www.canada.ca/en/department-finance/news/2026/12/canadas-trade-remedy-system.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/department-finance/news/2026/12/canadas-trade-remedy-system.html</guid>
+      <pubDate>Wed, 16 Dec 2026 20:23:54 GMT</pubDate>
+      <author>Department of Finance Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Canada maintains a trade remedy system that provides recourse for Canadian producers facing injury or the threat of injury by unfairly traded imports. Under this system, Canadian producers can request that anti-dumping or countervailing duties be applied on dumped or subsidized goods sold in the Can...</description>
+    </item>
+    <item>
+      <title>This public-sector union was once a pushover. Now it’s confronting Carney’s austerity agenda</title>
+      <link>https://breachmedia.ca/this-public-sector-union-was-once-a-pushover-now-its-confronting-carneys-austerity-agenda/</link>
+      <guid isPermaLink="false">https://breachmedia.ca/?p=10941</guid>
+      <pubDate>Wed, 16 Dec 2026 20:21:30 GMT</pubDate>
+      <author>Gabriela Calugay-Casuga</author>
+      <source_id>the_breach</source_id>
+      <source_name>The Breach</source_name>
+      <source_icon>https://breachmedia.ca/favicon.ico</source_icon>
+      <story_image>https://d1833qsio4cxsx.cloudfront.net/wp-content/uploads/2026/12/16145659/Article_CAPEGabby_2026v2-414x276.png</story_image>
+      <description>CAPE has transformed itself through organizing, and is now involving hundreds of members in negotiations to challenge the federal government’s austerity and AI push
+The post This public-sector union was once a pushover. Now it’s confronting Carney’s austerity agenda appeared first on The Breach.</description>
+    </item>
+    <item>
+      <title>Research finds over 2,000 burials likely in Winnipeg's Lemay Forest; pedophile chaplain worked at orphanage</title>
+      <link>https://www.cbc.ca/news/canada/manitoba/lemay-forest-orphanage-cemetery-pedophile-winnipeg-9.7464098?cmp=rss</link>
+      <guid isPermaLink="false">9.7464098</guid>
+      <pubDate>Wed, 16 Dec 2026 20:08:09 GMT</pubDate>
+      <author>Darren Bernhardt</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1.7428927,1744657557000/full/max/0/default.jpg?im=Crop%2Crect%3D%28106%2C0%2C2847%2C1601%29%3B</story_image>
+      <description>The remains of more than 2,000 children are likely still buried in Lemay Forest, an urban forest in Winnipeg’s St. Norbert neighbourhood that holds the former Asile Ritchot cemetery, according to an article based on two years of research.</description>
+    </item>
+    <item>
+      <title>Canada's population grew 0.1% in 3rd quarter — the second-lowest rate ever for that time frame</title>
+      <link>https://www.cbc.ca/news/business/canada-population-growth-second-slowest-9.7464244?cmp=rss</link>
+      <guid isPermaLink="false">9.7464244</guid>
+      <pubDate>Wed, 16 Dec 2026 20:04:41 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/2cff35f4-8e35-4a33-bece-3b5ea4e31a6d,1797450790751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C461%2C4431%2C2492%29%3B</story_image>
+      <description>Slow population growth in the third quarter of this year came second only to the same time period in 2020 during the COVID-19 pandemic, when population fell.</description>
+    </item>
+    <item>
+      <title>Commissioner of Competition files application regarding proposed acquisition of UniFirst Corporation by Cintas Corporation</title>
+      <link>https://www.canada.ca/en/administrative-tribunals-support-service/news/2026/12/commissioner-of-competition-files-application-regarding-proposed-acquisition-of-unifirst-corporation-by-cintas-corporation.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/administrative-tribunals-support-service/news/2026/12/commissioner-of-competition-files-application-regarding-proposed-acquisition-of-unifirst-corporation-by-cintas-corporation.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:53:53 GMT</pubDate>
+      <author>Administrative Tribunals Support Service of Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Ottawa, Ontario, December 16, 2026 - Notice is hereby given that on December 2, 2026, an application pursuant to section 92 of the Competition Act, RSC 1985, c C-34, was filed with the undersigned at the Competition Tribunal by the Commissioner of Competition, regarding the proposed acquisition of U...</description>
+    </item>
+    <item>
+      <title>Building Canada Strong Act receives Royal Assent</title>
+      <link>https://www.canada.ca/en/one-canadian-economy/news/2026/12/building-canada-strong-act-receives-royal-assent.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/one-canadian-economy/news/2026/12/building-canada-strong-act-receives-royal-assent.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:30:00 GMT</pubDate>
+      <author>One Canadian Economy</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Today, Bill C-39, the Building Canada Strong Act received Royal Assent. It is among the most consequential pieces of economic legislation brought forward in a generation, and fundamentally transforms how Canada builds.</description>
+    </item>
+    <item>
+      <title>Implementation of Bill C-39: Building Canada Strong Act</title>
+      <link>https://www.canada.ca/en/one-canadian-economy/news/2026/12/implementation-of-bill-c-39-building-canada-strong-act.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/one-canadian-economy/news/2026/12/implementation-of-bill-c-39-building-canada-strong-act.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:29:00 GMT</pubDate>
+      <author>One Canadian Economy</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>With the Building Canada Strong Act now in place, the Government of Canada is immediately moving forward on implementing the measures that respond to the priorities raised by Canadians, workers, employers, and stakeholders.</description>
+    </item>
+    <item>
+      <title>Government of Canada highlights more than $142 million to grow Canada’s food processing sector</title>
+      <link>https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-more-than-142-million-to-grow-canadas-food-processing-sector0.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-more-than-142-million-to-grow-canadas-food-processing-sector0.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:15:05 GMT</pubDate>
+      <author>Innovation, Science and Economic Development Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Investment to expand Windset Farms’ facilities and new funding opportunities to strengthen regional food supply chains and advance Canada’s food sovereignty</description>
+    </item>
+    <item>
+      <title>Infrastructure Announcement in Surrey</title>
+      <link>https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-surrey.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-surrey.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:13:34 GMT</pubDate>
+      <author>Housing, Infrastructure and Communities Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Members of the media are invited to an infrastructure announcement with the Honourable Randeep Sarai, Secretary of State of International Development and Member of Parliament for Surrey Centre, and His Worship Doug McCallum, Mayor of the City of Surrey.</description>
+    </item>
+    <item>
+      <title>Government of Canada lists additional aquatic species under the Species at Risk Act</title>
+      <link>https://www.canada.ca/en/fisheries-oceans/news/2026/12/government-of-canada-lists-additional-aquatic-species-under-the-species-at-risk-act.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/fisheries-oceans/news/2026/12/government-of-canada-lists-additional-aquatic-species-under-the-species-at-risk-act.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:01:24 GMT</pubDate>
+      <author>Fisheries and Oceans Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Canada is home to a vast variety of aquatic species, many of which are under threat. The Government of Canada is committed to protecting species at risk and supporting Canada’s rich biodiversity, including the well-being of aquatic ecosystems, through the recovery and protection of species at risk.</description>
+    </item>
+    <item>
+      <title>Building Canada strong by investing in the modernization of the Musée POP in Trois-Rivières' infrastructure</title>
+      <link>https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-modernization-of-the-musee-pop-in-trois-rivieresinfrastructure.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-modernization-of-the-musee-pop-in-trois-rivieresinfrastructure.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:58 GMT</pubDate>
+      <author>Housing, Infrastructure and Communities Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Parliamentary Secretary to the Minister of Housing and Infrastructure and Member of Parliament for Trois-Rivières, Caroline Desrochers, announced a federal investment of $3.4 million through the Direct Delivery stream of the Build Communities Strong Fund and the Canada Cultural Spaces Fund to mainta...</description>
+    </item>
     <item>
       <title>Biographies: Minister Miller announces appointment of Directors of the Office of the Commissioner of Indigenous Languages</title>
       <link>https://www.canada.ca/en/canadian-heritage/news/2026/12/biographies-minister-miller-announces-appointment-of-directors-of-the-office-of-the-commissioner-of-indigenous-languages.html</link>
@@ -28,8 +539,8 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/f1675e7b-5a47-4997-8bbc-7d486466e2f1,1797445616173/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C356%2C8499%2C4780%29%3B</story_image>
-      <description>The head of Canada's spy agency is investigating whether Iran is behind drive-by shootings targeting synagogues, Jewish businesses and the U.S. Consulate in Toronto.</description>
+      <story_image>https://i.cbc.ca/ais/390919ce-b164-4631-bc08-38494ab18327,1797448406855/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C388%2C7441%2C4185%29%3B</story_image>
+      <description>EDITED [summary] The head of Canada's spy agency says recent shootings targeting synagogues, Jewish businesses and the U.S. Consulate in Toronto "bear the hallmarks of Iranian tradecraft" and are being investigated as such.</description>
     </item>
     <item>
       <title>No cuts, quick recovery: Procedure new to Canada offers hope to patients with uterine fibroids</title>
@@ -140,6 +651,18 @@
       <description>The admission to Canada's national museums and the Plains of Abraham Museum will be permanently free for children and youth under 25</description>
     </item>
     <item>
+      <title>Department of National Defence and Canadian Armed Forces release report from the Independent Review Panel on Stars of Military Valour for the Afghanistan Campaign</title>
+      <link>https://www.canada.ca/en/department-national-defence/news/2026/12/department-of-national-defence-and-canadian-armed-forces-release-report-from-the-independent-review-panel-on-stars-of-military-valour-for-the-afgha.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/department-national-defence/news/2026/12/department-of-national-defence-and-canadian-armed-forces-release-report-from-the-independent-review-panel-on-stars-of-military-valour-for-the-afgha.html</guid>
+      <pubDate>Wed, 16 Dec 2026 17:58:30 GMT</pubDate>
+      <author>National Defence</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Today, the Department of National Defence (DND) and the Canadian Armed Forces (CAF) released the report of the Independent Review Panel on Stars of Military Valour for the Afghanistan Campaign.</description>
+    </item>
+    <item>
       <title>Prince Harry and Meghan share relaxed family photo for the holidays</title>
       <link>https://www.cbc.ca/news/entertainment/harry-meghan-holiday-card-9.7463914?cmp=rss</link>
       <guid isPermaLink="false">9.7463914</guid>
@@ -152,7 +675,7 @@
       <description>Freshly back in the U.K. this season, the Duke and Duchess of Sussex have continued an annual tradition of sharing a rare family photo for the holiday season.</description>
     </item>
     <item>
-      <title>Senate passes Carney's major projects bill without amendments</title>
+      <title>Major projects bill becomes law after passage in Senate without amendments</title>
       <link>https://www.cbc.ca/news/politics/senate-passes-bill-c39-9.7464126?cmp=rss</link>
       <guid isPermaLink="false">9.7464126</guid>
       <pubDate>Wed, 16 Dec 2026 17:45:43 GMT</pubDate>
@@ -161,7 +684,7 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/adaf6cb3-ebec-4e7a-8018-19ceb0cca4f9,1797442738533/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C660%2C7709%2C4336%29%3B</story_image>
-      <description>Prime Minister Mark Carney's signature bill to quicken the pace of major projects in Canada passed the Senate on Wednesday and is expected to become law before the end of the year.</description>
+      <description>EDITED [title, summary] Prime Minister Mark Carney's signature bill to quicken the pace of major projects in Canada is now law.</description>
     </item>
     <item>
       <title>How much cash should you keep on hand in case of a major cyberattack? Here's what some suggest</title>
@@ -186,6 +709,18 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/dbe12f56-309b-480b-ba23-0dc0d2148571,1797440172424/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B</story_image>
       <description>As Montreal’s unhoused population grows, some people say they have no choice but to build their own refuge, especially at a time when frigid temperatures and snow are falling on the city.</description>
+    </item>
+    <item>
+      <title>Kahnawà:ke swears in its 1st judges under Justice Act</title>
+      <link>https://www.cbc.ca/news/canada/montreal/kahnawa-ke-judges-justice-act-barnes-sandiford-9.7463929?cmp=rss</link>
+      <guid isPermaLink="false">9.7463929</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:15 GMT</pubDate>
+      <author>Chris Kurys</author>
+      <source_id>cbc_indigenous</source_id>
+      <source_name>CBC | Indigenous</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/38bf9ef5-9cf5-42a7-b530-c846b391720e,1797439827816/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C800%2C450%29%3B</story_image>
+      <description>Kahnawà:ke has officially sworn in its first two judges. Previously, the First Nations community would have a federal justice of the peace preside over cases.</description>
     </item>
     <item>
       <title>Avengers: Doomsday reviews are out, and most agree the franchise is tired</title>
@@ -222,6 +757,18 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/c56c4247-4f32-45e5-aedc-69763e165f38,1797437515422/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C178%2C3409%2C1917%29%3B</story_image>
       <description>Monarch butterflies travel from Canada and the U.S. to Mexico every year to spend winter in the forests of the Sierra Chincua.</description>
+    </item>
+    <item>
+      <title>Carney says health care will be a primary focus for 2027</title>
+      <link>https://www.cbc.ca/news/politics/carney-year-end-news-conference-9.7464001?cmp=rss</link>
+      <guid isPermaLink="false">9.7464001</guid>
+      <pubDate>Wed, 16 Dec 2026 17:06:30 GMT</pubDate>
+      <author>John Paul Tasker</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/e550fcf0-417c-45bb-a50a-0688aeeec72c,1797465274680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7533%2C4237%29%3B</story_image>
+      <description>Prime Minister Mark Carney has spent much of the last 18 months seized with foreign policy matters and U.S. President Donald Trump's punishing trade war. But next year, he said, the to-do list will include a focus on a major domestic issue: health care.</description>
     </item>
     <item>
       <title>Homelessness and housing announcement in Halifax</title>
@@ -587,6 +1134,18 @@ Premiering November 22, National Housing Day, on NFB platforms, the National Fil
       <source_icon>https://www.canada.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
       <description>The Build Communities Strong Fund supports communities across Atlantic Canada by building reliable infrastructure at a speed and scale not seen in generations</description>
+    </item>
+    <item>
+      <title>Hockey intermission wiener dog race on ice will go on, despite safety concerns</title>
+      <link>https://www.cbc.ca/news/canada/london/london-knights-ohl-wiener-dog-race-9.7462824?cmp=rss</link>
+      <guid isPermaLink="false">9.7462824</guid>
+      <pubDate>Wed, 16 Dec 2026 12:17:31 GMT</pubDate>
+      <author>Kendra Seguin</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1c60c704-d92f-4d02-9a31-3099963532d0,1797370762307/full/max/0/default.jpg?im=Crop%2Crect%3D%2820%2C131%2C491%2C276%29%3B</story_image>
+      <description>An animal advocacy group and veterinarian are voicing their concerns about an on-ice wiener dog race happening at an Ontario Hockey League (OHL) game this Friday.</description>
     </item>
     <item>
       <title>Jeremy Corbyn Interview: Gaza Genocide, Mark Carney and Militarization</title>
@@ -987,6 +1546,18 @@ The post ‘We can make change within the world of politics’ says water protec
       <description>“We, Leaders of the G20 who assembled in Miami, Florida, for a historic summit hosted by President Donald J. Trump in the 250th year of the United States’ independence, discussed ways to promote prosperity and development through regulatory modernization, energy abundance, innovation, and trade.We w...</description>
     </item>
     <item>
+      <title>Doral declaration</title>
+      <link>https://www.pm.gc.ca/en/news/statements/2026/12/15/doral-declaration</link>
+      <guid isPermaLink="false">https://www.pm.gc.ca/en/news/statements/2026/12/15/doral-declaration</guid>
+      <pubDate>Tue, 15 Dec 2026 21:29:44 GMT</pubDate>
+      <author>PMO | Prime Minister of Canada</author>
+      <source_id>prime_minister_news</source_id>
+      <source_name>Prime Minister of Canada</source_name>
+      <source_icon>https://www.pm.gc.ca/themes/pm_theme/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/icons/fb.jpg</story_image>
+      <description>“We, Leaders of the G20 who assembled in Miami, Florida, for a historic summit hosted by President Donald J. Trump in the 250th year of the United States’ independence, discussed ways to promote prosperity and development through regulatory modernization, energy abundance, innovation, and trade.We w...</description>
+    </item>
+    <item>
       <title>Justin Simms’ Smash &amp; Grab: The Rebel Lens of Mike Jones premieres in theatres and on NFB platforms. The renegade filmmaker who captured Newfoundland’s comedic coup d’état.</title>
       <link>https://www.canada.ca/en/national-film-board/news/2026/12/justin-simms-smash--grab-the-rebel-lens-of-mike-jones-premieres-in-theatres-and-on-nfb-platforms-the-renegade-filmmaker-who-captured-newfoundlands-.html</link>
       <guid isPermaLink="false">https://www.canada.ca/en/national-film-board/news/2026/12/justin-simms-smash--grab-the-rebel-lens-of-mike-jones-premieres-in-theatres-and-on-nfb-platforms-the-renegade-filmmaker-who-captured-newfoundlands-.html</guid>
@@ -1155,7 +1726,7 @@ The post ‘We can make change within the world of politics’ says water protec
       <description>The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one.</description>
     </item>
     <item>
-      <title>Carney fields questions about Trump, trade and possible cyberattacks</title>
+      <title>Alberta government hit by cyberattack, personal data accessed: minister</title>
       <link>https://www.cbc.ca/news/politics/ai-cyberattacks-report-9.7462628?cmp=rss</link>
       <guid isPermaLink="false">9.7462778</guid>
       <pubDate>Tue, 15 Dec 2026 20:03:46 GMT</pubDate>
@@ -1163,7 +1734,7 @@ The post ‘We can make change within the world of politics’ says water protec
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/593e97bf-b5f5-4420-9a0b-05d3663c8221,1797429007124/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/2e1a923f-cca1-4d65-82c9-0898abf46597,1797451571718/full/max/0/default.jpg?im=Crop%2Crect%3D%281280%2C0%2C7680%2C4320%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
@@ -36425,7 +36996,7 @@ The post The Rise and Potential Fall of Doug Ford appeared first on The Breach.<
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/9ae77faa-35ab-4942-b802-07f8c1b18a3a,1797434366073/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/0db67704-170e-45da-bd8f-b198c19f2e92,1797463232533/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C169%2C4208%2C2367%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
