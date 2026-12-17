@@ -5,8 +5,440 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:42:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:47:40 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>BCGEU Puts Back-to-Office Order Cost at $122 Million</title>
+      <link>https://thetyee.ca/News/2026/12/17/BCGEU-Estimates-Office-Return-Costs-Millions-More/</link>
+      <guid isPermaLink="false">https://thetyee.ca/News/2026/12/17/BCGEU-Estimates-Office-Return-Costs-Millions-More/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:20:00 GMT</pubDate>
+      <author>Andrew MacLeod</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Opinion/2026/08/17/PeterMilobar.jpg</story_image>
+      <description>The government says it doesn’t know the cost, but is pressing ahead despite rising deficit.</description>
+    </item>
+    <item>
+      <title>Birders Are Flocking to See Victoria’s Big-Billed ‘Climate Refugees’</title>
+      <link>https://thetyee.ca/News/2026/12/17/Victoria-Birders-See-Brown-Pelicans-Seek-Food-Climate-Refugees/</link>
+      <guid isPermaLink="false">https://thetyee.ca/News/2026/12/17/Victoria-Birders-See-Brown-Pelicans-Seek-Food-Climate-Refugees/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:22:00 GMT</pubDate>
+      <author>Sarah Cox</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/News/2026/12/15/BrownPelicanStretchingWings.jpeg</story_image>
+      <description>California brown pelicans, walloped by El Niño, are seeking food in Canada.</description>
+    </item>
+    <item>
+      <title>Government of Canada responds to Federal Ombudsperson for Victims of Crime’s calls to strengthen victims’ rights and improve justice for survivors of sexual violence</title>
+      <link>https://www.canada.ca/en/office-federal-ombudsperson-victims-crime/news/2026/12/government-of-canada-responds-to-federal-ombudsperson-for-victims-of-crimes-calls-to-strengthen-victims-rights-and-improve-justice-for-survivors-of.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/office-federal-ombudsperson-victims-crime/news/2026/12/government-of-canada-responds-to-federal-ombudsperson-for-victims-of-crimes-calls-to-strengthen-victims-rights-and-improve-justice-for-survivors-of.html</guid>
+      <pubDate>Thu, 17 Dec 2026 20:08:00 GMT</pubDate>
+      <author>Office of the Federal Ombudsperson for Victims of Crime</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Office of the Federal Ombudsperson for Victims of Crime (OFOVC) welcomes the Government of Canada’s response to two major reports that identified systemic barriers affecting victims and survivors of crime: Rethinking Justice for Survivors of Sexual Violence: A Systemic Investigation and Fulfilli...</description>
+    </item>
+    <item>
+      <title>House of Representatives overrides Trump veto on new Epstein bill</title>
+      <link>https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss</link>
+      <guid isPermaLink="false">9.7465463</guid>
+      <pubDate>Thu, 17 Dec 2026 16:42:54 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/c8c2cf03-0de0-4c70-838a-a4f71b75b9a8,1797523172119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4927%2C2771%29%3B</story_image>
+      <description>The Republican-controlled House of Representatives voted overwhelmingly on Thursday to override U.S. President Donald Trump's veto of new legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein.</description>
+    </item>
+    <item>
+      <title>The federal government is investing in the redevelopment of Chic Resto Pop in Montreal</title>
+      <link>https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-federal-government-is-investing-in-the-redevelopment-of-chic-resto-pop-in-montreal.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-federal-government-is-investing-in-the-redevelopment-of-chic-resto-pop-in-montreal.html</guid>
+      <pubDate>Thu, 17 Dec 2026 16:30:32 GMT</pubDate>
+      <author>Housing, Infrastructure and Communities Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Chic Resto Pop will be renovated, which will allow it to reduce its environmental footprint thanks to an investment of more than $2.3 million from the federal government under the Green and Inclusive Community Buildings Program (GICB).</description>
+    </item>
+    <item>
+      <title>Infrastructure Announcement in Montreal</title>
+      <link>https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-montreal.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-montreal.html</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:15 GMT</pubDate>
+      <author>Housing, Infrastructure and Communities Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Members of the media are invited to an infrastructure announcement with the Honourable Marc Miller, Minister of Canadian Identity and Culture, Minister responsible for Official Languages and Member of Parliament for Ville-Marie—Le Sud-Ouest—Île-des-Soeurs, the Honourable Anna Gainey, Secretary of St...</description>
+    </item>
+    <item>
+      <title>Canada and Hamilton open a new chapter with library renovation investment</title>
+      <link>https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-hamilton-open-a-new-chapter-with-library-renovation-investment.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-hamilton-open-a-new-chapter-with-library-renovation-investment.html</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:02 GMT</pubDate>
+      <author>Housing, Infrastructure and Communities Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>John-Paul Danko, Member of Parliament for Hamilton West—Ancaster—Dundas, announced a federal investment of more than $2 million in the Mount Hope Library and Community Centre renovation through the Direct Delivery stream of the Build Communities Strong Fund.</description>
+    </item>
+    <item>
+      <title>Government of Canada to announce federal investment to help Alberta entrepreneurs and businesses advance innovation and overcome global market challenges</title>
+      <link>https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-to-announce-federal-investment-to-help-alberta-entrepreneurs-and-businesses-advance-innovation-and-overcome-global-market-chal.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-to-announce-federal-investment-to-help-alberta-entrepreneurs-and-businesses-advance-innovation-and-overcome-global-market-chal.html</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <author>Prairies Economic Development Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Government of Canada to announce federal investment to help Alberta entrepreneurs and businesses advance innovation and overcome global market challenges</description>
+    </item>
+    <item>
+      <title>Infrastructure Announcement in Conception Bay South</title>
+      <link>https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-conception-bay-south.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-conception-bay-south.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:15:39 GMT</pubDate>
+      <author>Housing, Infrastructure and Communities Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Members of the media are invited to an infrastructure announcement with Paul Connors, Member of Parliament for Avalon, the Honourable Barry Petten, Minister of Transportation and Infrastructure and Minister of Municipal and Community Affairs, and His Worship Darrin Bent, Mayor of Conception Bay Sout...</description>
+    </item>
+    <item>
+      <title>Federal government invests in a new energy-efficient roof for the Rozynski Art</title>
+      <link>https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-a-new-energy-efficient-roof-for-the-rozynski-art.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-a-new-energy-efficient-roof-for-the-rozynski-art.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:15:28 GMT</pubDate>
+      <author>Housing, Infrastructure and Communities Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Rozynski Art Centre is getting a new roof that will enable it to achieve significant energy savings thanks to a $156,200 investment from the federal government under the Green and Inclusive Community Buildings Program (GICB).</description>
+    </item>
+    <item>
+      <title>Minister MacKinnon to announce investments to strengthen Canada's transportation network</title>
+      <link>https://www.canada.ca/en/transport-canada/news/2026/12/minister-mackinnon-to-announce-investments-to-strengthen-canadas-transportation-network.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/transport-canada/news/2026/12/minister-mackinnon-to-announce-investments-to-strengthen-canadas-transportation-network.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:08:51 GMT</pubDate>
+      <author>Transport Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Minister of Transport and Leader of the Government in the House of Commons, the Honourable Steven MacKinnon, will announce investments to strengthen Canada's transportation network. The Honourable Jamie Moses, Manitoba Minister of Business, Mining, Trade and Job Creation, will also be in attenda...</description>
+    </item>
+    <item>
+      <title>Government of Canada invests nearly $1 million in Cumberland County infrastructure to build stronger communities</title>
+      <link>https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/government-of-canada-invests-nearly-1-million-in-cumberland-county-infrastructure-to-build-stronger-communities.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/government-of-canada-invests-nearly-1-million-in-cumberland-county-infrastructure-to-build-stronger-communities.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:07:09 GMT</pubDate>
+      <author>Atlantic Canada Opportunities Agency</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Build Communities Strong Fund supports communities across Atlantic Canada by building reliable infrastructure at a speed and scale not seen in generations</description>
+    </item>
+    <item>
+      <title>PS Rochefort to announce FedNor funding to help Nipissing University move forward with a major expansion to support new programming</title>
+      <link>https://www.canada.ca/en/fednor/news/2026/12/ps-rochefort-to-announce-fednor-funding-to-help-nipissing-university-move-forward-with-a-major-expansion-to-support-new-programming.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/fednor/news/2026/12/ps-rochefort-to-announce-fednor-funding-to-help-nipissing-university-move-forward-with-a-major-expansion-to-support-new-programming.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:05:00 GMT</pubDate>
+      <author>Federal Economic Development Agency for Northern Ontario - FedNor</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Pauline Rochefort, Parliamentary Secretary to the Secretary of State (Rural Development), and Member of Parliament for Nipissing-Timiskaming, will make a significant FedNor announcement to pave the way for Nipissing University to expand and build for the future. The announcement will be made on beha...</description>
+    </item>
+    <item>
+      <title>Prime Minister Carney launches Economic Partnership Framework with Singapore to expand trade and strengthen economic security</title>
+      <link>https://www.pm.gc.ca/en/news/news-releases/2026/12/17/prime-minister-carney-launches-economic-partnership-framework</link>
+      <guid isPermaLink="false">https://www.pm.gc.ca/en/news/news-releases/2026/12/17/prime-minister-carney-launches-economic-partnership-framework</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <author>PMO | Prime Minister of Canada</author>
+      <source_id>prime_minister_news</source_id>
+      <source_name>Prime Minister of Canada</source_name>
+      <source_icon>https://www.pm.gc.ca/themes/pm_theme/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/icons/fb.jpg</story_image>
+      <description>Canada’s government is building our strength at home and diversifying our partnerships abroad. Singapore – a global financial, commercial, and innovation hub – is a key partner in our mission to unlock new opportunities for Canadian workers and businesses.To that end, the Prime Minister, Mark Carney...</description>
+    </item>
+    <item>
+      <title>Statement from Minister of National Defence on the Final Report on the Restorative Engagement Program</title>
+      <link>https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-minister-of-national-defence-on-the-final-report-on-the-restorative-engagement-program.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-minister-of-national-defence-on-the-final-report-on-the-restorative-engagement-program.html</guid>
+      <pubDate>Thu, 17 Dec 2026 14:23:17 GMT</pubDate>
+      <author>National Defence</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Honourable Minister of National Defence, David J. McGuinty, issued the following statement on the Final Report on the Restorative Engagement Program on sexual misconduct.</description>
+    </item>
+    <item>
+      <title>U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister</title>
+      <link>https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237?cmp=rss</link>
+      <guid isPermaLink="false">9.7465237</guid>
+      <pubDate>Thu, 17 Dec 2026 14:17:15 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/0c1dab0c-9339-4f5b-acda-90225580a662,1797515385524/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C75%2C5901%2C3319%29%3B</story_image>
+      <description>The U.K. will abolish Parliament's unelected 700-year-old House of Lords under sweeping reforms designed to carry out the "rewiring" of the British state and spread power around the country, Prime Minister Andy Burnham said on Thursday.</description>
+    </item>
+    <item>
+      <title>Vancouver Council Delays Decision on a 10.5 Per Cent Tax Hike</title>
+      <link>https://thetyee.ca/News/2026/12/17/Vancouver-Council-Delays-Decision-Tax-Hike/</link>
+      <guid isPermaLink="false">https://thetyee.ca/News/2026/12/17/Vancouver-Council-Delays-Decision-Tax-Hike/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:10:00 GMT</pubDate>
+      <author>Katie Hyslop</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/News/2025/12/09/VancouverCityHall_page_thumb_.jpg</story_image>
+      <description>A proposed police budget increase draws scrutiny from the new council.</description>
+    </item>
+    <item>
+      <title>Alberta Has Muzzled Its Universities. That Affects Everyone</title>
+      <link>https://thetyee.ca/Opinion/2026/12/17/Alberta-Government-Muzzling-Universities-Affects-Everyone/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Opinion/2026/12/17/Alberta-Government-Muzzling-Universities-Affects-Everyone/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:10:00 GMT</pubDate>
+      <author>Mohammed El Hazzouri</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Opinion/2026/12/16/UniversityAlbertaRutherfordLibrary.jpeg</story_image>
+      <description>Bill 38 requires boards to be neutral on ‘political, social or ideological matters,’ leaving academics more vulnerable.</description>
+    </item>
+    <item>
+      <title>Transport Canada approves Marine Atlantic to continue operation of the MV Leif Ericson during the peak 2027 season to meet growing passenger demand for ferry services</title>
+      <link>https://www.canada.ca/en/transport-canada/news/2026/12/transport-canada-approves-marine-atlantic-to-continue-operation-of-the-mv-leif-ericson-during-the-peak-2027-season-to-meet-growing-demand-for-ferry.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/transport-canada/news/2026/12/transport-canada-approves-marine-atlantic-to-continue-operation-of-the-mv-leif-ericson-during-the-peak-2027-season-to-meet-growing-demand-for-ferry.html</guid>
+      <pubDate>Thu, 17 Dec 2026 14:04:42 GMT</pubDate>
+      <author>Transport Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Reliable ferry service is vital to Newfoundland and Labrador's economy. It supports tourism, enables businesses to move goods and connect with markets, and provides residents with a link to services, family, and opportunities elsewhere in Canada. Marine Atlantic Inc. operates Canada’s only constitut...</description>
+    </item>
+    <item>
+      <title>As fish sauce plant gets demolished, St. Mary's, N.L., lures tourists with 'smell forecasts'</title>
+      <link>https://www.cbc.ca/news/canada/newfoundland-labrador/st-marys-smell-forecast-9.7462211?cmp=rss</link>
+      <guid isPermaLink="false">9.7462211</guid>
+      <pubDate>Thu, 17 Dec 2026 13:30:00 GMT</pubDate>
+      <author>Laura Howells</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/8dc63747-1cf5-4a79-9dae-c1fe70735676,1797353710181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C730%2C5712%2C3213%29%3B</story_image>
+      <description>The abandoned fish sauce plant is finally being demolished in St. Mary's after 25 years reeking of rotting fish. Now, locals are delivering daily "smell forecasts" to lure tourists to their de-stinkified community.</description>
+    </item>
+    <item>
+      <title>TikTok hit with record fine of more than $2B US by EU regulators</title>
+      <link>https://www.cbc.ca/news/business/brussels-eu-tiktok-penalty-9.7465099?cmp=rss</link>
+      <guid isPermaLink="false">9.7465099</guid>
+      <pubDate>Thu, 17 Dec 2026 13:25:46 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/8fdc6f93-d3c5-4450-95fc-fe6fb610ed94,1797509540148/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5858%2C3295%29%3B</story_image>
+      <description>European Union digital regulators hit TikTok with a record 1.9-billion-euro ($2.9 billion Cdn) fine on Thursday for addictive design features such as infinite scroll and autoplay, which they say are harmful to users of the video-sharing platform, including many children.</description>
+    </item>
+    <item>
+      <title>Sara Duterte of Philippines, VP and 2028 presidential contender, impeached by country's senators</title>
+      <link>https://www.cbc.ca/news/world/philippines-impeachment-vp-duterte-9.7465076?cmp=rss</link>
+      <guid isPermaLink="false">9.7465076</guid>
+      <pubDate>Thu, 17 Dec 2026 11:18:22 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a874334f-baf9-4179-b9e6-4990d2d5054e,1797502823243/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C521%2C5000%2C2812%29%3B</story_image>
+      <description>Philippine senators, acting as impeachment judges, on Thursday found Vice-President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.</description>
+    </item>
+    <item>
+      <title>Why Moscow's alleged cyberattack on the U.K. adds a rung on the 'escalation ladder'</title>
+      <link>https://www.cbc.ca/news/world/russia-cyber-attack-fsb-16-center-9.7463983?cmp=rss</link>
+      <guid isPermaLink="false">9.7463983</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
+      <author>Mark Gollom</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a0c2ccb2-e39f-4c78-8b93-15b949b52593,1797454750318/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C4370%2C2458%29%3B</story_image>
+      <description>What is the secretive cyber unit accused of being behind attacks on Poland and the U.K.? CBC News looks at FSB Centre 16, its operations, its targets and why its recent activities could prove worrisome.</description>
+    </item>
+    <item>
+      <title>Computer repair man under investigation in intimate images case involving more than 100 alleged victims</title>
+      <link>https://www.cbc.ca/news/canada/nova-scotia/computer-repair-man-intimate-images-investigation-women-speaking-out-9.7464680?cmp=rss</link>
+      <guid isPermaLink="false">9.7465078</guid>
+      <pubDate>Thu, 17 Dec 2026 10:14:18 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a47e6f08-b093-4de4-9c94-1e34d7c9f89d,1797470422615/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Cree Nation government issues moratorium on caribou hunting as herds decline</title>
+      <link>https://www.cbc.ca/news/canada/north/cree-caribou-moratium-eeyou-istchee-9.7461406?cmp=rss</link>
+      <guid isPermaLink="false">9.7461406</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
+      <author>Vanna Blacksmith</author>
+      <source_id>cbc_indigenous</source_id>
+      <source_name>CBC | Indigenous</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/b6529732-0d40-4d6f-84a3-6f24b33a579e,1797283564559/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C105%2C2048%2C1152%29%3B</story_image>
+      <description>The pause comes as Cree leadership moves to protect the Leaf River and George River herds, which have both been in dramatic decline in recent years.</description>
+    </item>
+    <item>
+      <title>This site says it sells handmade crafts, but the details don’t add up</title>
+      <link>https://www.cbc.ca/news/canada/nova-scotia/craft-folk-site-verifying-images-stories-canadian-crafters-9.7463692?cmp=rss</link>
+      <guid isPermaLink="false">9.7463692</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
+      <author>Elizabeth McMillan</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/ca976acc-7f52-4499-b199-d9de971cc00e,1797516409011/full/max/0/default.jpg?im=Crop%2Crect%3D%2856%2C32%2C609%2C342%29%3B</story_image>
+      <description>There’s something a little off with a site selling goods it describes as crafted by hand in a quaint workshop near the waterfront in Lunenburg, N.S.</description>
+    </item>
+    <item>
+      <title>Case worker flagged concerns weeks before Manitoba child's death in CFS care: former staffers</title>
+      <link>https://www.cbc.ca/news/canada/manitoba/waywayseecappo-death-long-plain-supervisor-removal-9.7464777?cmp=rss</link>
+      <guid isPermaLink="false">9.7464777</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
+      <author>Kristin Annable, Michelle Allan</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1.6248207,1744147289000/full/max/0/default.jpg?im=Crop%2Crect%3D%2828%2C0%2C795%2C447%29%3B</story_image>
+      <description>A month before a four-year-old Manitoba girl died in foster care last August, a worker recommended to supervisors that the child and her sisters be removed from the home, according to two former staffers with the agency involved.</description>
+    </item>
+    <item>
+      <title>Trump vetoes new bill requiring release of Epstein files minutes before deadline</title>
+      <link>https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054?cmp=rss</link>
+      <guid isPermaLink="false">9.7465054</guid>
+      <pubDate>Thu, 17 Dec 2026 09:37:04 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/aa5ca796-ee35-47dc-8cc7-7e9efeebc377,1797483923678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C594%2C334%29%3B</story_image>
+      <description>U.S. President Donald Trump vetoed a bill on Wednesday that aims to force the release of more records related to the convicted sex offender Jeffrey Epstein for survivors and prosecutors, setting up a likely clash with Congress over an issue that has dogged his administration.</description>
+    </item>
+    <item>
+      <title>Powwow dancer makes boy his own bustle so he can live his dreams of dancing</title>
+      <link>https://www.cbc.ca/news/indigenous/patrick-mitsuing-bustle-donation-9.7464136?cmp=rss</link>
+      <guid isPermaLink="false">9.7464136</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Louise BigEagle</author>
+      <source_id>cbc_indigenous</source_id>
+      <source_name>CBC | Indigenous</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/9e3f1199-36d1-44e2-b0b4-f67bb19cfc56,1797452202010/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C835%2C3024%2C1701%29%3B</story_image>
+      <description>Champion fancy dancer Patrick Mitsuing from Makwa Sahgaiehcan First Nation recently travelled to New Mexico to give a young fan a unique gift.</description>
+    </item>
+    <item>
+      <title>How a Canadian hospital turns discarded placentas into innovative way to heal wounds</title>
+      <link>https://www.cbc.ca/news/health/placenta-donation-program-9.7464683?cmp=rss</link>
+      <guid isPermaLink="false">9.7464683</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Lauren Pelley</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/be0f15a9-c397-417c-bd0f-243f30219401,1797457107894/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B</story_image>
+      <description>A Toronto hospital turns the sac surrounding donated placentas into skin-like bandages that can speed up healing for hard-to-treat wounds. It might sound unusual, but the team says other facilities can learn from their approach.</description>
+    </item>
+    <item>
+      <title>Ottawa elementary school institutes cartwheel crackdown</title>
+      <link>https://www.cbc.ca/news/canada/ottawa/ottawa-elementary-school-institutes-cartwheel-crackdown-9.7463492?cmp=rss</link>
+      <guid isPermaLink="false">9.7463492</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Rebecca Zandbergen</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/e12b0d1c-e7a1-4b2a-bdf2-c8319d78d9c5,1797514993142/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C207%2C1614%2C907%29%3B</story_image>
+      <description>This fall, Ottawa's Mary Honeywell Elementary School began enforcing a ban on gymnastics during recess. The board says its safety guidelines require supervision and safety mats for manoeuvres such as handstands and cartwheels, but some say the policy unfairly targets girls and punishes free play.</description>
+    </item>
+    <item>
+      <title>How safe is your bank account? Cybersecurity pros say don't panic</title>
+      <link>https://www.cbc.ca/news/business/canada-bank-account-safety-9.7464941?cmp=rss</link>
+      <guid isPermaLink="false">9.7464941</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Jeff Lagerquist</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1c9505cc-0113-4838-96c9-fc186c06be6a,1797469258360/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B</story_image>
+      <description>Cybersecurity experts say there's no reason for Canadians to withdraw significant savings from their bank accounts, as the federal government recommends cash and paper financial statements to safeguard against "digital disruptions" amid a wave of digital attacks.</description>
+    </item>
+    <item>
+      <title>Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters</title>
+      <link>https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867?cmp=rss</link>
+      <guid isPermaLink="false">9.7462867</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Murray Brewster</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/261a2279-561a-45bf-a76b-74ce4b36bedb,1797374791337/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C3000%2C1687%29%3B</story_image>
+      <description>Canada's air force has recommended retiring its troubled Cyclone maritime helicopters, estimating a replacement fleet could save taxpayers between $6 billion and $8 billion over the coming decade. The proposal faces resistance within the Defence Department and the Carney government, partly because t...</description>
+    </item>
+    <item>
+      <title>Carly Rae Jepsen is everywhere right now — even Vice City</title>
+      <link>https://www.cbc.ca/news/entertainment/carly-rae-jepsen-gta6-heated-rivalry-juno-awards-9.7464521?cmp=rss</link>
+      <guid isPermaLink="false">9.7464521</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Griffin Jaeger</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/c19299d4-7f33-44c8-9e0b-d263c14e4189,1797453989272/full/max/0/default.jpg?im=Crop%2Crect%3D%28119%2C1076%2C4671%2C2627%29%3B</story_image>
+      <description>Between dropping new music, writing for Broadway, watching her decade-old song hit the charts for the first time and becoming a mom, Carly Rae Jepsen has a lot to celebrate. The Canadian pop star is also hosting the Junos — and performing, too.</description>
+    </item>
+    <item>
+      <title>Airport firefighters say staffing levels could lead to tragedy on Canada's runways</title>
+      <link>https://www.cbc.ca/news/canada/montreal/firefighter-union-canadian-airports-staffing-shortages-9.7463951?cmp=rss</link>
+      <guid isPermaLink="false">9.7463951</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Leah Hendry, Douglas Gelevan</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a00a1bbe-0d28-4f4c-9c28-ed94cdbcf640,1797453250182/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C121%2C550%2C309%29%3B</story_image>
+      <description>Among Canada's three busiest airports, only Vancouver meets international standards for on-site firefighting staff, leaving Montreal and Toronto reliant on municipal backup during an emergency. With passenger traffic at YUL projected to jump more than 50 per cent by 2035, unions are pushing Ottawa t...</description>
+    </item>
+    <item>
+      <title>RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts</title>
+      <link>https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671?cmp=rss</link>
+      <guid isPermaLink="false">9.7464671</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Raffy Boudjikanian</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/55a68020-dc85-4603-be5e-a3ad339890be,1797473755385/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C4032%2C2268%29%3B</story_image>
+      <description>The RCMP has discontinued all structural investigations into war crimes abroad, including a scarcely advertized probe into the Israel-Hamas conflict, the national police force told CBC News. It did not clarify reasons for the decision nor when it took effect.</description>
+    </item>
     <item>
       <title>Watchdog calls for review of military police powers after ‘failures’ in probe of CFB Edmonton fire</title>
       <link>https://www.cbc.ca/news/canada/edmonton/canada-military-police-watchdog-report-edmonton-fire-9.7465051?cmp=rss</link>
@@ -1786,7 +2218,7 @@ The post ‘We can make change within the world of politics’ says water protec
       <description>The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one.</description>
     </item>
     <item>
-      <title>Alberta government hit by cyberattack, personal data accessed: minister</title>
+      <title>Why experts recommend password managers to shield against cyberattacks</title>
       <link>https://www.cbc.ca/news/politics/ai-cyberattacks-report-9.7462628?cmp=rss</link>
       <guid isPermaLink="false">9.7462778</guid>
       <pubDate>Tue, 15 Dec 2026 20:03:46 GMT</pubDate>
@@ -1794,7 +2226,7 @@ The post ‘We can make change within the world of politics’ says water protec
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/2e1a923f-cca1-4d65-82c9-0898abf46597,1797451571718/full/max/0/default.jpg?im=Crop%2Crect%3D%281280%2C0%2C7680%2C4320%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/2a8c9f09-a807-462c-bffa-276a417b97a6,1797470690368/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
@@ -28983,7 +29415,7 @@ The post Chiefs question motive behind Indian Act talks after meeting with Carne
       <description>Winnipeg, Manitoba – On November 10, the Honourable François-Philippe Champagne, Minister of Finance and National Revenue, will participate in an armchair discussion at an event hosted by The Winnipeg Chamber of Commerce.</description>
     </item>
     <item>
-      <title>Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges</title>
+      <title>Republican senator accuses Lutnick of hurting Trump, U.S. by not stopping Nvidia chip smuggling</title>
       <link>https://www.cbc.ca/news/world/nvidia-chips-china-ban-9.7416670?cmp=rss</link>
       <guid isPermaLink="false">9.7414711</guid>
       <pubDate>Mon, 09 Nov 2026 13:48:50 GMT</pubDate>
@@ -28991,7 +29423,7 @@ The post Chiefs question motive behind Indian Act talks after meeting with Carne
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/22d4082a-2e2c-4abb-b98a-9176479a4b50,1796747137882/full/max/0/default.jpg?im=Crop%2Crect%3D%28416%2C1632%2C4036%2C2270%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/5f22ff4c-d517-48f1-a23a-4271c59d4391,1797520169681/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
