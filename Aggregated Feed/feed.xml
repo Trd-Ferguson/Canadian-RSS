@@ -5,8 +5,56 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:30:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:42:49 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Watchdog calls for review of military police powers after ‘failures’ in probe of CFB Edmonton fire</title>
+      <link>https://www.cbc.ca/news/canada/edmonton/canada-military-police-watchdog-report-edmonton-fire-9.7465051?cmp=rss</link>
+      <guid isPermaLink="false">9.7465051</guid>
+      <pubDate>Thu, 17 Dec 2026 04:45:30 GMT</pubDate>
+      <author>Lisa Johnson</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/81202bb8-7acd-42ae-b40d-e318f0bf59bc,1797482251452/full/max/0/default.jpg?im=Crop%2Crect%3D%28500%2C1295%2C2505%2C1409%29%3B</story_image>
+      <description>Canada's military police watchdog is calling for Defence Minister David McGuinty to order an independent review into whether military police should investigate serious crimes in light of what it suggests was a botched investigation into a house fire at Canadian Forces Base Edmonton.</description>
+    </item>
+    <item>
+      <title>Porter reaches deal with pilots, averting a holiday travel strike</title>
+      <link>https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034?cmp=rss</link>
+      <guid isPermaLink="false">9.7465034</guid>
+      <pubDate>Thu, 17 Dec 2026 03:11:58 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/14ae7aa5-d44f-4dcd-97e1-41b4fb25fec9,1797477373780/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C123%2C4166%2C2343%29%3B</story_image>
+      <description>The union representing Porter Airlines pilots says they have struck a deal with the carrier, averting a strike less than a day before the deadline at the height of the holiday travel period.</description>
+    </item>
+    <item>
+      <title>Lottery corporations sue gambling company bet365, saying it operates in some provinces illegally</title>
+      <link>https://www.cbc.ca/news/canada/manitoba/provincial-lottery-corporations-sue-bet365-9.7464822?cmp=rss</link>
+      <guid isPermaLink="false">9.7464822</guid>
+      <pubDate>Thu, 17 Dec 2026 02:21:19 GMT</pubDate>
+      <author>Erin DeBooy</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/16127d0d-8870-403f-8a20-857483150600,1797471741594/full/max/0/default.jpg?im=Crop%2Crect%3D%2886%2C76%2C5723%2C3219%29%3B</story_image>
+      <description>A coalition of provincial lottery corporations — including Manitoba Liquor &amp; Lotteries — is suing an offshore online gambling site it says is illegally offering services in some provinces.</description>
+    </item>
+    <item>
+      <title>Prime Minister Carney meets with Prime Minister of Singapore Lawrence Wong</title>
+      <link>https://www.pm.gc.ca/en/news/readouts/2026/12/16/prime-minister-carney-meets-prime-minister-singapore-lawrence-wong</link>
+      <guid isPermaLink="false">https://www.pm.gc.ca/en/news/readouts/2026/12/16/prime-minister-carney-meets-prime-minister-singapore-lawrence-wong</guid>
+      <pubDate>Thu, 17 Dec 2026 01:37:25 GMT</pubDate>
+      <author>PMO | Prime Minister of Canada</author>
+      <source_id>prime_minister_news</source_id>
+      <source_name>Prime Minister of Canada</source_name>
+      <source_icon>https://www.pm.gc.ca/themes/pm_theme/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/icons/fb.jpg</story_image>
+      <description>Today, the Prime Minister, Mark Carney, met with the Prime Minister of Singapore, Lawrence Wong, during Prime Minister Wong’s visit to Canada – the first bilateral visit to Canada by a Singaporean Prime Minister since 1995.The leaders announced the signing of the new Canada-Singapore Economic Partne...</description>
+    </item>
     <item>
       <title>Trump administration ending deportation protection for Sudanese nationals in U.S.</title>
       <link>https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914?cmp=rss</link>
@@ -18,6 +66,18 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/a5f1061b-6ece-4456-ae3c-853eb621c3cc,1797469177386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5500%2C3093%29%3B</story_image>
       <description>The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war.</description>
+    </item>
+    <item>
+      <title>Murder suspect son admits lying about the day his father was killed on Sunshine Coast</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/murder-suspect-son-admits-lying-about-the-day-his-father-was-killed-on-sunshine-coast-9.7464868?cmp=rss</link>
+      <guid isPermaLink="false">9.7464868</guid>
+      <pubDate>Thu, 17 Dec 2026 00:28:59 GMT</pubDate>
+      <author>Karin Larsen</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a8ed9876-6d6e-4234-b347-38d1a9522d6a,1797464221208/full/max/0/default.jpg?im=Crop%2Crect%3D%2864%2C33%2C796%2C447%29%3B</story_image>
+      <description>Jackson Doyle testified that he wasn’t truthful about events that took place on the day Henry Doyle was killed because he thought the information he provided to police was “inconsequential” and “not relevant.”</description>
     </item>
     <item>
       <title>Pet names and executors among information exposed in Willful data breach</title>
