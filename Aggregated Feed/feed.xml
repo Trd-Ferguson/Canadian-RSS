@@ -5,8 +5,80 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:38:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:37:39 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Driver Killed Three People on Truth and Reconciliation Day</title>
+      <link>https://thetyee.ca/News/2026/12/18/Driver-Killed-Three-People-Truth-Reconciliation-Day/</link>
+      <guid isPermaLink="false">https://thetyee.ca/News/2026/12/18/Driver-Killed-Three-People-Truth-Reconciliation-Day/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:40:00 GMT</pubDate>
+      <author>Josh Kozelj</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/News/2026/12/17/StephanieSplocktonEarlHolland.jpg</story_image>
+      <description>Family members still have questions about the collision, which killed two Elders during a Tsawwassen First Nation event.</description>
+    </item>
+    <item>
+      <title>Why BC Needs to Reverse Its Destructive Student Loan Changes</title>
+      <link>https://thetyee.ca/Opinion/2026/12/18/BC-Needs-Reverse-Student-Loan-Changes/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Opinion/2026/12/18/BC-Needs-Reverse-Student-Loan-Changes/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 GMT</pubDate>
+      <author>Janet Newbury</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Opinion/2026/12/17/WomanStudying.jpg</story_image>
+      <description>The Conservatives instituted a blanket ban for private post-secondary institutions. It’s leaving students in the lurch, and undermining BC’s future.</description>
+    </item>
+    <item>
+      <title>Here’s How LNG Exports Will Make Your Life More Expensive</title>
+      <link>https://thetyee.ca/Opinion/2026/12/18/LNG-Exports-Life-More-Expensive/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Opinion/2026/12/18/LNG-Exports-Life-More-Expensive/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:20:00 GMT</pubDate>
+      <author>David Climenhaga</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Opinion/2026/12/17/WorkersLNGCanada.jpg</story_image>
+      <description>Economist Jim Stanford warns the push for new markets will drive up prices.</description>
+    </item>
+    <item>
+      <title>BC Won’t Win with Adversarial Court Arguments</title>
+      <link>https://thetyee.ca/Analysis/2026/12/18/BC-Adversarial-Court-Arguments/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Analysis/2026/12/18/BC-Adversarial-Court-Arguments/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:10:00 GMT</pubDate>
+      <author>Adam Olsen</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Opinion/2026/12/17/CarolineElliottBinder.jpg</story_image>
+      <description>Attorney General Caroline Elliott has repealed guidance on making litigation more respectful of Indigenous human rights.</description>
+    </item>
+    <item>
+      <title>Metal detectorist finds man's wedding ring — 8 years later  | The Moment</title>
+      <link>https://www.cbc.ca/player/play/9.7466887?cmp=rss</link>
+      <guid isPermaLink="false">9.7466887</guid>
+      <pubDate>Fri, 18 Dec 2026 03:04:35 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1363958d-e0da-4c6f-a63f-5b7bf2a33ab8,1797558734182/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>John Gaskin tells the National about the moment hobbyist metal detectorist Aniko Kuti  found his long lost wedding ring, in London, Ont. — and what it meant to be reunited with the symbol of his love for his late wife.</description>
+    </item>
+    <item>
+      <title>OpenAI says evidence in B.C. will show a 'cascade of failures' involving Tumbler Ridge shooter</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/openai-lawyers-tumbler-ridge-evidence-cascade-of-failures-9.7466782?cmp=rss</link>
+      <guid isPermaLink="false">9.7466782</guid>
+      <pubDate>Fri, 18 Dec 2026 02:12:44 GMT</pubDate>
+      <author>Caroline Barghout</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/b7bf302d-0d40-4626-88dc-b441d7731192,1797554311694/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5000%2C2812%29%3B</story_image>
+      <description>OpenAI says witnesses, court records and evidence located in British Columbia will show that there was a "cascade of failures" involving the Tumbler Ridge shooter before she ever logged on to ChatGPT.</description>
+    </item>
     <item>
       <title>Former B.C. correctional officer pleads guilty to impersonating sister, accessing work database for own use</title>
       <link>https://www.cbc.ca/news/north-fraser-pretrial-centre-ex-correctional-officer-pleads-guilty-9.7466572?cmp=rss</link>
@@ -2879,7 +2951,7 @@ The post ‘We can make change within the world of politics’ says water protec
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/940e0a0c-1de1-4726-a6e1-cad432b66b06,1797547984326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C4000%2C2250%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/9be193c3-4e6d-462e-81a0-84bf88b2134d,1797557750645/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
@@ -30076,7 +30148,7 @@ The post Chiefs question motive behind Indian Act talks after meeting with Carne
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/81ac1591-d1c2-4216-b2f9-0e589a1cf1ff,1797526154060/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/f9bcc612-ee68-4252-a973-bc4e87909ce4,1797537064961/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
