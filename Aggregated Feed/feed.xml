@@ -5,8 +5,20 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:29:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:19:15 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Major League Baseball to bar ballclubs from wearing Pride Night hats, uniforms</title>
+      <link>https://www.cbc.ca/sports/baseball/mlb/mlb-pride-night-uniforms-manfred-9.7468597?cmp=rss</link>
+      <guid isPermaLink="false">9.7468597</guid>
+      <pubDate>Sat, 19 Dec 2026 03:35:00 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/f02096c7-1ba1-44ea-8ddb-6d4778d27f35,1797649728503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C393%2C9335%2C5250%29%3B</story_image>
+      <description>Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023.</description>
+    </item>
     <item>
       <title>In 2026, We Did Everything to the Max</title>
       <link>https://thetyee.ca/Culture/2026/12/18/2026-Everything-to-the-Max/</link>
@@ -68,7 +80,7 @@
       <description>Health Canada says a brand of eye drops is being recalled over the potential risk of infection.</description>
     </item>
     <item>
-      <title>MLS Cup final: Vancouver Whitecaps fans descend on B.C. Place for match against New England Revolution</title>
+      <title>MLS Cup final: Vancouver Whitecaps are MLS champions after beating New England Revolution 1-0</title>
       <link>https://www.cbc.ca/news/canada/british-columbia/livestory/mls-cup-final-vancouver-whitecaps-new-england-revolution-bc-place-live-updates-9.7464674?cmp=rss</link>
       <guid isPermaLink="false">9.7464674</guid>
       <pubDate>Sat, 19 Dec 2026 00:30:14 GMT</pubDate>
@@ -76,8 +88,8 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/2e14ec81-0694-4e43-8ef8-1ccc0014d9d5,1797642446537/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C756%2C4032%2C2268%29%3B</story_image>
-      <description />
+      <story_image>https://i.cbc.ca/ais/a0251a3e-a559-400d-ab05-2206dae84663,1797657615903/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C6127%2C3446%29%3B</story_image>
+      <description>EDITED [title] </description>
     </item>
     <item>
       <title>Federal government launches first national strategy for the elimination of tuberculosis</title>
@@ -126,6 +138,18 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/1e0f22d8-f907-43a1-bd8d-70297cfbf00a,1797628648749/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C125%2C1057%2C594%29%3B</story_image>
       <description>Jackson Doyle, who has pleaded not guilty to first-degree murder, faced cross-examination for a fourth straight day.</description>
+    </item>
+    <item>
+      <title>Tim Hortons removes seating, washroom access over safety at Kamloops, B.C., location</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/tim-hortons-removes-seats-kamloops-b-c-9.7468074?cmp=rss</link>
+      <guid isPermaLink="false">9.7468074</guid>
+      <pubDate>Fri, 18 Dec 2026 22:18:53 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/009c266e-e840-410a-b99c-4243f8c77870,1797634147706/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B</story_image>
+      <description>A Tim Hortons restaurant in downtown Kamloops, B.C., has removed all of its dining room seating and blocked off bathroom access due to concerns over safety.</description>
     </item>
     <item>
       <title>B.C. granted delay in top court mineral claims case ahead of planned DRIPA repeal</title>
