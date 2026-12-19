@@ -5,8 +5,69 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:28:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:43:38 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Flight headed to Aklavik, N.W.T., to fix power after 2-day outage</title>
+      <link>https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831?cmp=rss</link>
+      <guid isPermaLink="false">9.7468831</guid>
+      <pubDate>Sat, 19 Dec 2026 17:49:14 GMT</pubDate>
+      <author>Jessica Davey-Quantick</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/51b8203e-e956-4a39-b80e-2ce44eeb4e71,1797702150477/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C117%2C1265%2C711%29%3B</story_image>
+      <description>A charter flight carrying equipment and maintenance personnel left Yellowknife on Saturday morning bound for Aklavik, N.W.T., where dozens of residents have been without power for two days.</description>
+    </item>
+    <item>
+      <title>Another leading Google engineer resigns, warning AI is 'going too fast'</title>
+      <link>https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss</link>
+      <guid isPermaLink="false">9.7468800</guid>
+      <pubDate>Sat, 19 Dec 2026 17:04:40 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/8e8af9e8-435a-43ad-ac44-de6c39087ad1,1797698306415/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C522%2C5000%2C2812%29%3B</story_image>
+      <description>A second Google engineer has resigned because of concerns about artificial intelligence safety.</description>
+    </item>
+    <item>
+      <title>Semi hit by train near Portage la Prairie, Man., got stuck on black ice, company owner says</title>
+      <link>https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767?cmp=rss</link>
+      <guid isPermaLink="false">9.7468767</guid>
+      <pubDate>Sat, 19 Dec 2026 15:28:14 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/e6a7d21a-5114-4fbb-a557-b711ce237aeb,1797696832453/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B</story_image>
+      <description>The owner of the trucking company told CBC News that the driver was picking up a shipment of french fries in Portage la Prairie, Man., and was bound for the United States when the truck got stuck on black ice on a side road near the railway.</description>
+    </item>
+    <item>
+      <title>China cancels some Dune: Part Three screenings after costume designer's comments about the Dalai Lama</title>
+      <link>https://www.cbc.ca/news/entertainment/china-dalai-lama-dune-part-three-9.7468756?cmp=rss</link>
+      <guid isPermaLink="false">9.7468756</guid>
+      <pubDate>Sat, 19 Dec 2026 15:21:00 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/52e2ad11-8c16-4586-8c7a-1be0868773b2,1797691308389/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5672%2C3190%29%3B</story_image>
+      <description>China has cancelled some screenings of Dune: Part Three, apparently following comments by the film's costume designer on the Dalai Lama that stirred up controversy.</description>
+    </item>
+    <item>
+      <title>The First Rule of Smartphones: Keep Them Away from Kids</title>
+      <link>https://thewalrus.ca/smartphones-kids-safety/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201207</guid>
+      <pubDate>Sat, 19 Dec 2026 11:30:58 GMT</pubDate>
+      <author>Luc Rinaldi</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Rinaldi-Smartphones-1800.jpg</story_image>
+      <description>There are no right reasons for giving your children that phone. Delay, delay, delay
+The post The First Rule of Smartphones: Keep Them Away from Kids first appeared on The Walrus.</description>
+    </item>
     <item>
       <title>A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages</title>
       <link>https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064?cmp=rss</link>
@@ -92,6 +153,42 @@
       <description>Jason Voltaire a.k.a Martyn Bootyspoon worked on part of the long-awaited video game, composing music for part of a region in the game called La Perle. He spoke with Nantali Indongo about the experience and what he hopes players gain from it.</description>
     </item>
     <item>
+      <title>'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin</title>
+      <link>https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333?cmp=rss</link>
+      <guid isPermaLink="false">9.7464333</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Jorge Barrera, Tania Miranda Perez, Ivan Angelovski, Christian Paas-Lang</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/23e2139a-18ec-412d-bcef-ee5e2c79c4a7,1797463286719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>CBC News travelled to Mexico in October to track the deadly civil war within the Sinaloa cartel — one of the world's most powerful criminal organizations — as it spilled into the world of everyday Mexicans and tourist destinations like Mazatlán.</description>
+    </item>
+    <item>
+      <title>What would fish wear if they could walk among us? This artist has some ideas</title>
+      <link>https://www.cbc.ca/news/entertainment/ocean-creatures-fashion-9.7461268?cmp=rss</link>
+      <guid isPermaLink="false">9.7461268</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Sarah Berman</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d0a57f71-e9ec-41b3-ab27-c3b747364dff,1797285286576/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B</story_image>
+      <description>If you've never imagined a sockeye salmon in red sequins, or a crustacean sporting a bony corset, Los Angeles-based artist Squid Spelman is ready to change that.</description>
+    </item>
+    <item>
+      <title>Nana may be gone, but in her raisin bread, I keep looking for her</title>
+      <link>https://www.cbc.ca/news/canada/nana-raisin-bread-christmas-tradition-9.7429779?cmp=rss</link>
+      <guid isPermaLink="false">9.7429779</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Jennifer McGuire</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/9461eb78-d552-4a2f-a571-8d89336b5ca1,1795705019260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C26%2C504%2C283%29%3B</story_image>
+      <description>Every holiday, my Nana’s kitchen filled up with family and the scent of cinnamon and raisins, a recipe that lived inside her but somehow never transcended to the outside world. Not written down, not noted by any of us. With each attempt to capture it, I feel closer to bringing a part of her back.</description>
+    </item>
+    <item>
       <title>Major League Baseball to bar ballclubs from wearing Pride Night hats, uniforms</title>
       <link>https://www.cbc.ca/sports/baseball/mlb/mlb-pride-night-uniforms-manfred-9.7468597?cmp=rss</link>
       <guid isPermaLink="false">9.7468597</guid>
@@ -102,6 +199,18 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/f02096c7-1ba1-44ea-8ddb-6d4778d27f35,1797649728503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C393%2C9335%2C5250%29%3B</story_image>
       <description>Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023.</description>
+    </item>
+    <item>
+      <title>B.C.'s Coquihalla Highway closed amid heavy snowfall, Highway 4 closed on Vancouver Island</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610?cmp=rss</link>
+      <guid isPermaLink="false">9.7468610</guid>
+      <pubDate>Sat, 19 Dec 2026 03:29:28 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d84cc125-8ae5-4b35-a935-a333929ed90c,1797650189027/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C6%2C703%2C395%29%3B</story_image>
+      <description>The Coquihalla Highway (Highway 5) is closed in both directions between Hope and Merritt amid a snowfall warning for the stretch.</description>
     </item>
     <item>
       <title>In 2026, We Did Everything to the Max</title>
@@ -7297,7 +7406,7 @@ The post ITK president says historic Inuit-first ministers meeting marks progres
       <description>"I understand the grave responsibility entrusted to me as the President of the Public Board of Inquiry convened under the authority of the Minister of National Defence to examine the circumstances surrounding the tragic event that occurred on October 17, 2026, at Canadian Forces Base Wainwright.</description>
     </item>
     <item>
-      <title>CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire</title>
+      <title>Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care</title>
       <link>https://www.cbc.ca/news/politics/cfb-wainwright-public-inquiry-9.7457633?cmp=rss</link>
       <guid isPermaLink="false">9.7457641</guid>
       <pubDate>Fri, 11 Dec 2026 17:16:07 GMT</pubDate>
@@ -7305,7 +7414,7 @@ The post ITK president says historic Inuit-first ministers meeting marks progres
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/bfcc2158-86ae-4509-9b17-95465c1999d1,1797641288122/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/4c6bd3f5-30d0-4b12-ab58-f2de32c300e6,1797700902505/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C258%2C4942%2C2779%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
