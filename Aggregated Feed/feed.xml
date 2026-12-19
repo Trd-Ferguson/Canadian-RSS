@@ -5,8 +5,224 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:45:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:29:51 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>In 2026, We Did Everything to the Max</title>
+      <link>https://thetyee.ca/Culture/2026/12/18/2026-Everything-to-the-Max/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Culture/2026/12/18/2026-Everything-to-the-Max/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:40:00 GMT</pubDate>
+      <author>Mel Woods</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Culture/2026/12/16/ToMaxWkMain.jpg</story_image>
+      <description>From pop culture to politics, it was a brash, all-or-nothing year.</description>
+    </item>
+    <item>
+      <title>Why Athletes Tend to ‘Push Through Pain’</title>
+      <link>https://thetyee.ca/Sports/2026/12/18/Why-Athletes-Push-Through-Pain/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Sports/2026/12/18/Why-Athletes-Push-Through-Pain/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:30:00 GMT</pubDate>
+      <author>Tyler Olsen</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Sports/2026/12/16/AthletesPainWkMain.jpg</story_image>
+      <description>It’s not enough to simply tell them to stop.</description>
+    </item>
+    <item>
+      <title>Money and Power Ruled the Top Movies of 2026</title>
+      <link>https://thetyee.ca/Culture/2026/12/18/Money-and-Power-Ruled-Top-Movies-2026/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Culture/2026/12/18/Money-and-Power-Ruled-Top-Movies-2026/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:20:00 GMT</pubDate>
+      <author>Dorothy Woodend</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Culture/2026/12/15/Woodend2026FilmMain.jpg</story_image>
+      <description>From blockbusters to indie gems, the pains of late-stage capitalism took centre stage.</description>
+    </item>
+    <item>
+      <title>The Interesting Allure of Vancouver Listening Bars</title>
+      <link>https://thetyee.ca/Culture/2026/12/18/Interesting-Vancouver-Listening-Bars/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Culture/2026/12/18/Interesting-Vancouver-Listening-Bars/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:10:00 GMT</pubDate>
+      <author>Grace Shutti</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Culture/2026/12/15/ListeningBarsWkMain.jpg</story_image>
+      <description>Their focus on music is popular. What about dancing?</description>
+    </item>
+    <item>
+      <title>TheraTears Lubricant Eye Drops being recalled over infection risk</title>
+      <link>https://www.cbc.ca/news/canada/thera-tears-lubcricant-eye-drops-recall-9.7468514?cmp=rss</link>
+      <guid isPermaLink="false">9.7468514</guid>
+      <pubDate>Sat, 19 Dec 2026 00:55:00 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/8174d278-3936-4064-a52c-4e988f59f477,1797641159480/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C384%2C1031%2C579%29%3B</story_image>
+      <description>Health Canada says a brand of eye drops is being recalled over the potential risk of infection.</description>
+    </item>
+    <item>
+      <title>MLS Cup final: Vancouver Whitecaps fans descend on B.C. Place for match against New England Revolution</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/livestory/mls-cup-final-vancouver-whitecaps-new-england-revolution-bc-place-live-updates-9.7464674?cmp=rss</link>
+      <guid isPermaLink="false">9.7464674</guid>
+      <pubDate>Sat, 19 Dec 2026 00:30:14 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/2e14ec81-0694-4e43-8ef8-1ccc0014d9d5,1797642446537/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C756%2C4032%2C2268%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Federal government launches first national strategy for the elimination of tuberculosis</title>
+      <link>https://www.cbc.ca/news/health/tuberculosis-national-strategy-9.7468248?cmp=rss</link>
+      <guid isPermaLink="false">9.7468248</guid>
+      <pubDate>Fri, 18 Dec 2026 23:48:44 GMT</pubDate>
+      <author>Alexandra Mae Jones</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/371c5e14-1118-474b-8e30-e9b9cbf7c838,1797633223980/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3500%2C1968%29%3B</story_image>
+      <description>The federal government has released its first national strategy on the elimination of tuberculosis in Canada, an initiative that advocates have spent years calling for.</description>
+    </item>
+    <item>
+      <title>U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid</title>
+      <link>https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss</link>
+      <guid isPermaLink="false">9.7468301</guid>
+      <pubDate>Fri, 18 Dec 2026 23:48:26 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/fba27375-e1bd-4670-99e0-5251daa508a8,1797635558854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C182%2C4009%2C2255%29%3B</story_image>
+      <description>A U.S. army soldier on the team that captured ex-Venezuelan president Nicolás Maduro has been convicted of wire fraud in a case involving accusations that he used inside knowledge to win $400,000 US in Polymarket bets involving Maduro's downfall.</description>
+    </item>
+    <item>
+      <title>'Reckoning to come' says Indigenous youth leader after C-39 passes without amendments</title>
+      <link>https://www.cbc.ca/news/indigenous/bill-c-39-jeronimo-kataquapit-reaction-9.7468026?cmp=rss</link>
+      <guid isPermaLink="false">9.7468026</guid>
+      <pubDate>Fri, 18 Dec 2026 23:10:28 GMT</pubDate>
+      <author>Creeson Agecoutay</author>
+      <source_id>cbc_indigenous</source_id>
+      <source_name>CBC | Indigenous</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/37192b77-60ca-42c9-9da7-bb730e98c4bd,1797634909509/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1071%2C5712%2C3213%29%3B</story_image>
+      <description>The passing of Bill C-39 earlier this week was no surprise to Jeronimo Kataquapit, founder of the youth-led movement Here We Stand, who helped lead  a protest on Parliament Hill last week against the bill that aims to streamline major project approvals.</description>
+    </item>
+    <item>
+      <title>Son accused of killing father finishes testifying at own murder trial</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/accused-father-son-murder-jackson-doyle-9.7468114?cmp=rss</link>
+      <guid isPermaLink="false">9.7468114</guid>
+      <pubDate>Fri, 18 Dec 2026 22:41:23 GMT</pubDate>
+      <author>Karin Larsen</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1e0f22d8-f907-43a1-bd8d-70297cfbf00a,1797628648749/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C125%2C1057%2C594%29%3B</story_image>
+      <description>Jackson Doyle, who has pleaded not guilty to first-degree murder, faced cross-examination for a fourth straight day.</description>
+    </item>
+    <item>
+      <title>B.C. granted delay in top court mineral claims case ahead of planned DRIPA repeal</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/dripa-undrip-bc-mining-gitxaala-9.7468111?cmp=rss</link>
+      <guid isPermaLink="false">9.7468111</guid>
+      <pubDate>Fri, 18 Dec 2026 22:17:38 GMT</pubDate>
+      <author>The Canadian Press</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1.3538116,1460749537000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C103%2C1113%2C626%29%3B</story_image>
+      <description>The high court agreed to pause next month's hearing after B.C. said its plan to repeal the Declaration on the Rights of Indigenous Peoples Act would make the case "moot" — a move opposed by the Gitxaała and Ehattesaht First Nations.</description>
+    </item>
+    <item>
+      <title>Carney says he will be working on U.S. trade deal over the holidays</title>
+      <link>https://www.cbc.ca/news/politics/carney-trump-trade-negotiations-interview-9.7467811?cmp=rss</link>
+      <guid isPermaLink="false">9.7467811</guid>
+      <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
+      <author>John Paul Tasker</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/3e844b41-41fa-4e77-a26a-82e4d4b3b635,1797623186464/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C236%2C7501%2C4219%29%3B</story_image>
+      <description>Prime Minister Mark Carney said Friday that Canada has nearly reached a trade agreement with the U.S. to secure some tariff relief and he will work over the Christmas holidays to settle outstanding issues.</description>
+    </item>
+    <item>
+      <title>Cree dancer gifts boy fancy dance bustle</title>
+      <link>https://www.cbc.ca/player/play/9.7468096?cmp=rss</link>
+      <guid isPermaLink="false">9.7468096</guid>
+      <pubDate>Fri, 18 Dec 2026 21:53:33 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_indigenous</source_id>
+      <source_name>CBC | Indigenous</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/9e3f1199-36d1-44e2-b0b4-f67bb19cfc56,1797452202010/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C835%2C3024%2C1701%29%3B</story_image>
+      <description>Champion fancy dancer Patrick Mitsuing wanted to make and give a kid their very own bustle, so he asked people on his social media who they thought would love this gift. Mitsuing came across eight-year-old Lucas, who reminded him of himself as a boy. He flew to Albuquerque, N.M., to give the boy a p...</description>
+    </item>
+    <item>
+      <title>'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor</title>
+      <link>https://www.cbc.ca/news/world/andrew-mountbatten-windsor-channel-four-documentary-legal-issues-9.7466725?cmp=rss</link>
+      <guid isPermaLink="false">9.7466725</guid>
+      <pubDate>Fri, 18 Dec 2026 21:40:10 GMT</pubDate>
+      <author>Janet Davison</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1a8b537f-9052-403c-afb3-439338cc4690,1797551849579/full/max/0/default.jpg?im=Crop%2Crect%3D%2823%2C296%2C4640%2C2610%29%3B</story_image>
+      <description>If the former prince now known as Andrew Mountbatten-Windsor was expecting to keep a lower profile this year, a new documentary is only drawing him closer to the ongoing legal saga surrounding his friendship with the late convicted sex offender Jeffrey Epstein.</description>
+    </item>
+    <item>
+      <title>Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO</title>
+      <link>https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss</link>
+      <guid isPermaLink="false">9.7466993</guid>
+      <pubDate>Fri, 18 Dec 2026 21:25:34 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/e12a9233-c8a0-46b0-b966-d82457f34b08,1797598956293/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C343%2C7776%2C4374%29%3B</story_image>
+      <description>Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said ​he hoped his plea and sentence would give Thompson's family "some measure ...</description>
+    </item>
+    <item>
+      <title>At least 800 Parks Canada jobs safe from cuts, union says</title>
+      <link>https://www.cbc.ca/news/canada/north/parks-canada-job-cuts-800-employees-union-9.7467914?cmp=rss</link>
+      <guid isPermaLink="false">9.7467914</guid>
+      <pubDate>Fri, 18 Dec 2026 21:23:47 GMT</pubDate>
+      <author>Viktor Elias</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/580609cb-326e-4b52-ac03-4709be536bbe,1797628608536/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B</story_image>
+      <description>Parks Canada is expected to tell about 800 employees their jobs are no longer at risk on Friday, according to their union. The news follows Ottawa's announcement of $40 million in additional funding and a reversal of planned cuts to park warden positions.</description>
+    </item>
+    <item>
+      <title>Assault at Collins Bay Institution</title>
+      <link>https://www.canada.ca/en/correctional-service/news/2026/12/assault-at-collins-bay-institution.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/correctional-service/news/2026/12/assault-at-collins-bay-institution.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:06:01 GMT</pubDate>
+      <author>Correctional Service Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>On December 17, 2026, a peer support worker on parole was the victim of an assault by an inmate at Collins Bay Institution, a multi-level security federal institution. The peer support worker was attending the institution in a volunteer capacity. They were evaluated by staff members and transported ...</description>
+    </item>
+    <item>
+      <title>No sign of American fugitive in Canada after plane found abandoned in Quebec</title>
+      <link>https://www.cbc.ca/news/world/new-hampshire-manhunt-plane-quebec-9.7467774?cmp=rss</link>
+      <guid isPermaLink="false">9.7467774</guid>
+      <pubDate>Fri, 18 Dec 2026 20:56:27 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/53e41bda-e02f-4c91-a9b3-4ae249da5256,1797626251106/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C118%2C5621%2C3161%29%3B</story_image>
+      <description>Quebec provincial police say a manhunt is ongoing after an American fugitive landed a small plane at an airport near Montreal.</description>
+    </item>
     <item>
       <title>At least 3 infants in Gaza have died from extreme cold since winter began, officials say</title>
       <link>https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761?cmp=rss</link>
@@ -575,7 +791,7 @@ The post Temporary caribou hunting moratorium rolls out across Cree Nation of Ee
       <description>Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons announced an investment of up to $74.5 million through the Trade Diversification Corridors Fund to support the CorridorLink project, in partnership with CentrePort Canada Inc. This inve...</description>
     </item>
     <item>
-      <title>Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules</title>
+      <title>'I just wanted to make a change,' says Montrealer after Supreme Court win on random police stops</title>
       <link>https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss</link>
       <guid isPermaLink="false">9.7467066</guid>
       <pubDate>Fri, 18 Dec 2026 13:55:23 GMT</pubDate>
@@ -583,8 +799,20 @@ The post Temporary caribou hunting moratorium rolls out across Cree Nation of Ee
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/c10eb814-d0ac-45f5-acec-7a003138da82,1797620253751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1024%2C576%29%3B</story_image>
-      <description />
+      <story_image>https://i.cbc.ca/ais/f7d0453c-cbc6-4b5e-9522-f3000ddd3736,1797633285045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B</story_image>
+      <description>EDITED [title] </description>
+    </item>
+    <item>
+      <title>Canada invests in the future of green steel and strengthens its leadership in critical minerals processing</title>
+      <link>https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-invests-in-the-future-of-green-steel-and-strengthens-its-leadership-in-critical-minerals-processing.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-invests-in-the-future-of-green-steel-and-strengthens-its-leadership-in-critical-minerals-processing.html</guid>
+      <pubDate>Fri, 18 Dec 2026 13:40:58 GMT</pubDate>
+      <author>Innovation, Science and Economic Development Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>Today, the Honourable Mélanie Joly, Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions, announced a $125 million investment in ArcelorMittal Mining Canada to support its expansion through a new pellet grinding, screening and filtration system at the comp...</description>
     </item>
     <item>
       <title>Elizabeth Holmes seeks to overturn fraud conviction, alleges jury didn't see everything related to case</title>
@@ -655,8 +883,21 @@ The post Temporary caribou hunting moratorium rolls out across Cree Nation of Ee
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/4194dc50-b771-44f8-a186-0507e6067d05,1797613888840/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C179%2C3389%2C1906%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/50ce49f6-bc79-46c4-a0d9-bab32ebf51de,1797631050900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5128%2C2884%29%3B</story_image>
       <description>In a written statement on social media, Premier Paul St-Pierre Plamondon said that he has decided to suspend Nguyen from her duties until he is able to receive further clarification about her résumé. Quebec Conservative Leader Éric Duhaime and leader of Québec Solidaire Ruba Ghazal wrote on X that t...</description>
+    </item>
+    <item>
+      <title>As Data Centres Get Bigger, They May Just Break the World</title>
+      <link>https://thewalrus.ca/as-data-centres-get-bigger-they-may-just-break-the-world/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201160</guid>
+      <pubDate>Fri, 18 Dec 2026 11:30:38 GMT</pubDate>
+      <author>Paris Marx</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Marx-DataCentres-1800.jpg</story_image>
+      <description>It’s impossible to disentangle the infrastructure from all the harm it has enabled
+The post As Data Centres Get Bigger, They May Just Break the World first appeared on The Walrus.</description>
     </item>
     <item>
       <title>How a Nigerian student used AI to scam a Canadian man out of thousands of dollars</title>
@@ -1756,6 +1997,19 @@ The post Edmonton police offer $40K reward for information about Natanis Merasty
       <description>European Union digital regulators hit TikTok with a record 1.9-billion-euro ($2.9 billion Cdn) fine on Thursday for addictive design features such as infinite scroll and autoplay, which they say are harmful to users of the video-sharing platform, including many children.</description>
     </item>
     <item>
+      <title>Montreal Fired Seven Cops. How Many More Should Go?</title>
+      <link>https://thewalrus.ca/montreal-fired-seven-cops-how-many-more-should-go/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201177</guid>
+      <pubDate>Thu, 17 Dec 2026 11:30:43 GMT</pubDate>
+      <author>Toula Drimonis</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Drimonis-MontrealPolice-1800.jpg</story_image>
+      <description>Two stations are embroiled in scandal and misconduct allegations too disturbing to believe
+The post Montreal Fired Seven Cops. How Many More Should Go? first appeared on The Walrus.</description>
+    </item>
+    <item>
       <title>Sara Duterte of Philippines, VP and 2028 presidential contender, impeached by country's senators</title>
       <link>https://www.cbc.ca/news/world/philippines-impeachment-vp-duterte-9.7465076?cmp=rss</link>
       <guid isPermaLink="false">9.7465076</guid>
@@ -2675,6 +2929,19 @@ The post This public-sector union was once a pushover. Now it’s confronting Ca
       <description>Today, the Department of National Defence (DND) and the Canadian Armed Forces (CAF) released the report of the Independent Review Panel on Stars of Military Valour for the Afghanistan Campaign.</description>
     </item>
     <item>
+      <title>It’s Time to Start Shopping for Poilievre’s Replacement</title>
+      <link>https://thewalrus.ca/its-time-to-start-shopping-for-poilievres-replacement/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201165</guid>
+      <pubDate>Wed, 16 Dec 2026 17:55:56 GMT</pubDate>
+      <author>Linda Thornback</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Thornback-Poilievre-1800-1.jpg</story_image>
+      <description>Eleven contenders who could put the Conservatives back in power
+The post It’s Time to Start Shopping for Poilievre’s Replacement first appeared on The Walrus.</description>
+    </item>
+    <item>
       <title>Prince Harry and Meghan share relaxed family photo for the holidays</title>
       <link>https://www.cbc.ca/news/entertainment/harry-meghan-holiday-card-9.7463914?cmp=rss</link>
       <guid isPermaLink="false">9.7463914</guid>
@@ -3158,6 +3425,19 @@ Premiering November 22, National Housing Day, on NFB platforms, the National Fil
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/1c60c704-d92f-4d02-9a31-3099963532d0,1797370762307/full/max/0/default.jpg?im=Crop%2Crect%3D%2820%2C131%2C491%2C276%29%3B</story_image>
       <description>An animal advocacy group and veterinarian are voicing their concerns about an on-ice wiener dog race happening at an Ontario Hockey League (OHL) game this Friday.</description>
+    </item>
+    <item>
+      <title>Why Online Sales at Gap May Be Too Good to Be True</title>
+      <link>https://thewalrus.ca/why-online-sales-at-gap-may-be-too-good-to-be-true/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201120</guid>
+      <pubDate>Wed, 16 Dec 2026 11:30:18 GMT</pubDate>
+      <author>Thea Lim</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Lim-OnlineShopping-1800.jpg</story_image>
+      <description>The Competition Bureau is investigating the retailer. Why do we fall for suspicious marketing?
+The post Why Online Sales at Gap May Be Too Good to Be True first appeared on The Walrus.</description>
     </item>
     <item>
       <title>Jeremy Corbyn Interview: Gaza Genocide, Mark Carney and Militarization</title>
@@ -4398,7 +4678,7 @@ The post ‘We can make change within the world of politics’ says water protec
       <description>The Honourable Greg Fergus, Member of Parliament for Hull—Aylmer, will make a funding announcement on behalf of the Minister of Energy and Natural Resources at the Energy Modelling Hub’s Annual Forum.</description>
     </item>
     <item>
-      <title>Trump Will Make 2027 a Year of Hard Choices for Canada</title>
+      <title>What I Told a Roomful of Civil Servants about Trump’s Three Lessons for Canada</title>
       <link>https://thewalrus.ca/trump-will-make-2027-a-year-of-hard-choices-for-canada/</link>
       <guid isPermaLink="false">https://thewalrus.ca/?p=201096</guid>
       <pubDate>Tue, 15 Dec 2026 11:31:41 GMT</pubDate>
@@ -4407,8 +4687,8 @@ The post ‘We can make change within the world of politics’ says water protec
       <source_name>The Walrus</source_name>
       <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
       <story_image>https://walrus-assets.s3.amazonaws.com/img/jones_leadership_1800.jpg</story_image>
-      <description>Carney’s ambitions are enormous. Whether Ottawa can deliver on them is another matter
-The post Trump Will Make 2027 a Year of Hard Choices for Canada first appeared on The Walrus.</description>
+      <description>EDITED [title, summary] Canadians deserve the truth from the people in charge
+The post What I Told a Roomful of Civil Servants about Trump’s Three Lessons for Canada first appeared on The Walrus.</description>
     </item>
     <item>
       <title>Why the NDP Is Crying Foul over Alberta’s Rejigged Election Ridings</title>
