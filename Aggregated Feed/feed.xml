@@ -5,8 +5,56 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:43:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:16:12 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Romania accuses Russia of drones attacks on commercial ships in Black Sea</title>
+      <link>https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss</link>
+      <guid isPermaLink="false">9.7469000</guid>
+      <pubDate>Sat, 19 Dec 2026 21:43:58 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/09dda5eb-02d2-4ae2-9755-709c04de0da0,1797715754550/full/max/0/default.jpg?im=Crop%2Crect%3D%2814%2C0%2C3477%2C1955%29%3B</story_image>
+      <description>Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.</description>
+    </item>
+    <item>
+      <title>Israel PM decries 'violent witch hunt' against Arabs as anti-government unrest intensifies</title>
+      <link>https://www.cbc.ca/news/world/israel-protests-arabs-government-netanyahu-9.7468973?cmp=rss</link>
+      <guid isPermaLink="false">9.7468973</guid>
+      <pubDate>Sat, 19 Dec 2026 21:00:21 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/f514a1b1-7281-4e06-96cb-3be7c849b3d6,1797712784494/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C5437%2C3058%29%3B</story_image>
+      <description>Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.</description>
+    </item>
+    <item>
+      <title>Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files</title>
+      <link>https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss</link>
+      <guid isPermaLink="false">9.7468957</guid>
+      <pubDate>Sat, 19 Dec 2026 20:41:30 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B</story_image>
+      <description>In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her.</description>
+    </item>
+    <item>
+      <title>About 350,000 Albertans may be affected by cyberattack, province says</title>
+      <link>https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879?cmp=rss</link>
+      <guid isPermaLink="false">9.7468879</guid>
+      <pubDate>Sat, 19 Dec 2026 19:37:02 GMT</pubDate>
+      <author>Jennifer Keiller</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/236cd68c-ed64-4f4d-b84e-54ac1b51e3e2,1797704770691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C304%2C5829%2C3278%29%3B</story_image>
+      <description>The Alberta government estimates about 350,000 people may be affected by the recent cyberattack, but says that number could change as officials sift through the stolen data.</description>
+    </item>
     <item>
       <title>Flight headed to Aklavik, N.W.T., to fix power after 2-day outage</title>
       <link>https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831?cmp=rss</link>
@@ -32,7 +80,7 @@
       <description>A second Google engineer has resigned because of concerns about artificial intelligence safety.</description>
     </item>
     <item>
-      <title>Semi hit by train near Portage la Prairie, Man., got stuck on black ice, company owner says</title>
+      <title>Video shows moments before train crashes into semi trailer near Portage la Prairie, Man.</title>
       <link>https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767?cmp=rss</link>
       <guid isPermaLink="false">9.7468767</guid>
       <pubDate>Sat, 19 Dec 2026 15:28:14 GMT</pubDate>
@@ -41,7 +89,7 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/e6a7d21a-5114-4fbb-a557-b711ce237aeb,1797696832453/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B</story_image>
-      <description>The owner of the trucking company told CBC News that the driver was picking up a shipment of french fries in Portage la Prairie, Man., and was bound for the United States when the truck got stuck on black ice on a side road near the railway.</description>
+      <description>EDITED [title, summary] Boxes and bags of french fries were scattered in the snow around a railway track just east of Portage la Prairie on Saturday morning after a semi trailer carrying the processed potatoes was hit by a train at a crossing near an overpass overnight.</description>
     </item>
     <item>
       <title>China cancels some Dune: Part Three screenings after costume designer's comments about the Dalai Lama</title>
@@ -67,6 +115,18 @@
       <story_image>https://walrus-assets.s3.amazonaws.com/img/Rinaldi-Smartphones-1800.jpg</story_image>
       <description>There are no right reasons for giving your children that phone. Delay, delay, delay
 The post The First Rule of Smartphones: Keep Them Away from Kids first appeared on The Walrus.</description>
+    </item>
+    <item>
+      <title>Teens say they want real talk about deepfake nudes and non-consensual images</title>
+      <link>https://www.cbc.ca/news/canada/saskatchewan/sharing-intimate-images-9.7467817?cmp=rss</link>
+      <guid isPermaLink="false">9.7467817</guid>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate>
+      <author>Shawn Mullin, Janani Whitfield</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/cfa29977-2cab-4558-b506-d4d8cbfb5754,1797625985348/full/max/0/default.jpg?im=Crop%2Crect%3D%2813%2C0%2C2531%2C1423%29%3B</story_image>
+      <description>Teens say they're not hearing enough from parents and schools about the realities of non-consensual sharing of intimate images. Police say they're being forced to play catch-up with technology, while one expert offers insight into how to talk to your kids.</description>
     </item>
     <item>
       <title>A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages</title>
@@ -201,7 +261,7 @@ The post The First Rule of Smartphones: Keep Them Away from Kids first appeared 
       <description>Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023.</description>
     </item>
     <item>
-      <title>B.C.'s Coquihalla Highway closed amid heavy snowfall, Highway 4 closed on Vancouver Island</title>
+      <title>B.C.'s Coquihalla Highway reopens after more than 12 hours, Highway 1 closed for avalanche control</title>
       <link>https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610?cmp=rss</link>
       <guid isPermaLink="false">9.7468610</guid>
       <pubDate>Sat, 19 Dec 2026 03:29:28 GMT</pubDate>
@@ -209,8 +269,8 @@ The post The First Rule of Smartphones: Keep Them Away from Kids first appeared 
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/d84cc125-8ae5-4b35-a935-a333929ed90c,1797650189027/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C6%2C703%2C395%29%3B</story_image>
-      <description>The Coquihalla Highway (Highway 5) is closed in both directions between Hope and Merritt amid a snowfall warning for the stretch.</description>
+      <story_image>https://i.cbc.ca/ais/0175e758-f4f9-421e-8bde-f4e61469817c,1797701758522/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C781%2C439%29%3B</story_image>
+      <description>EDITED [title, summary] The Coquihalla Highway (Highway 5) was closed in both directions between Hope and Merritt for more than 12 hours amid a snowfall warning for the stretch.</description>
     </item>
     <item>
       <title>In 2026, We Did Everything to the Max</title>
@@ -7414,7 +7474,7 @@ The post ITK president says historic Inuit-first ministers meeting marks progres
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/4c6bd3f5-30d0-4b12-ab58-f2de32c300e6,1797700902505/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C258%2C4942%2C2779%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/06d593f9-5c00-4704-a9ff-2059f6f8474d,1797709493741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
