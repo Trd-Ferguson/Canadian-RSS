@@ -5,8 +5,56 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:42:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:45:45 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C.</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/snowmobile-death-bc-9.7469783?cmp=rss</link>
+      <guid isPermaLink="false">9.7469783</guid>
+      <pubDate>Sun, 20 Dec 2026 22:48:52 GMT</pubDate>
+      <author>Wolfgang Depner</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1.3458041,1456964303000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C95%2C960%2C540%29%3B</story_image>
+      <description>A 14-year-old boy from Calgary has died following an avalanche in the Quartz Creek snowmobiling area west of Golden, B.C.</description>
+    </item>
+    <item>
+      <title>Victoria Cross panel chair defends decision to not upgrade honours for Afghan war vets</title>
+      <link>https://www.cbc.ca/news/canada/sudbury/victoria-cross-jess-larochelle-afghan-war-9.7467186?cmp=rss</link>
+      <guid isPermaLink="false">9.7467186</guid>
+      <pubDate>Sun, 20 Dec 2026 22:03:13 GMT</pubDate>
+      <author>Jessica Pope</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1.6646500,1797621247547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C505%2C1378%2C775%29%3B</story_image>
+      <description>The head of the independent panel ordered to review information related to military honours from the Afghan War says that despite public criticism of the decision not to recommend upgrading 20 service medals to the Victoria Cross, "we did it in good faith."</description>
+    </item>
+    <item>
+      <title>Minister Anand speaks with Foreign Affairs Minister of Israel</title>
+      <link>https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-speaks-with-foreign-affairs-minister-of-israel.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-speaks-with-foreign-affairs-minister-of-israel.html</guid>
+      <pubDate>Sun, 20 Dec 2026 20:28:37 GMT</pubDate>
+      <author>Global Affairs Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Honourable Anita Anand, Minister of Foreign Affairs, spoke with her new Israeli counterpart, Foreign Minister Yair Lapid, and congratulated him on his appointment.</description>
+    </item>
+    <item>
+      <title>Avengers: Doomsday sets film box office record despite bad reviews</title>
+      <link>https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-part-three-box-office-record-9.7469680?cmp=rss</link>
+      <guid isPermaLink="false">9.7469680</guid>
+      <pubDate>Sun, 20 Dec 2026 19:55:57 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/445b025b-345f-4350-9ac1-54ebfe5e0335,1797796961825/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C156%2C3000%2C1687%29%3B</story_image>
+      <description>Marvel's Avengers: Doomsday shrugged off poor reviews to notch the highest-grossing opening of all time, collecting $365 million US in North American theatres and combining with Dune: Part Three to set a record for weekend moviegoing.</description>
+    </item>
     <item>
       <title>Second teen charged with murder of Toronto musician during home invasion: police</title>
       <link>https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss</link>
@@ -16,7 +64,7 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/1.5491108,1584712952000/full/max/0/default.jpg?im=Crop%2Crect%3D%28895%2C157%2C3915%2C2202%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/b5f13e78-c700-49b0-8ecb-bfa4f71bd092,1795691869752/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C1440%2C810%29%3B</story_image>
       <description>A 16-year-old boy has been arrested in connection with the death of a 39-year-old musician, who was killed during a midtown Toronto home invasion last month, police say.</description>
     </item>
     <item>
@@ -28,11 +76,11 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/842cffb6-122b-4852-b374-2c03c9eab274,1797786323007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5660%2C3183%29%3B</story_image>
-      <description>The City of Rochester and Monroe County in upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a sign of "blatant disrespect" toward Indigenous people.</description>
+      <story_image>https://i.cbc.ca/ais/fbb9fbff-3cc9-4e4b-a150-ee6f70dc2703,1797806949334/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5186%2C2917%29%3B</story_image>
+      <description>EDITED [summary] The City of Rochester and Monroe County in Upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a sign of "blatant disrespect" toward Indigenous people.</description>
     </item>
     <item>
-      <title>Missing air ambulance carrying 4 Canadians had reported electrical problem: TSB</title>
+      <title>Air ambulance carrying 4 Canadians reported electrical problem before disappearing: TSB</title>
       <link>https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591?cmp=rss</link>
       <guid isPermaLink="false">9.7469591</guid>
       <pubDate>Sun, 20 Dec 2026 17:25:22 GMT</pubDate>
@@ -41,7 +89,7 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/aba9ac2e-f848-434b-9ab6-febd8aca97a7,1791280126283/full/max/0/default.jpg?im=Crop%2Crect%3D%2818%2C0%2C2042%2C1148%29%3B</story_image>
-      <description>The Transportation Safety Board of Canada says an air ambulance carrying six people reported an electrical problem moments
+      <description>EDITED [title] The Transportation Safety Board of Canada says an air ambulance carrying six people reported an electrical problem moments
 before losing communication and disappearing earlier this year.</description>
     </item>
     <item>
@@ -91,6 +139,18 @@ before losing communication and disappearing earlier this year.</description>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/fc8e7a33-1b66-485a-a4c5-f5ebaf9e2bbf,1797615979361/full/max/0/default.jpg?im=Crop%2Crect%3D%28356%2C128%2C1223%2C687%29%3B</story_image>
       <description>Former senior managers of an international trade union with ties to Winnipeg are being sued for allegedly misspending millions of dollars on luxury homes and other perks for personal benefit.</description>
+    </item>
+    <item>
+      <title>We asked about faith in a public library. What we heard went far beyond religion</title>
+      <link>https://www.cbc.ca/news/canada/calgary/faith-giving-calgary-public-library-9.7458557?cmp=rss</link>
+      <guid isPermaLink="false">9.7458557</guid>
+      <pubDate>Sun, 20 Dec 2026 11:00:00 GMT</pubDate>
+      <author>Elise Stolte</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a4388ca7-f084-4f77-9482-fb805fbd5953,1797030236531/full/max/0/default.jpg?im=Crop%2Crect%3D%28164%2C133%2C3644%2C2049%29%3B</story_image>
+      <description>Faith is important to millions of Canadians. In a season of giving, CBC News asked Calgary residents how faith guides how they give and heard similar themes across faith traditions — and outside of them.</description>
     </item>
     <item>
       <title>Robinson Huron Treaty launches $16M Anishinaabemowin strategy to enhance language programs, learning</title>
@@ -197,7 +257,7 @@ before losing communication and disappearing earlier this year.</description>
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/90c96488-3354-4948-ae17-cda983b79e41,1797609965394/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C4240%2C2385%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/90c96488-3354-4948-ae17-cda983b79e41,1797794631589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C4240%2C2385%29%3B</story_image>
       <description>Jeff Cha, who was born and raised in Hamilton, started documenting his life of living on the streets as a way to "showcase a different perspective," and has found as small, mostly supportive community in the process.</description>
     </item>
     <item>
@@ -26630,7 +26690,7 @@ The post Kebaowek First Nation turns to Supreme Court to rule on UNDRIP, consult
       <description>Today, Parliamentary Secretary Ehsassi, met with community members and local leaders in North York to highlight key investments from Budget 2026: Masters of our destiny in community recreational facilities and ice rinks.</description>
     </item>
     <item>
-      <title>Cross Country Checkup: Whether it's your home or somewhere else, when did you confront an intruder?</title>
+      <title>Cross Country Checkup: What questions do you have about meal prep and food safety over the holidays?</title>
       <link>https://www.cbc.ca/player/play/9.4228962?cmp=rss</link>
       <guid isPermaLink="false">9.4228962</guid>
       <pubDate>Sun, 15 Nov 2026 21:06:00 GMT</pubDate>
@@ -26638,8 +26698,8 @@ The post Kebaowek First Nation turns to Supreme Court to rule on UNDRIP, consult
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/fd8635cd-e687-4752-9d90-121b4755a7b5,1796422021219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
-      <description>EDITED [title, summary] Do Canada's self-defence laws have your back?</description>
+      <story_image>https://i.cbc.ca/ais/fd8635cd-e687-4752-9d90-121b4755a7b5,1797804030485/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B</story_image>
+      <description>EDITED [title, summary] E.coli, Listeria and Salmonella... there's some guests you don't want at the dinner table. What questions do you have about meal prep and food safety?</description>
     </item>
     <item>
       <title>Carney sets out to deepen ties with China. Has the threat landscape changed?</title>
