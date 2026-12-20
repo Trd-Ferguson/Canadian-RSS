@@ -5,8 +5,32 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:16:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:29:14 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Whitecaps celebrate historic MLS Cup win with fans in downtown Vancouver</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344?cmp=rss</link>
+      <guid isPermaLink="false">9.7469344</guid>
+      <pubDate>Sun, 20 Dec 2026 00:55:37 GMT</pubDate>
+      <author>Shaurya Kshatri</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/8ef2a34d-1448-45ac-ae51-d37e8e553eba,1797727664021/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C338%2C6500%2C3656%29%3B</story_image>
+      <description>Thousands of Vancouver Whitecaps supporters gathered in the city’s downtown to celebrate the club's historic Major League Soccer championship.</description>
+    </item>
+    <item>
+      <title>COVID-19 virus spreading quickly through Alberta, health data shows</title>
+      <link>https://www.cbc.ca/news/canada/edmonton/alberta-covid-19-sars-cov-2-tests-9.7469009?cmp=rss</link>
+      <guid isPermaLink="false">9.7469009</guid>
+      <pubDate>Sat, 19 Dec 2026 22:17:08 GMT</pubDate>
+      <author>Nicholas Frew, Tristan Mottershead</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1.6978743,1695750935000/full/max/0/default.jpg?im=Crop%2Crect%3D%28206%2C298%2C1609%2C905%29%3B</story_image>
+      <description>The virus that causes COVID-19 has been spreading quickly throughout Alberta since the start of November, provincial public health data shows.</description>
+    </item>
     <item>
       <title>Romania accuses Russia of drones attacks on commercial ships in Black Sea</title>
       <link>https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss</link>
@@ -4360,7 +4384,7 @@ The post ‘We can make change within the world of politics’ says water protec
       <description>The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one.</description>
     </item>
     <item>
-      <title>Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack</title>
+      <title>About 350,000 Albertans may be affected by cyberattack, province says</title>
       <link>https://www.cbc.ca/news/politics/ai-cyberattacks-report-9.7462628?cmp=rss</link>
       <guid isPermaLink="false">9.7462778</guid>
       <pubDate>Tue, 15 Dec 2026 20:03:46 GMT</pubDate>
@@ -4368,7 +4392,7 @@ The post ‘We can make change within the world of politics’ says water protec
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/9be193c3-4e6d-462e-81a0-84bf88b2134d,1797557750645/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/236cd68c-ed64-4f4d-b84e-54ac1b51e3e2,1797704770691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C304%2C5829%2C3278%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
