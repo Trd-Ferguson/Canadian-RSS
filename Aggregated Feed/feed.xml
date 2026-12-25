@@ -5,7 +5,7 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:43:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:54:16 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Canada Gazette - Part I, December 26, 2026, volume 160, number 52</title>
@@ -18,6 +18,90 @@
       <source_icon>https://gazette.gc.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.canada.ca/content/dam/pspc-spac/images/services/infrastructure-buildings/parliamentary-precinct/bblthq-lbrry5.jpg</story_image>
       <description>The Canada Gazette, Part I, consists of a weekly issue, published every Saturday; a quarterly index, published every three months; and extra editions, published only when required under special circumstances or by legal requirements on any other day than Saturday....</description>
+    </item>
+    <item>
+      <title>Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary</title>
+      <link>https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647?cmp=rss</link>
+      <guid isPermaLink="false">9.7464647</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 GMT</pubDate>
+      <author>Eagle Andersen</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/86888bb9-2359-4016-b883-963ff0fae628,1797456643858/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B</story_image>
+      <description>A CBC crew filmed a documentary at the Cassidy family's rural homestead in Hawk Hills, Alta., deep in the Peace Country, in 1965. Gordon Cassidy died before it aired the following year. Now, the Cassidy kids have restored the 16-mm footage has since taken on a new life.</description>
+    </item>
+    <item>
+      <title>Russia, Ukraine swap accusations over Christmas ceasefire</title>
+      <link>https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss</link>
+      <guid isPermaLink="false">9.7474828</guid>
+      <pubDate>Fri, 25 Dec 2026 12:11:28 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B</story_image>
+      <description>Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.</description>
+    </item>
+    <item>
+      <title>‘A very old Christmas tree’: Nova Scotian finds pine cones potentially from Cretaceous era</title>
+      <link>https://www.cbc.ca/news/canada/nova-scotia/nova-scotian-pine-cones-potentially-cretaceous-era-9.7472132?cmp=rss</link>
+      <guid isPermaLink="false">9.7472132</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 GMT</pubDate>
+      <author>Giuliana Grillo de Lambarri</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/78bd5a58-d0bd-4975-9c71-ad2c30254f83,1797968300094/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C1303%2C732%29%3B</story_image>
+      <description>A Nova Scotia man discovered what may be the oldest fossilized pine cones near Avalon, N.S.</description>
+    </item>
+    <item>
+      <title>Will driverless cars work in Toronto winters? Experts say it'll be a challenge</title>
+      <link>https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss</link>
+      <guid isPermaLink="false">9.7463990</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 GMT</pubDate>
+      <author>Olivia Piercey</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.</description>
+    </item>
+    <item>
+      <title>Timeline of major Canadian cyberattacks in 2026, the year our data was hacked</title>
+      <link>https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss</link>
+      <guid isPermaLink="false">9.7471534</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Natalie Stechyson</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/7b088083-0a64-4a97-8865-c21eb136a108,1797951882406/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C339%2C5412%2C3044%29%3B</story_image>
+      <description>At this point, it would be easier to list the companies and institutions that weren't hacked in 2026. Month by month, breach by breach, here's a look at the cyberattacks that affected Canadians this year.</description>
+    </item>
+    <item>
+      <title>Using drones to grab whale snot is a new frontier in animal ecology</title>
+      <link>https://www.cbc.ca/news/science/drones-whale-blow-health-dna-9.7457838?cmp=rss</link>
+      <guid isPermaLink="false">9.7457838</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Anand Ram</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/444792d6-68a7-424a-890c-de57ff5a155e,1797013056074/full/max/0/default.jpg?im=Crop%2Crect%3D%281437%2C607%2C3219%2C1810%29%3B</story_image>
+      <description>A new study shows how flying drones through whale 'blow' can reveal genetic information without posing a risk to the animals.</description>
+    </item>
+    <item>
+      <title>Steve Wochy, oldest living ex-NHL player, celebrates 104th birthday Christmas Day in Sault Ste. Marie, Ont.</title>
+      <link>https://www.cbc.ca/news/canada/sudbury/steve-wochy-birthday-sault-9.7473353?cmp=rss</link>
+      <guid isPermaLink="false">9.7473353</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Alex Flood</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/5181ed71-c554-45f3-a970-7a262152de9b,1798048762586/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1302%2C732%29%3B</story_image>
+      <description>Former NHL player Steve Wochy, who played for the Detroit Red Wings in the 1940s, is a legend in Sault Ste. Marie. Ahead of his 104th birthday on Christmas Day, Wochy received an abundance of birthday well wishes from neighbours and junior hockey players in the northern Ontario city where he has lon...</description>
     </item>
     <item>
       <title>What Our Holiday Movies Say About Us</title>
@@ -56,7 +140,7 @@
       <description>This year, I’m thinking about those who are no longer here. Including my stepdad, Len.</description>
     </item>
     <item>
-      <title>'Stronger together': Carney celebrates Canadian unity in Christmas message</title>
+      <title>King Charles reflects on state of humanity amid rapid technological change, in holiday message</title>
       <link>https://www.cbc.ca/news/canada/carney-christmas-message-9.7474801?cmp=rss</link>
       <guid isPermaLink="false">9.7474807</guid>
       <pubDate>Fri, 25 Dec 2026 01:49:49 GMT</pubDate>
@@ -64,8 +148,8 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/84f3d73d-5193-47e0-91d1-46a0fd48f336,1797956395958/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
-      <description />
+      <story_image>https://i.cbc.ca/ais/dc732045-fc18-493c-bff8-9e9cd655591d,1797966361622/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>EDITED [title] </description>
     </item>
     <item>
       <title>Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights</title>
@@ -212,6 +296,18 @@ The post Liberals have only acted on 6% of recommendations made by the special c
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/d7a892c3-bf52-4e61-b71c-39d32dfd760e,1797993859085/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
       <description>When the Canadian world junior men's hockey team takes centre stage this year, they'll be doing it without the iconic maple leaf crest on their jerseys — and several provincial leaders aren't happy about it.</description>
+    </item>
+    <item>
+      <title>Ovechkin's long, awkward goodbye plus 8 other hockey stories to watch in 2027</title>
+      <link>https://www.cbc.ca/sports/2027_hockey_questions_and_storylines-9.7472251?cmp=rss</link>
+      <guid isPermaLink="false">9.7472251</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/0ec6a0c1-5a35-423b-88b6-81e74761f632,1797972253656/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2565%2C1442%29%3B</story_image>
+      <description>The league's all-time goal king has been greeted warmly in most markets. But there have also been protests — including in Ottawa and Edmonton — because of his support for Russian President Vladimir Putin.</description>
     </item>
     <item>
       <title>Minister of Transport makes a special delivery to the North Pole</title>
@@ -21767,7 +21863,7 @@ The post Plan to decolonize Manitoba’s child welfare system is a big task that
       <description>China, Japan and other U.S. trading partners protested planned tariff hikes by Donald Trump's administration and hit back at allegations they have excess manufacturing capacity.</description>
     </item>
     <item>
-      <title>Anthropic AI agents lied, cheated more than company knew, independent evaluator says</title>
+      <title>The secret AI language that has safety experts raising the alarm</title>
       <link>https://www.cbc.ca/news/business/data-breaches-ai-data-protection-9.7436341?cmp=rss</link>
       <guid isPermaLink="false">9.7436804</guid>
       <pubDate>Thu, 26 Nov 2026 12:01:28 GMT</pubDate>
@@ -21775,7 +21871,7 @@ The post Plan to decolonize Manitoba’s child welfare system is a big task that
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/0c0777ea-d954-49c4-891e-6cc814220e90,1798035136858/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C215%2C3000%2C1687%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/daf2430b-d421-49bd-8c66-de9c2757895c,1791994845194/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C359%2C4032%2C2268%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
