@@ -5,7 +5,7 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:54:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:26:01 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Canada Gazette - Part I, December 26, 2026, volume 160, number 52</title>
@@ -18,6 +18,18 @@
       <source_icon>https://gazette.gc.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.canada.ca/content/dam/pspc-spac/images/services/infrastructure-buildings/parliamentary-precinct/bblthq-lbrry5.jpg</story_image>
       <description>The Canada Gazette, Part I, consists of a weekly issue, published every Saturday; a quarterly index, published every three months; and extra editions, published only when required under special circumstances or by legal requirements on any other day than Saturday....</description>
+    </item>
+    <item>
+      <title>Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace</title>
+      <link>https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss</link>
+      <guid isPermaLink="false">9.7474885</guid>
+      <pubDate>Fri, 25 Dec 2026 20:41:35 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798230993434/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B</story_image>
+      <description>The prime minister called the incursion of the cruise missile into Finland's territory "Russia's latest provocation" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine.</description>
     </item>
     <item>
       <title>Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary</title>
@@ -152,7 +164,7 @@
       <description>EDITED [title] </description>
     </item>
     <item>
-      <title>Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights</title>
+      <title>Winter storms in U.S. disrupt Christmas Day travel, with flight delays and road hazards</title>
       <link>https://www.cbc.ca/news/canada/christmas-weather-canada-us-9.7474197?cmp=rss</link>
       <guid isPermaLink="false">9.7474628</guid>
       <pubDate>Thu, 24 Dec 2026 20:22:54 GMT</pubDate>
@@ -160,8 +172,8 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/632c901d-07ae-43ad-9f54-267db0ed40f5,1798142739472/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
-      <description />
+      <story_image>https://i.cbc.ca/ais/efa565a0-52dd-4950-aca9-b4aecc4da8d0,1798214859923/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C118%2C2272%2C1278%29%3B</story_image>
+      <description>EDITED [title] </description>
     </item>
     <item>
       <title>AI chatbots abandon sound medical advice when patients push back, study finds</title>
@@ -41616,6 +41628,18 @@ The post Gulf billionaire dictators are looking to cash in on Mark Carney’s in
       <source_icon>https://www.canada.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/override_sharing/priority_override/2026-03/PM_PassingStatement_EN_v1.png</story_image>
       <description>The Canadian Armed Forces today issued the following statement regarding Canada’s participation in a Multilateral Maritime Cooperative Activity (MMCA) this week in the Philippines’ Exclusive Economic Zone</description>
+    </item>
+    <item>
+      <title>The Debut is totally going to win an Oscar</title>
+      <link>https://www.cbc.ca/news/entertainment/the-debut-review-9.7342381?cmp=rss</link>
+      <guid isPermaLink="false">9.7342381</guid>
+      <pubDate>Mon, 14 Sep 2026 00:20:00 GMT</pubDate>
+      <author>Jackson Weaver</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/2afad0b6-7015-4c1d-b507-2dca5c65db51,1789756990335/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C25%2C5431%2C3054%29%3B</story_image>
+      <description>The Debut is a movie that blends comedy, horror and drama so effectively it’s impossible to define it as one. And it's a movie that does so by showcasing one of the most incredible, and endearing, acting tour-de-forces of a lifetime from Julianne Moore.</description>
     </item>
     <item>
       <title>Canada Gazette - Part I, September 12, 2026, volume 160, number 37</title>
