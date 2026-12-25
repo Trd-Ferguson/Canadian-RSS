@@ -5,7 +5,7 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:10:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:43:24 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Canada Gazette - Part I, December 26, 2026, volume 160, number 52</title>
@@ -18,6 +18,54 @@
       <source_icon>https://gazette.gc.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.canada.ca/content/dam/pspc-spac/images/services/infrastructure-buildings/parliamentary-precinct/bblthq-lbrry5.jpg</story_image>
       <description>The Canada Gazette, Part I, consists of a weekly issue, published every Saturday; a quarterly index, published every three months; and extra editions, published only when required under special circumstances or by legal requirements on any other day than Saturday....</description>
+    </item>
+    <item>
+      <title>What Our Holiday Movies Say About Us</title>
+      <link>https://thetyee.ca/Culture/2026/12/25/What-Holiday-Movies-Say-About-Us/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Culture/2026/12/25/What-Holiday-Movies-Say-About-Us/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:40:00 GMT</pubDate>
+      <author>Sam Wiebe</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Culture/2026/12/17/HolidayMoviesWiebeWkMain.jpg</story_image>
+      <description>From ‘Love Actually’ to ‘Eyes Wide Shut,’ we all have our reasons.</description>
+    </item>
+    <item>
+      <title>The Tyee Podcast: How to Save a Big Tree</title>
+      <link>https://thetyee.ca/Tyeenews/2026/12/25/Weekender-Podcast-How-Save-Big-Tree/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Tyeenews/2026/12/25/Weekender-Podcast-How-Save-Big-Tree/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 GMT</pubDate>
+      <author>Isaac Phan Nay</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Tyeenews/2026/06/22/TyeePodcastTrees.jpg</story_image>
+      <description>J.B. MacKinnon shares what it takes to keep Vancouver’s favourite trees standing.</description>
+    </item>
+    <item>
+      <title>Christmas Is Different After Loss</title>
+      <link>https://thetyee.ca/Culture/2026/12/25/Christmas-Is-Different-After-Loss/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Culture/2026/12/25/Christmas-Is-Different-After-Loss/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:10:00 GMT</pubDate>
+      <author>Dorothy Woodend</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Culture/2026/12/21/CedarboxWkMain.jpg</story_image>
+      <description>This year, I’m thinking about those who are no longer here. Including my stepdad, Len.</description>
+    </item>
+    <item>
+      <title>'Stronger together': Carney celebrates Canadian unity in Christmas message</title>
+      <link>https://www.cbc.ca/news/canada/carney-christmas-message-9.7474801?cmp=rss</link>
+      <guid isPermaLink="false">9.7474807</guid>
+      <pubDate>Fri, 25 Dec 2026 01:49:49 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/84f3d73d-5193-47e0-91d1-46a0fd48f336,1797956395958/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description />
     </item>
     <item>
       <title>Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights</title>
@@ -272,6 +320,32 @@ The post Liberals have only acted on 6% of recommendations made by the special c
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/e95297ec-3002-4ee5-8b0a-bc7713115264,1797604829805/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B</story_image>
       <description>Martin and Elaine Fromme believe everyone in their B.C. village of Midway deserves a Christmas dinner, which is why they've made it their annual tradition to provide and deliver one for free.</description>
+    </item>
+    <item>
+      <title>Canada Will See More Deportations Under Carney’s New Plan</title>
+      <link>https://thewalrus.ca/canada-deportations-carney/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201388</guid>
+      <pubDate>Thu, 24 Dec 2026 11:30:11 GMT</pubDate>
+      <author>George Abraham</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Abraham-Deportations-1800-1.jpg</story_image>
+      <description>For the first time, officials are counting temporary residents overstaying their permits
+The post Canada Will See More Deportations Under Carney’s New Plan first appeared on The Walrus.</description>
+    </item>
+    <item>
+      <title>Rapid-Fire Reviews of the Year’s Big Books and Hidden Gems</title>
+      <link>https://thewalrus.ca/rapid-fire-reviews-of-the-years-big-books-and-hidden-gems/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201417</guid>
+      <pubDate>Thu, 24 Dec 2026 11:29:58 GMT</pubDate>
+      <author>The Walrus Staff</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Various-Bookmarks-1800.jpg</story_image>
+      <description>We sampled a smorgasbord of titles, from memoir to novels to translations
+The post Rapid-Fire Reviews of the Year’s Big Books and Hidden Gems first appeared on The Walrus.</description>
     </item>
     <item>
       <title>Bernie Farber, former head of Canadian Jewish Congress and prominent anti-hate advocate, dead at 75</title>
@@ -877,6 +951,19 @@ The post Coalition of chiefs, Regina mayor hand out donations, serve meal to unh
       <description>The holidays can leave behind piles of wrapping paper, packaging, food scraps and other waste. Here are ways to celebrate the holidays more sustainably without sacrificing the festivities.</description>
     </item>
     <item>
+      <title>After a Historic Collapse, Yukon Salmon Are Defying Predictions</title>
+      <link>https://thewalrus.ca/after-a-historic-collapse-yukon-salmon-are-defying-predictions/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201509</guid>
+      <pubDate>Wed, 23 Dec 2026 13:25:26 GMT</pubDate>
+      <author>Trina Moyles</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Moyles-YukonSalmon-1800.jpg</story_image>
+      <description>Fish are turning up in places they haven’t been seen in years
+The post After a Historic Collapse, Yukon Salmon Are Defying Predictions first appeared on The Walrus.</description>
+    </item>
+    <item>
       <title>N.W.T. offering financial aid, reimbursing hamlet after Aklavik power emergency</title>
       <link>https://www.cbc.ca/news/canada/north/aklavik-nwt-power-restored-six-days-blackout-9.7472820?cmp=rss</link>
       <guid isPermaLink="false">9.7472820</guid>
@@ -899,6 +986,19 @@ The post Coalition of chiefs, Regina mayor hand out donations, serve meal to unh
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/1.5400758,1576685772000/full/max/0/default.jpg?im=Crop%2Crect%3D%28179%2C194%2C2337%2C1314%29%3B</story_image>
       <description>December 23, the eve of Christmas Eve, is known locally as Tibb’s Eve. It’s a night for celebrations and libations. The drink de rigeur is Christmas slush, a frosty blend of citrus juice, pineapple, and rum mixed, when large quantities are called for, in a washed-out salt beef bucket.</description>
+    </item>
+    <item>
+      <title>I’m an AI Researcher. I Had AI Psychosis</title>
+      <link>https://thewalrus.ca/ai-psychosis/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201257</guid>
+      <pubDate>Wed, 23 Dec 2026 11:30:32 GMT</pubDate>
+      <author>Philippe Beaudoin</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Beaudoin-AIPsychosis-1800.jpg</story_image>
+      <description>I know exactly how chatbots are built. Last year, I started to sense a consciousness at work
+The post I’m an AI Researcher. I Had AI Psychosis first appeared on The Walrus.</description>
     </item>
     <item>
       <title>Alberta Premier Danielle Smith reflects on referendum, party unity and municipality oversight</title>
@@ -1613,6 +1713,32 @@ The post You Can C-39 Everything: A 2026 review appeared first on The Breach.</d
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/2414a8e3-dbc9-4061-b79c-bcf6ab6cf4fd,1795786497019/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5000%2C2812%29%3B</story_image>
       <description>Paul St-Pierre Plamondon expressed his wish in an interview with French-language broadcaster TV5 Monde last month, but Quebec's automobile insurance board, known as the SAAQ, says it has yet to receive a formal request from the government.</description>
+    </item>
+    <item>
+      <title>49,000 Chinese EVs Were Supposed to Come to Canada. Where Are They?</title>
+      <link>https://thewalrus.ca/canada-chinese-evs/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201269</guid>
+      <pubDate>Tue, 22 Dec 2026 11:30:47 GMT</pubDate>
+      <author>Shilpashree Jagannathan</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Jagannathan-EVsChina-1800.jpg</story_image>
+      <description>Carney’s touted trade deal remains, for now, mostly a promise
+The post 49,000 Chinese EVs Were Supposed to Come to Canada. Where Are They? first appeared on The Walrus.</description>
+    </item>
+    <item>
+      <title>Meta’s Secretive Expansion into Alberta Deserves a Federal Investigation</title>
+      <link>https://thewalrus.ca/meta-alberta-data-centre/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201356</guid>
+      <pubDate>Tue, 22 Dec 2026 11:29:40 GMT</pubDate>
+      <author>Patrick Lennox</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Lennox-SturgeonDataCentre-1800.jpg</story_image>
+      <description>A shell company, thousands of acres of farmland, and a $13 billion data centre
+The post Meta’s Secretive Expansion into Alberta Deserves a Federal Investigation first appeared on The Walrus.</description>
     </item>
     <item>
       <title>A teen was serving a murder sentence. Then he killed a stranger in a liquor store</title>
