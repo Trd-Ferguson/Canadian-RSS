@@ -5,7 +5,7 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:30:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:12:58 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Canada Gazette - Part I, December 26, 2026, volume 160, number 52</title>
@@ -18,6 +18,79 @@
       <source_icon>https://gazette.gc.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.canada.ca/content/dam/pspc-spac/images/services/infrastructure-buildings/parliamentary-precinct/bblthq-lbrry5.jpg</story_image>
       <description>The Canada Gazette, Part I, consists of a weekly issue, published every Saturday; a quarterly index, published every three months; and extra editions, published only when required under special circumstances or by legal requirements on any other day than Saturday....</description>
+    </item>
+    <item>
+      <title>How Dawson City, Yukon, is trying to keep its night skies dark</title>
+      <link>https://www.cbc.ca/news/canada/north/dawson-city-dark-skies-light-pollution-9.7472124?cmp=rss</link>
+      <guid isPermaLink="false">9.7472124</guid>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 GMT</pubDate>
+      <author>Viktor Elias</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/f1fb07ec-7a6c-47c7-9230-76860f455dbc,1797968007661/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B</story_image>
+      <description>Dawson City doesn't have a formal dark-sky policy, but residents' concerns about light pollution have already prompted changes to plans for the town's new recreation centre. The city is balancing calls for more streetlights with residents' desire to preserve the darkness of the night sky.</description>
+    </item>
+    <item>
+      <title>Why Nova Scotia said no to joining the American Revolution 250 years ago</title>
+      <link>https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-american-revolution-250-years-ago-9.7468887?cmp=rss</link>
+      <guid isPermaLink="false">9.7468887</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
+      <author>Vernon Ramesar</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/e2485535-1338-4e00-8215-1042db266fc6,1797716589851/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5280%2C2970%29%3B</story_image>
+      <description>This year marks 250 years since the siege of Fort Cumberland in late 1776 that helped decide whether Nova Scotia would join the American Revolution.</description>
+    </item>
+    <item>
+      <title>Here are some of 2026's best video games, from indie surprises to blockbuster sequels</title>
+      <link>https://www.cbc.ca/news/entertainment/best-video-games-2026-9.7456401?cmp=rss</link>
+      <guid isPermaLink="false">9.7456401</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:52 GMT</pubDate>
+      <author>Jonathan Ore</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/17d2bd0a-0b9d-4ab7-b209-6027a6994c2f,1796939077458/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>2026 saw standout video games of all sizes and genres, from comfy all-ages romps to mature-rated spectacles.
+Here are some of the best, as chosen by CBC gaming enthusiasts.</description>
+    </item>
+    <item>
+      <title>Indigenous services minister reflects on tough year, vows to shift away from Indian Act</title>
+      <link>https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982?cmp=rss</link>
+      <guid isPermaLink="false">9.7190429</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/94accdfa-227d-4996-ae93-8bb170a3eb2a,1797974791070/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them</title>
+      <link>https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss</link>
+      <guid isPermaLink="false">9.7470072</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Stephanie Dubois</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/8cedf046-bc79-412f-9bcf-0b430d17341a,1797968012143/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B</story_image>
+      <description>The process for an internationally-trained physician can be lengthy, expensive, and difficult to navigate. That's why Health Education Language Pro (HELP) was created to help newcomer health-care workers understand medical culture in Canada as they try to get a job in health care.</description>
+    </item>
+    <item>
+      <title>Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?</title>
+      <link>https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122?cmp=rss</link>
+      <guid isPermaLink="false">9.7472122</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Mark Gollom</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B</story_image>
+      <description>The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from the far right, including white nationalist Nick Fuentes, has some ...</description>
     </item>
     <item>
       <title>APTN Nouvelles nationales – 25 décember 2026</title>
@@ -44058,7 +44131,7 @@ During this visit, the Honourable Minister Rebecca Alty announced $1.2 million i
       <description>Yesterday, the Honourable Maninder Sidhu, Minister of International Trade, spoke with His Excellency Ahmed bin Mohammed Al Sayed, Minister of State for Foreign Trade Affairs of Qatar, to deepen the Canada-Qatar economic partnership. Minister Sidhu expressed Canada’s solidarity with Qatar in the wake...</description>
     </item>
     <item>
-      <title>Carney says AI is a potential threat to humanity. He’s pushing G20 leaders to rein it in</title>
+      <title>The secret AI language that has safety experts raising the alarm</title>
       <link>https://www.cbc.ca/news/politics/carney-g20-ai-9.7460014?cmp=rss</link>
       <guid isPermaLink="false">1.7428956</guid>
       <pubDate>Mon, 01 Jun 2026 18:00:00 GMT</pubDate>
@@ -44066,8 +44139,8 @@ During this visit, the Honourable Minister Rebecca Alty announced $1.2 million i
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/26590354-4e1e-467f-a7da-f929b7185316,1797191212775/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4686%2C2635%29%3B</story_image>
-      <description />
+      <story_image>https://i.cbc.ca/ais/a69624fc-7640-467e-af77-c9a5c1f54d3a,1797892896407/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>EDITED [title] </description>
     </item>
     <item>
       <title>Ministers Alty, Chartrand, Gull-Masty, and Miller issue a joint statement marking the beginning of National Indigenous History Month</title>
