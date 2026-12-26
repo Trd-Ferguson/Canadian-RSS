@@ -5,7 +5,7 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:26:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:30:17 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Canada Gazette - Part I, December 26, 2026, volume 160, number 52</title>
@@ -18,6 +18,19 @@
       <source_icon>https://gazette.gc.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.canada.ca/content/dam/pspc-spac/images/services/infrastructure-buildings/parliamentary-precinct/bblthq-lbrry5.jpg</story_image>
       <description>The Canada Gazette, Part I, consists of a weekly issue, published every Saturday; a quarterly index, published every three months; and extra editions, published only when required under special circumstances or by legal requirements on any other day than Saturday....</description>
+    </item>
+    <item>
+      <title>APTN Nouvelles nationales – 25 décember 2026</title>
+      <link>https://www.aptnnews.ca/featured/aptn-nouvelles-nationales-25-december-2026/</link>
+      <guid isPermaLink="false">https://www.aptnnews.ca/?p=300354</guid>
+      <pubDate>Fri, 25 Dec 2026 23:30:52 GMT</pubDate>
+      <author>APTN Nouvelles nationales</author>
+      <source_id>aptn_news</source_id>
+      <source_name>APTN News</source_name>
+      <source_icon>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/1920px-APTN_Colour-300x300.svg.png</source_icon>
+      <story_image fallback="1">https://www.aptnnews.ca/wp-content/themes/aptnnews/images/1200x600-news-metadata.png</story_image>
+      <description>Ce soir, à APTN Nouvelles nationales, une diffusion spéciale du temps des fêtes! Des suggestions...
+The post APTN Nouvelles nationales – 25 décember 2026 appeared first on APTN News.</description>
     </item>
     <item>
       <title>Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace</title>
@@ -9431,7 +9444,7 @@ The post Janice Charette Is the MVP of the Canada–US Trade Talks first appeare
       <description>As Guterres leaves office, there are more conflicts, disasters, polarization and less co-operation than when he first took the role — but he insists the the UN during his tenure did all it could.</description>
     </item>
     <item>
-      <title>Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms</title>
+      <title>Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace</title>
       <link>https://www.cbc.ca/news/world/trump-g20-summit-preview-9.7457745?cmp=rss</link>
       <guid isPermaLink="false">9.7460348</guid>
       <pubDate>Mon, 14 Dec 2026 09:02:48 GMT</pubDate>
@@ -9439,7 +9452,7 @@ The post Janice Charette Is the MVP of the Canada–US Trade Talks first appeare
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/8900e158-43f0-4e84-9d6c-bf851a8bcc31,1798049089678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C106%2C800%2C450%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/8050a5dd-817f-46ab-a43f-ee55d74ea391,1798242578723/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
