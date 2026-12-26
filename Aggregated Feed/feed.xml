@@ -5,8 +5,32 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:47:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:15:02 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Warm spell could sour Nova Scotia's maple syrup season</title>
+      <link>https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059?cmp=rss</link>
+      <guid isPermaLink="false">9.7475059</guid>
+      <pubDate>Sat, 26 Dec 2026 20:39:53 GMT</pubDate>
+      <author>Colin North</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1.5521318,1585944791000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C277%2C720%2C405%29%3B</story_image>
+      <description>Warm weather, including some double-digit highs, is raising concerns over Nova Scotia's next maple syrup harvest.</description>
+    </item>
+    <item>
+      <title>Leslie's OT winner lifts Charge past Victoire for 3-2 victory</title>
+      <link>https://www.cbc.ca/sports/hockey/pwhl/pwhl-on-boxing-day-ottawa-charge-montreal-victoire-9.7475028?cmp=rss</link>
+      <guid isPermaLink="false">9.7475028</guid>
+      <pubDate>Sat, 26 Dec 2026 19:02:04 GMT</pubDate>
+      <author>Jared Book</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/dcb2f60c-637b-4dd9-add1-c20917b38f5f,1798322228635/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C381%2C3500%2C1968%29%3B</story_image>
+      <description>Rebecca Leslie scored 50 seconds into overtime as the Ottawa Charge defeated the Montreal Victoire 3-2 in a Walter Cup final rematch on Saturday at Place Bell.</description>
+    </item>
     <item>
       <title>Canada Gazette - Part I, December 26, 2026, volume 160, number 52</title>
       <link>https://gazette.gc.ca/rp-pr/p1/2026/2026-12-26/html/index-eng.html</link>
@@ -18,6 +42,18 @@
       <source_icon>https://gazette.gc.ca/favicon.ico</source_icon>
       <story_image fallback="1">https://www.canada.ca/content/dam/pspc-spac/images/services/infrastructure-buildings/parliamentary-precinct/bblthq-lbrry5.jpg</story_image>
       <description>The Canada Gazette, Part I, consists of a weekly issue, published every Saturday; a quarterly index, published every three months; and extra editions, published only when required under special circumstances or by legal requirements on any other day than Saturday....</description>
+    </item>
+    <item>
+      <title>Crowd crush kills at least 20 in northern Nigeria, governor says</title>
+      <link>https://www.cbc.ca/news/world/nigeria-crowd-crush-christmas-9.7475037?cmp=rss</link>
+      <guid isPermaLink="false">9.7475037</guid>
+      <pubDate>Sat, 26 Dec 2026 17:58:08 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/4a67e3fb-2230-47f8-b8e1-65e20e707531,1798307057857/full/max/0/default.jpg?im=Crop%2Crect%3D%28231%2C0%2C2097%2C1179%29%3B</story_image>
+      <description>A crowd crush killed at least 20 people and injured several others in Nigeria's northern Bauchi state on Saturday as people gathered for an annual Christmas event where gifts were to be distributed, the state governor said.</description>
     </item>
     <item>
       <title>Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says</title>
@@ -88,7 +124,7 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/1cfa3144-7654-4457-8027-589951e2c714,1796763114645/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C259%2C7360%2C4140%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/859590b0-abd5-44a0-8148-1867b12f0542,1726236782504/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1279%2C719%29%3B</story_image>
       <description>A pediatric occupational therapist says parents feeling guilty over allowing their kids too much screen time shouldn't focus on hard limits — but rather make sure to explore other activities too, like themed nights, crafts and playing outside.</description>
     </item>
     <item>
@@ -11961,6 +11997,18 @@ The post Bell sells 15% stake in Northwestel to Sixty North Unity, retains major
       <description>Media event at Montreal-Trudeau Airport</description>
     </item>
     <item>
+      <title>Canadians claimed $460M in EV rebates through November, but EV sales still lag</title>
+      <link>https://www.cbc.ca/news/politics/canadians-claim-ev-rebates-november-9.7474995?cmp=rss</link>
+      <guid isPermaLink="false">9.7455550</guid>
+      <pubDate>Thu, 10 Dec 2026 13:59:02 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/5b4e4f5f-4507-4d47-bb25-67bd93956b59,1798295274246/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B</story_image>
+      <description />
+    </item>
+    <item>
       <title>Secretary of State van Koeverden to announce funding for blind hockey through partnership between Hockey Canada and Canadian Blind Hockey</title>
       <link>https://www.canada.ca/en/canadian-heritage/news/2026/12/secretary-of-state-van-koeverden-to-announce-funding-for-blind-hockey-through-partnership-between-hockey-canada-and-canadian-blind-hockey.html</link>
       <guid isPermaLink="false">https://www.canada.ca/en/canadian-heritage/news/2026/12/secretary-of-state-van-koeverden-to-announce-funding-for-blind-hockey-through-partnership-between-hockey-canada-and-canadian-blind-hockey.html</guid>
@@ -12818,7 +12866,7 @@ The post The Canadian Military Invited Me to Its Arctic War Games. What I Saw Wo
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/1a11c6ed-fc55-4b4d-b9c9-853fd735ee18,1797886952186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4000%2C2250%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/5f7a1975-bb4b-41cf-a29d-c14268783636,1798312285885/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C123%2C2400%2C1350%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
