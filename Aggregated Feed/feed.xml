@@ -5,8 +5,80 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:03:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:34:02 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'</title>
+      <link>https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374?cmp=rss</link>
+      <guid isPermaLink="false">9.7475374</guid>
+      <pubDate>Sun, 27 Dec 2026 22:07:21 GMT</pubDate>
+      <author>Erin DeBooy</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/405b8dd6-2a60-4d0b-8a62-1413b1af206d,1798403903349/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B</story_image>
+      <description>Management at the Tim Hortons at 240 Graham Ave. posted signage over the weekend detailing the change in dining options, stating customers will no longer be able to dine in but that the full menu would still be available for takeout.</description>
+    </item>
+    <item>
+      <title>Statement by the Minister of Foreign Affairs on the Situation in Cuba</title>
+      <link>https://www.canada.ca/en/global-affairs/news/2026/12/statement-by-the-minister-of-foreign-affairs-on-the-situation-in-cuba.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/global-affairs/news/2026/12/statement-by-the-minister-of-foreign-affairs-on-the-situation-in-cuba.html</guid>
+      <pubDate>Sun, 27 Dec 2026 20:53:33 GMT</pubDate>
+      <author>Global Affairs Canada</author>
+      <source_id>government_of_canada_national_news</source_id>
+      <source_name>National News | Government of Canada</source_name>
+      <source_icon>https://www.canada.ca/favicon.ico</source_icon>
+      <story_image fallback="1">https://cdev.gc.ca/wp-content/uploads/2026/01/HERO-1@2x-1024x366.png</story_image>
+      <description>The Honourable Anita Anand, Minister of Foreign Affairs, today issued the following statement:</description>
+    </item>
+    <item>
+      <title>What was the most important news story of 2026?</title>
+      <link>https://www.cbc.ca/player/play/9.4228962?cmp=rss</link>
+      <guid isPermaLink="false">9.7475367</guid>
+      <pubDate>Sun, 27 Dec 2026 20:33:21 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/fd8635cd-e687-4752-9d90-121b4755a7b5,1798129729581/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1200%2C675%29%3B</story_image>
+      <description />
+    </item>
+    <item>
+      <title>Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship</title>
+      <link>https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss</link>
+      <guid isPermaLink="false">9.7475338</guid>
+      <pubDate>Sun, 27 Dec 2026 18:29:32 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B</story_image>
+      <description>Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government that has fueled speculation about a possible U.S. military interven...</description>
+    </item>
+    <item>
+      <title>Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries</title>
+      <link>https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss</link>
+      <guid isPermaLink="false">9.7475319</guid>
+      <pubDate>Sun, 27 Dec 2026 17:21:07 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/8fa6c633-1c34-4a39-817f-7e538fd9cf82,1798389906004/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C80%2C4000%2C2250%29%3B</story_image>
+      <description>Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day.</description>
+    </item>
+    <item>
+      <title>Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police</title>
+      <link>https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss</link>
+      <guid isPermaLink="false">9.7475291</guid>
+      <pubDate>Sun, 27 Dec 2026 14:49:28 GMT</pubDate>
+      <author>Arrthy Thayaparan</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798388334268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C480%2C270%29%3B</story_image>
+      <description>Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a heightened security presence, a spokesperson said.</description>
+    </item>
     <item>
       <title>At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities</title>
       <link>https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss</link>
@@ -53,7 +125,7 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/1366a001-22c5-43b0-9533-9cc9c3aa77bf,1797533390586/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B</story_image>
-      <description>In reaction to the COVID-19 pandemic, a biomedicine laboratory at Polytechnique Montréal has been working to prepare the country for future outbreaks. The research is part of Canada’s federal initiative, Ramp Up,  whose goal is to fast-track vaccines and biomedical processes.</description>
+      <description>EDITED [summary] In reaction to the COVID-19 pandemic, a biomedicine laboratory at Polytechnique Montréal has been working to prepare the country for future outbreaks. The research is part of Canada’s federal initiative, Ramp Up, whose goal is to fast-track vaccines and biomedical processes.</description>
     </item>
     <item>
       <title>Saskatoon's 1st Auntie Advocate has big dreams for helping families</title>
@@ -22281,7 +22353,7 @@ The post Plan to decolonize Manitoba’s child welfare system is a big task that
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/52ac5068-267b-4199-a4c5-25c941c21cab,1797961736276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C228%2C3600%2C2025%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/0c8786ab-5d7c-40ec-8285-583a8bc4e366,1797972681102/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
