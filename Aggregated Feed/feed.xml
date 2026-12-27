@@ -5,8 +5,20 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 26 Dec 2026 22:15:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:46:21 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082?cmp=rss</link>
+      <guid isPermaLink="false">9.7475082</guid>
+      <pubDate>Sat, 26 Dec 2026 21:28:03 GMT</pubDate>
+      <author>Arden McLeod</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d9789492-948b-4b50-a180-3ad22e1a9cdf,1798316381620/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C844%2C474%29%3B</story_image>
+      <description>Nelson Skalbania has died at the age of 88. He was best known for signing 17-year-old Gretzky to a contract to play for the Indianapolis Racers of the World Hockey Association, before selling his contract to the Edmonton Oilers.</description>
+    </item>
     <item>
       <title>Warm spell could sour Nova Scotia's maple syrup season</title>
       <link>https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059?cmp=rss</link>
@@ -28,7 +40,7 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/dcb2f60c-637b-4dd9-add1-c20917b38f5f,1798322228635/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C381%2C3500%2C1968%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/41f5d808-9b49-4442-a736-9e7a91d0d861,1798323127538/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2983%2C1677%29%3B</story_image>
       <description>Rebecca Leslie scored 50 seconds into overtime as the Ottawa Charge defeated the Montreal Victoire 3-2 in a Walter Cup final rematch on Saturday at Place Bell.</description>
     </item>
     <item>
@@ -248,6 +260,18 @@ The post APTN Nouvelles nationales – 25 décember 2026 appeared first on APTN 
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/48626140-90a1-4fab-a715-1fa32a40431d,1798290783457/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C97%2C4848%2C2727%29%3B</story_image>
       <description>Canadian Shai Gilgeous-Alexander had 38 points and seven assists to help the Oklahoma City Thunder hold off the Minnesota Timberwolves 114-107 on Christmas Day Friday.</description>
+    </item>
+    <item>
+      <title>More than 13,000 in N.B. still without power after storm</title>
+      <link>https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-power-outages-storm-christmas-9.7474847?cmp=rss</link>
+      <guid isPermaLink="false">9.7474847</guid>
+      <pubDate>Fri, 25 Dec 2026 16:06:15 GMT</pubDate>
+      <author>Nipun Tiwari</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/7aaacc1d-f064-4110-a11a-8012d706ce0d,1798213112258/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C227%2C893%2C502%29%3B</story_image>
+      <description>More than 40,000 New Brunswickers lost power on Christmas Day under rainfall and wind warnings. Many were still out on Boxing Day, though N.B. Power expects most customers back online by Dec. 27.</description>
     </item>
     <item>
       <title>Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary</title>
