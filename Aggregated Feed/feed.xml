@@ -5,8 +5,68 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:34:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:11:40 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lorne Doerkson: ‘We’re Here for a Serious Time’</title>
+      <link>https://thetyee.ca/News/2026/12/28/Doerkson-Here-For-Serious-Time/</link>
+      <guid isPermaLink="false">https://thetyee.ca/News/2026/12/28/Doerkson-Here-For-Serious-Time/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:40:00 GMT</pubDate>
+      <author>Andrew MacLeod</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/News/2026/12/24/DoerksonYearEnd.jpeg</story_image>
+      <description>The unexpected premier on coming to grips with a flood of issues.</description>
+    </item>
+    <item>
+      <title>The Official Steve Burgess Guide to 2026: A to D</title>
+      <link>https://thetyee.ca/Opinion/2026/12/28/Steve-Burgess-Guide-2026-A-to-D/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Opinion/2026/12/28/Steve-Burgess-Guide-2026-A-to-D/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:20:00 GMT</pubDate>
+      <author>Steve Burgess</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Opinion/2026/12/26/MichaelCaine.jpg</story_image>
+      <description>Bringing you memories of the year you’re trying to forget.</description>
+    </item>
+    <item>
+      <title>What to Expect in 2027? Here’s a Letter from the Future</title>
+      <link>https://thetyee.ca/Opinion/2026/12/28/Science-Fiction-Writer-Crawford-Kilian-Predicts-Future-2027/</link>
+      <guid isPermaLink="false">https://thetyee.ca/Opinion/2026/12/28/Science-Fiction-Writer-Crawford-Kilian-Predicts-Future-2027/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:10:00 GMT</pubDate>
+      <author>Crawford Kilian</author>
+      <source_id>the_tyee</source_id>
+      <source_name>The Tyee</source_name>
+      <source_icon>https://thetyee.ca/favicon.ico</source_icon>
+      <story_image>https://thetyee.ca/Opinion/2026/12/23/CarneyTrumpSashes.JPG</story_image>
+      <description>Tyee savant Crawford Kilian takes a fanciful look back on the year to come.</description>
+    </item>
+    <item>
+      <title>Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk</title>
+      <link>https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458?cmp=rss</link>
+      <guid isPermaLink="false">9.7475458</guid>
+      <pubDate>Mon, 28 Dec 2026 02:16:33 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/343cfba6-001f-4162-81ab-a3de478f1f00,1798422809984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C96%2C3744%2C2106%29%3B</story_image>
+      <description>During their latest spacewalk, Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon successfully removed a faulty pump weighing about 350 kilograms and bolted into place a spare that had been delivered to the station 17 years ago.</description>
+    </item>
+    <item>
+      <title>Trump says chips export control bill can become law, but he won't sign it</title>
+      <link>https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss</link>
+      <guid isPermaLink="false">9.7475394</guid>
+      <pubDate>Sun, 27 Dec 2026 22:36:33 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/dc571c91-3e01-4297-8cab-0a1b8c91018d,1798409377545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C3742%2C2104%29%3B</story_image>
+      <description>A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward.</description>
+    </item>
     <item>
       <title>Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'</title>
       <link>https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374?cmp=rss</link>
@@ -16,7 +76,7 @@
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/405b8dd6-2a60-4d0b-8a62-1413b1af206d,1798403903349/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/257d0d5b-120a-465e-9ee9-72a92294b6a2,1798411180224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B</story_image>
       <description>Management at the Tim Hortons at 240 Graham Ave. posted signage over the weekend detailing the change in dining options, stating customers will no longer be able to dine in but that the full menu would still be available for takeout.</description>
     </item>
     <item>
@@ -152,6 +212,18 @@
       <description>Located just outside Cochrane, Alta., the Yamnuska Wolfdog Sanctuary is dedicated to caring for and raising awareness about wolf-dog hybrids. It's the only organization of its kind in Canada.</description>
     </item>
     <item>
+      <title>Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys</title>
+      <link>https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017?cmp=rss</link>
+      <guid isPermaLink="false">9.7474017</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:00 GMT</pubDate>
+      <author>Eric Westhaver</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/4d01cd22-1ffd-4055-9b69-764a38aca764,1798075340064/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B</story_image>
+      <description>The newest Winnipeg Jets alternate jersey has its roots in northern Manitoba — and in First Nations tradition. A painting by a Cree artist, and the northern lights, helped inspire the jersey.</description>
+    </item>
+    <item>
       <title>The last tree on Sable Island is dead. But that's OK</title>
       <link>https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353?cmp=rss</link>
       <guid isPermaLink="false">9.7452353</guid>
@@ -198,6 +270,18 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/04baeb18-3faf-443a-9133-d13778a32da2,1797645102871/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1392%2C783%29%3B</story_image>
       <description>After years of bad news, 2026 is set to be the best box office year since 2019. How'd that happen? Well, through an almost unbelievable slew of fantastic stories. To help you wade through, here's a list of the top 26 films — with more than a few tied entries to show just how overstuffed the year was...</description>
+    </item>
+    <item>
+      <title>I lost my right eye but never my sense of humour</title>
+      <link>https://www.cbc.ca/news/canada/i-lost-my-right-eye-but-never-my-sense-of-humour-9.7460714?cmp=rss</link>
+      <guid isPermaLink="false">9.7460714</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+      <author>Anna K. McCurdy</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/3f16235a-2372-4b4c-b992-5ad3fa0c57f9,1797600734288/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C687%2C3024%2C1701%29%3B</story_image>
+      <description>When my right eye had to be removed, I lost my depth perception. My sense of humour helped me navigate the challenges, including the disappointment of learning I wouldn’t be able to pop my prosthetic eye out for party tricks.</description>
     </item>
     <item>
       <title>Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters</title>
