@@ -5,10 +5,46 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:26:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:54:15 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Mayor of low-lying Placentia, N.L., calls for urgent start on new seawall to protect town</title>
+      <title>Reschny racks up 4 points as Canada wins 7-1 over Norway at world juniors</title>
+      <link>https://www.cbc.ca/news/canada/edmonton/world-junior-hockey-canada-win-norway-9.7476623?cmp=rss</link>
+      <guid isPermaLink="false">9.7476623</guid>
+      <pubDate>Wed, 30 Dec 2026 01:58:15 GMT</pubDate>
+      <author>Joshua Clipperton</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/402d5cfb-bce4-4461-a665-88f8e0827ac9,1798594599382/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C6500%2C3656%29%3B</story_image>
+      <description>Cole Reschny had a goal and three assists as Canada topped Norway 7-1 at the world junior hockey championship Tuesday.</description>
+    </item>
+    <item>
+      <title>Father, daughter killed in Montreal park crash had only recently arrived in Canada</title>
+      <link>https://www.cbc.ca/news/canada/montreal/macdonald-park-crash-victims-tajikistan-9.7476724?cmp=rss</link>
+      <guid isPermaLink="false">9.7476724</guid>
+      <pubDate>Tue, 29 Dec 2026 22:33:17 GMT</pubDate>
+      <author>Annabelle Olivier</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/8f342164-d9a5-4314-885a-281deef6931b,1798584202735/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>A father and daughter who died after being hit by a vehicle while walking in a Montreal park on Monday have been identified as Tajikistani nationals.</description>
+    </item>
+    <item>
+      <title>3rd spacewalk's the charm: Astronauts complete cooling pump repairs on ISS, but face tricky re-entry</title>
+      <link>https://www.cbc.ca/news/science/spacewalk-cooling-pump-replacement-airlock-9.7475754?cmp=rss</link>
+      <guid isPermaLink="false">9.7475754</guid>
+      <pubDate>Tue, 29 Dec 2026 22:19:40 GMT</pubDate>
+      <author>Alexandra Mae Jones</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/64908715-9d09-411b-9c56-af793274cfe3,1798574567047/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1905%2C1071%29%3B</story_image>
+      <description>Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon have finished the last of three trips into space needed to replace a key cooling pump on the International Space Station (ISS), in an eventful final spacewalk on Tuesday that ended with Menon briefly struggling to close the airlock hatch...</description>
+    </item>
+    <item>
+      <title>Mayor of Placentia, N.L., calls for urgent start on new seawall that protects town</title>
       <link>https://www.cbc.ca/news/canada/newfoundland-labrador/placentia-sea-wall-9.7476626?cmp=rss</link>
       <guid isPermaLink="false">9.7476626</guid>
       <pubDate>Tue, 29 Dec 2026 20:46:24 GMT</pubDate>
@@ -17,7 +53,19 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/90624ee8-5aeb-4b98-ac59-62ba34f6082d,1798574510349/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
-      <description>Mayor Jamie Neville says there is urgent need in the Town of Placentia for a solution to its seawall concern. He says the key piece of infrastructure, protecting the town from historically devastating floods, needs replacement and the town needs enhanced protection in the face of climate change and ...</description>
+      <description>EDITED [title] Mayor Jamie Neville says there is urgent need in the Town of Placentia for a solution to its seawall concern. He says the key piece of infrastructure, protecting the town from historically devastating floods, needs replacement and the town needs enhanced protection in the face of climate change and ...</description>
+    </item>
+    <item>
+      <title>Nurse dies following stabbing at Ottawa mental health centre, police say</title>
+      <link>https://www.cbc.ca/news/canada/ottawa/nurse-hospital-police-9.7476586?cmp=rss</link>
+      <guid isPermaLink="false">9.7476586</guid>
+      <pubDate>Tue, 29 Dec 2026 19:57:26 GMT</pubDate>
+      <author>Cassandra Bellefeuille</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/95abf78d-3445-4c16-b629-8fa308069c43,1798582449433/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C756%2C4032%2C2268%29%3B</story_image>
+      <description>A woman has died following a stabbing at the Royal Ottawa Mental Health Centre on Tuesday afternoon, according to Ottawa Police.</description>
     </item>
     <item>
       <title>Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly</title>
@@ -175,6 +223,19 @@ The post In the line of wildfire: The growing toll of the climate crisis for Fir
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/705b2b13-dc79-49fd-b628-3d951224d8b3,1797529869082/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C3659%2C2058%29%3B</story_image>
       <description>In the final weeks of December 1996, a blizzard blanketed B.C's south coast. Victoria – where residents typically measure their winters by rainfall, and spy their first blooms of spring in February – set a new record for a single day of snowfall, with 64 centimetres falling on Dec. 29 at the airport...</description>
+    </item>
+    <item>
+      <title>2026: It’s Been Quite the Year in Politics</title>
+      <link>https://thewalrus.ca/2026-its-been-quite-the-year-in-politics/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201311</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:25 GMT</pubDate>
+      <author>Various Contributors</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Web_RoundUps_Politics_DEC26_01.jpg</story_image>
+      <description>What happened in Ottawa as well as the significant provincial developments
+The post 2026: It’s Been Quite the Year in Politics first appeared on The Walrus.</description>
     </item>
     <item>
       <title>‘Miraculous’ artifact sheds light on story of early Acadians</title>
@@ -490,7 +551,7 @@ The post ‘Absolutely silencing’: Family of Jared Lowndes calls for change af
       <description>Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm, making it the seventh company to be charged. The servers were worth $161.8 million US.</description>
     </item>
     <item>
-      <title>U.S. strike on Cuba draws criticism at UN Security Council emergency meeting</title>
+      <title>Decades before Trump's strikes on Cuba, another U.S. operation ended in disaster</title>
       <link>https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss</link>
       <guid isPermaLink="false">9.7475562</guid>
       <pubDate>Mon, 28 Dec 2026 14:02:46 GMT</pubDate>
@@ -498,7 +559,7 @@ The post ‘Absolutely silencing’: Family of Jared Lowndes calls for change af
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/557f47f4-20ca-4d36-a076-f45e16b44ab7,1798573247151/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C8192%2C4608%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/96468480-bcff-4551-bb7b-2df3752ce625,1798558508614/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C189%2C3596%2C2022%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
@@ -512,6 +573,32 @@ The post ‘Absolutely silencing’: Family of Jared Lowndes calls for change af
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/92f66585-f6d1-4458-9f9b-d3f58b8b335a,1798462753395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C4025%2C2264%29%3B</story_image>
       <description>The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.</description>
+    </item>
+    <item>
+      <title>Trump’s War on Cuba Began Long Before the Bombs</title>
+      <link>https://thewalrus.ca/i-went-to-cuba-when-trump-turned-the-lights-out/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=192719</guid>
+      <pubDate>Mon, 28 Dec 2026 11:31:11 GMT</pubDate>
+      <author>Roger LeMoyne</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Havana_Lemoyne_03_1800.jpg</story_image>
+      <description>A photo essay from a capital already reeling from America’s economic assault
+The post Trump’s War on Cuba Began Long Before the Bombs first appeared on The Walrus.</description>
+    </item>
+    <item>
+      <title>2026: The Buzziest Business Stories of the Year</title>
+      <link>https://thewalrus.ca/2026-business-stories/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201277</guid>
+      <pubDate>Mon, 28 Dec 2026 11:30:18 GMT</pubDate>
+      <author>Various Contributors</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Web_RoundUps_Business_DEC26_01.jpg</story_image>
+      <description>Trump, trade, tech, and all kinds of troubles
+The post 2026: The Buzziest Business Stories of the Year first appeared on The Walrus.</description>
     </item>
     <item>
       <title>Toronto Maple Leafs fire Jim Hiller, hire Gerard Gallant as interim coach</title>
@@ -766,6 +853,19 @@ The post ‘Absolutely silencing’: Family of Jared Lowndes calls for change af
       <description>EDITED [summary] In reaction to the COVID-19 pandemic, a biomedicine laboratory at Polytechnique Montréal has been working to prepare the country for future outbreaks. The research is part of Canada’s federal initiative, Ramp Up, whose goal is to fast-track vaccines and biomedical processes.</description>
     </item>
     <item>
+      <title>What Trump Could Unleash in 2027</title>
+      <link>https://thewalrus.ca/what-trump-could-unleash-in-2027/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201541</guid>
+      <pubDate>Sun, 27 Dec 2026 11:30:19 GMT</pubDate>
+      <author>Michael Shenker</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/55715207427_82d36bdad7_3k-scaled.jpg</story_image>
+      <description>From higher tariffs for Canada to regime change in Cuba, the president has plenty of misery left to inflict
+The post What Trump Could Unleash in 2027 first appeared on The Walrus.</description>
+    </item>
+    <item>
       <title>Saskatoon's 1st Auntie Advocate has big dreams for helping families</title>
       <link>https://www.cbc.ca/news/canada/saskatoon/auntie-advocate-dorthea-swiftwolfe-coming-home-centre-mmiwg-9.7444767?cmp=rss</link>
       <guid isPermaLink="false">9.7444767</guid>
@@ -1018,6 +1118,19 @@ The post ‘Absolutely silencing’: Family of Jared Lowndes calls for change af
       <description>A pediatric occupational therapist says parents feeling guilty over allowing their kids too much screen time shouldn't focus on hard limits — but rather make sure to explore other activities too, like themed nights, crafts and playing outside.</description>
     </item>
     <item>
+      <title>2026: The Most Fascinating Weekend Reads of the Year</title>
+      <link>https://thewalrus.ca/2026-weekend-reads/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201289</guid>
+      <pubDate>Sat, 26 Dec 2026 11:30:25 GMT</pubDate>
+      <author>Various Contributors</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/Web_RoundUps_WeekendReads_DEC26_01.jpg</story_image>
+      <description>Prepare to be transfixed by true crime, tell-alls, and animal tales
+The post 2026: The Most Fascinating Weekend Reads of the Year first appeared on The Walrus.</description>
+    </item>
+    <item>
       <title>How Dawson City, Yukon, is trying to keep its night skies dark</title>
       <link>https://www.cbc.ca/news/canada/north/dawson-city-dark-skies-light-pollution-9.7472124?cmp=rss</link>
       <guid isPermaLink="false">9.7472124</guid>
@@ -1174,6 +1287,19 @@ The post APTN Nouvelles nationales – 25 décember 2026 appeared first on APTN 
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B</story_image>
       <description>Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.</description>
+    </item>
+    <item>
+      <title>What Brought Us Joy in 2026</title>
+      <link>https://thewalrus.ca/what-brought-us-joy-in-2026/</link>
+      <guid isPermaLink="false">https://thewalrus.ca/?p=201456</guid>
+      <pubDate>Fri, 25 Dec 2026 11:30:59 GMT</pubDate>
+      <author>The Walrus Staff</author>
+      <source_id>the_walrus</source_id>
+      <source_name>The Walrus</source_name>
+      <source_icon>https://walrus-assets.s3.amazonaws.com/img/favicon1.ico</source_icon>
+      <story_image>https://walrus-assets.s3.amazonaws.com/img/WF_Holiday-Postcard_2026_WebAd_1200x630.gif</story_image>
+      <description>Katsura trees, homemade pavlova, and Lake Ontario
+The post What Brought Us Joy in 2026 first appeared on The Walrus.</description>
     </item>
     <item>
       <title>‘A very old Christmas tree’: Nova Scotian finds pine cones potentially from Cretaceous era</title>
@@ -3795,7 +3921,7 @@ The post REITs Are Not Just Rich Landlords. They’re Power Players in Ottawa fi
 The post “Middle Power” Is The Walrus Word of the Year first appeared on The Walrus.</description>
     </item>
     <item>
-      <title>More than 16,000 affected by outages in N.B. after Monday night storm</title>
+      <title>Thousands of New Brunswickers still without power after Monday night storm</title>
       <link>https://www.cbc.ca/news/canada/newfoundland-labrador/nl-storm-9.7469928?cmp=rss</link>
       <guid isPermaLink="false">9.7469930</guid>
       <pubDate>Mon, 21 Dec 2026 10:49:54 GMT</pubDate>
@@ -3803,7 +3929,7 @@ The post “Middle Power” Is The Walrus Word of the Year first appeared on The
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/f146cc83-4bad-43bd-9f5d-572d6f95821c,1766423201421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C2048%2C1152%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/926c7dd6-f6f2-4df2-a254-fd1b9cbeb55a,1798586175319/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C167%2C1203%2C676%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
