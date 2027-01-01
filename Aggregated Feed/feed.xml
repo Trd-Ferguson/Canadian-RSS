@@ -5,8 +5,68 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:48:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:27:05 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state</title>
+      <link>https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss</link>
+      <guid isPermaLink="false">9.7478834</guid>
+      <pubDate>Fri, 01 Jan 2027 03:26:50 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/561f1753-b880-43c0-b45d-3df207ba0c9e,1798773220053/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5547%2C3120%29%3B</story_image>
+      <description>The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole.</description>
+    </item>
+    <item>
+      <title>Canada tops Czechia 5-1 on New Year's Eve at world juniors</title>
+      <link>https://www.cbc.ca/news/canada/edmonton/canada-czechia-new-years-eve-world-juniors-hockey-9.7478054?cmp=rss</link>
+      <guid isPermaLink="false">9.7478054</guid>
+      <pubDate>Fri, 01 Jan 2027 02:07:30 GMT</pubDate>
+      <author>Joshua Clipperton</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/6c887e8e-4755-4914-8478-4dc33b316d9d,1798768387837/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C323%2C6500%2C3656%29%3B</story_image>
+      <description>Maddox Schultz scored just over two minutes into the first period and added another late in the second as Canada defeated Czechia 5-1 to claim top spot in Group B at the world junior hockey championship Thursday.</description>
+    </item>
+    <item>
+      <title>Celebrate New Year's Eve with CBC | Cross-Canada Countdown Live!</title>
+      <link>https://www.cbc.ca/player/play/9.7467988?cmp=rss</link>
+      <guid isPermaLink="false">9.7467988</guid>
+      <pubDate>Fri, 01 Jan 2027 00:55:00 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/d554a053-8f06-4809-845c-4deea9425192,1798756976840/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3000%2C1687%29%3B</story_image>
+      <description>Our live cross-Canada New Year's Eve 2027 countdown special is hosted by CBC News chief correspondent Adrienne Arsenault and award-winning recording artist Jann Arden in Toronto, and CBC's Ian Hanomansing and comedian Andrew Phung in Edmonton.</description>
+    </item>
+    <item>
+      <title>Statement by Prime Minister Carney on proposed U.S. auto tariffs</title>
+      <link>https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs</link>
+      <guid isPermaLink="false">https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <author>PMO | Prime Minister of Canada</author>
+      <source_id>prime_minister_news</source_id>
+      <source_name>Prime Minister of Canada</source_name>
+      <source_icon>https://www.pm.gc.ca/themes/pm_theme/favicon.ico</source_icon>
+      <story_image fallback="1">https://www.pm.gc.ca/sites/pm/files/media/icons/fb.jpg</story_image>
+      <description>“Today, the United States announced its intention to increase tariffs on Canadian automobiles and core parts to 35%. These tariff actions are entirely unjustified and directly violate U.S. obligations under the Canada-United States-Mexico Agreement (CUSMA). If implemented, these new tariffs will har...</description>
+    </item>
+    <item>
+      <title>Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack</title>
+      <link>https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655?cmp=rss</link>
+      <guid isPermaLink="false">9.7478655</guid>
+      <pubDate>Thu, 31 Dec 2026 23:41:11 GMT</pubDate>
+      <author>Emma Zhao</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/b01fa966-7e80-4fab-9c56-748ac6870029,1798759712573/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C54%2C2048%2C1152%29%3B</story_image>
+      <description>Alberta’s technology minister says his department is working to enhance and improve its security systems following a cyberattack earlier this month.</description>
+    </item>
     <item>
       <title>Statement by Secretary of State van Koeverden on Canada's Year of Sport</title>
       <link>https://www.canada.ca/en/canadian-heritage/news/2026/12/statement-by-secretary-of-state-van-koeverden-on-canadas-year-of-sport.html</link>
@@ -20,6 +80,18 @@
       <description>The Honourable Adam van Koeverden, Secretary of State (Sport), reflects on a historic year for Canada’s sport system, marked by sport hosting and more than $2.5 billion in new federal funding</description>
     </item>
     <item>
+      <title>Teens handed $115 fines after climbing cables of Vancouver's Lions Gate Bridge</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/teens-handed-115-fines-after-climbing-lions-gate-bridge-cables-9.7478595?cmp=rss</link>
+      <guid isPermaLink="false">9.7478595</guid>
+      <pubDate>Thu, 31 Dec 2026 22:27:33 GMT</pubDate>
+      <author>Steven Chua</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/b272cb86-fcbf-4d38-8a7f-ffe58192829d,1798753907869/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C338%2C6500%2C3656%29%3B</story_image>
+      <description>Vancouver police slapped two 18-year-olds with $115 tickets after they climbed the cables of the Lions Gate Bridge on Wednesday night.</description>
+    </item>
+    <item>
       <title>World welcomes 2027 with fireworks and celebration</title>
       <link>https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss</link>
       <guid isPermaLink="false">9.7478548</guid>
@@ -29,8 +101,8 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/f3804844-fb85-4449-9374-50fb07ff85f7,1798753488167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C414%2C7942%2C4467%29%3B</story_image>
-      <description>Revellers around the globe began celebrating with music and fireworks Thursday to bid farewell to 2026 and ring in 2027. 
-Jan. 1 dawned first on Kiritimati (Christmas Island) and neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand.</description>
+      <description>EDITED [summary] Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. 
+Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand.</description>
     </item>
     <item>
       <title>Tribunal Finds Injury—Certain Steel Racks from China</title>
@@ -129,6 +201,18 @@ Jan. 1 dawned first on Kiritimati (Christmas Island) and neighbouring Pacific is
       <description>Members of the media are invited to an infrastructure announcement with Marilyn Gladu, Member of Parliament for Sarnia—Lambton—Bkejwanong, Her Worship Carrie McEachran, Mayor of the City of Sarnia, and His Worship Kevin Marriott, Warden of Lambton County.</description>
     </item>
     <item>
+      <title>Heavily redacted reports leave activities, results of Manitoba's U.S. trade office unclear</title>
+      <link>https://www.cbc.ca/news/canada/manitoba/trade-office-reports-redacted-freedom-of-information-9.7478167?cmp=rss</link>
+      <guid isPermaLink="false">9.7478167</guid>
+      <pubDate>Thu, 31 Dec 2026 18:36:17 GMT</pubDate>
+      <author>Juliette Straet</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/1e2eb34a-bbba-4a4e-8eac-926208aa13d5,1798739343657/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B</story_image>
+      <description>The province of Manitoba has refused to divulge information about the activities of its U.S. trade office, releasing heavily redacted documents in response to a retired reporter's freedom of information request.</description>
+    </item>
+    <item>
       <title>Neil Young teases new tour for smaller Canadian towns and cities</title>
       <link>https://www.cbc.ca/news/entertainment/neil-young-tour-canadian-towns-cities-2027-2028-9.7478169?cmp=rss</link>
       <guid isPermaLink="false">9.7478169</guid>
@@ -162,7 +246,7 @@ Jan. 1 dawned first on Kiritimati (Christmas Island) and neighbouring Pacific is
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/19559f06-4830-4ea8-8b35-f89dcb25320b,1798664180984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B</story_image>
-      <description>United States President Donald Trump is expected to sign the Protect College Sports Act into law on Jan. 4, a bill he has supported previously that Congress passed recently and would impact Canadian athletes in the NCAA.</description>
+      <description>EDITED [summary] U.S. President Donald Trump is expected to sign the Protect College Sports Act into law on Jan. 4, a bill he has supported previously that Congress passed recently and would impact Canadian athletes in the NCAA.</description>
     </item>
     <item>
       <title>Canadian stocks are beating Wall Street — until you factor in the weaker loonie</title>
@@ -48092,7 +48176,7 @@ November 10, 2025 – GATINEAU (Québec), Competition Bureau</description>
       <source_id>cbc_top_stories</source_id>
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
-      <story_image>https://i.cbc.ca/ais/ed1756bc-1a45-4e90-805e-a53f79471a75,1798760044171/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4120%2C2317%29%3B</story_image>
+      <story_image>https://i.cbc.ca/ais/a30baf91-86f9-41c7-9429-ba15f2d761db,1798761028593/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C560%2C7556%2C4250%29%3B</story_image>
       <description>EDITED [title] </description>
     </item>
     <item>
