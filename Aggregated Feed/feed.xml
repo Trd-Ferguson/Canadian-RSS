@@ -5,8 +5,44 @@
     <link>https://trd-ferguson.github.io/Canadian-RSS/</link>
     <description>Chronological aggregated Canadian feed wall.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:57:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:55:32 GMT</lastBuildDate>
     <atom:link href="https://trd-ferguson.github.io/Canadian-RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Thousands of registered swimmers break English Bay Polar Bear Swim record set in 2025</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/polar-bear-swim-vancouver-2027-9.7479157?cmp=rss</link>
+      <guid isPermaLink="false">9.7479157</guid>
+      <pubDate>Sat, 02 Jan 2027 03:25:00 GMT</pubDate>
+      <author>Arden McLeod</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/08a27b72-128d-4919-a907-926a6b91decf,1798856505275/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C84%2C6500%2C3656%29%3B</story_image>
+      <description>A record-setting number of people flocked to the shores of English Bay in Vancouver, chanting “polar bear” before dashing and diving into the frigid waters to ring in the new year. The event drew 13,536 registered swimmers, breaking the previous record set in 2025.</description>
+    </item>
+    <item>
+      <title>Condition of 1 of 2 orcas trapped near Prince Rupert, B.C., dips below critical recovery threshold: non-profit</title>
+      <link>https://www.cbc.ca/news/canada/british-columbia/trapped-whale-prince-rupert-recovery-9.7479105?cmp=rss</link>
+      <guid isPermaLink="false">9.7479105</guid>
+      <pubDate>Sat, 02 Jan 2027 01:20:35 GMT</pubDate>
+      <author>Catherine Garrett</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/9c59ef71-52f1-4bc4-834d-698078184fec,1798851402022/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C87%2C1674%2C941%29%3B</story_image>
+      <description>The condition of the younger of two northern resident orcas trapped near Prince Rupert, B.C., has deteriorated to a point from which few killer whales are known to recover, raising concerns about both animals' chances of survival.</description>
+    </item>
+    <item>
+      <title>Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran</title>
+      <link>https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106?cmp=rss</link>
+      <guid isPermaLink="false">9.7479108</guid>
+      <pubDate>Sat, 02 Jan 2027 00:25:55 GMT</pubDate>
+      <author> </author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/ce2b66e9-8bf3-4b8b-9d9e-5e785bfad3f3,1798850746547/full/max/0/default.jpg?im=Crop%2Crect%3D%28648%2C442%2C4333%2C2437%29%3B</story_image>
+      <description />
+    </item>
     <item>
       <title>U.S., Israel announce fresh wave of attacks on Iran</title>
       <link>https://www.cbc.ca/news/world/explosions-reported-iran-tehran-mashhad-9.7479076?cmp=rss</link>
@@ -68,7 +104,7 @@
       <description>The United Kingdom's forever ban on tobacco sales to anyone born on or after Jan. 1, 2009, took effect today. Some British teens are welcoming it and encouraging other countries to follow suit, but raise question about whether it could lead to issues including an unregulated black market.</description>
     </item>
     <item>
-      <title>57 Signed NHL jerseys, replica Stanley Cup stolen from B.C. car dealership: RCMP</title>
+      <title>57 signed NHL jerseys, replica Stanley Cup stolen from B.C. car dealership: RCMP</title>
       <link>https://www.cbc.ca/sports/hockey/nhl/signed-nhl-jerseys-stolen-from-car-dealership-9.7478988?cmp=rss</link>
       <guid isPermaLink="false">9.7478988</guid>
       <pubDate>Fri, 01 Jan 2027 18:39:41 GMT</pubDate>
@@ -77,7 +113,7 @@
       <source_name>CBC | Top Stories</source_name>
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/14c7083f-93b8-40eb-b8b3-3eeed1727774,1798830052049/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C281%2C3000%2C1687%29%3B</story_image>
-      <description>Dozens of signed NHL jerseys and other sports memorabilia have been stolen from a car dealership in Kelowna, B.C.</description>
+      <description>EDITED [title] Dozens of signed NHL jerseys and other sports memorabilia have been stolen from a car dealership in Kelowna, B.C.</description>
     </item>
     <item>
       <title>Manitoba family gets purrfect Christmas present as cat missing for nearly 3 years returns home for holidays</title>
@@ -246,6 +282,18 @@
       <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
       <story_image>https://i.cbc.ca/ais/d58f9f9f-ef6d-4990-a84b-7b7f89165fd5,1798802890116/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C437%2C8389%2C4718%29%3B</story_image>
       <description>Deep snow and freezing temperatures are hampering rescue efforts in a remote, avalanche-hit village in Indian Kashmir, an army official said on Friday.</description>
+    </item>
+    <item>
+      <title>Manitoba woman crosses 1 million kilometre milestone in 20-year-old car</title>
+      <link>https://www.cbc.ca/news/canada/manitoba/pontiac-vibe-million-kilometres-9.7477157?cmp=rss</link>
+      <guid isPermaLink="false">9.7477157</guid>
+      <pubDate>Fri, 01 Jan 2027 11:00:00 GMT</pubDate>
+      <author>Tyler Searle</author>
+      <source_id>cbc_top_stories</source_id>
+      <source_name>CBC | Top Stories</source_name>
+      <source_icon>https://www.cbc.ca/a/favicon.ico</source_icon>
+      <story_image>https://i.cbc.ca/ais/a93d4fe5-9168-43c2-b336-bd5260d754de,1798645637669/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B</story_image>
+      <description>Retired home-care worker Carolyn Gwisdak says she crossed a major milestone this month, after travelling over one million kilometres in her 2006 Pontiac Vibe.</description>
     </item>
     <item>
       <title>7 members of same family among 20 killed in Israeli strikes across Gaza: health officials</title>
